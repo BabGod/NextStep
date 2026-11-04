@@ -4,7 +4,7 @@ Braeden's Colorado youth and caregiver resource app prototype, recovered from th
 
 ## Open or run
 
-The hosted address and current verification status are in [docs/STATUS.md](docs/STATUS.md). On iPhone, open the hosted link in Safari, sign in with the owning ChatGPT account if prompted, then use Share → Add to Home Screen. Home Screen installation does not add offline support or data sync.
+Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome or Safari on iPhone, sign in with the owning ChatGPT account if prompted, then use Share → Add to Home Screen. Current verification status is in [docs/STATUS.md](docs/STATUS.md). Home Screen installation does not add offline support or data sync.
 
 For local development, install Node.js 20 or later and run:
 
