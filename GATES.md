@@ -26,7 +26,7 @@ Scope: Preserve the current NextStep demo in a portable repository, bundle unlaz
   EVIDENCE: automatic-evidence=v1; definition-sha256=35bd041f0895d78115118ac03046b020c5c3899b716390ef572142b8ae5b9ccf; exit=0; EXPECT=matched; output-sha256=d1cf5ec2a95234ddb71099d302a5959b027695c993d7a280995b154a9a931113; output-bytes=62; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
 - [ ] G6: Braeden can open NextStep in preferred iPhone Chrome and continue this PC project from the iPhone ChatGPT Codex connection.
-  EVIDENCE: pending; Braeden reports pairing should now be connected but the app link returned 404. Authenticated service requests verify hosted assets; root anonymous requests return a sign-in page and the direct sign-in route redirects to OpenAI. Direct sign-in link supplied; actual phone app access and a phone-origin coding turn remain unconfirmed.
+  EVIDENCE: pending; Braeden reports pairing should now be connected but the app link returned 404, then the direct sign-in link opened ordinary web ChatGPT. Authenticated service requests verify hosted assets; anonymous requests return a sign-in page and the sign-in route supplies the correct NextStep callback. The landing-page logo links to ordinary ChatGPT while its Continue with ChatGPT button starts Site login; whether this explains the phone behavior is unconfirmed. Actual phone app access and a phone-origin coding turn remain unconfirmed.
 
 - [x] G7: All four route templates, per-profile persistence, document validation, reviewed news, calendar/contact serialization and download/share failure handling pass isolated logic fixtures.
   CHECK: node scripts/verify-delivery.mjs features

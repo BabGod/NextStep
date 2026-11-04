@@ -20,6 +20,8 @@ Follow [docs/IPHONE-SETUP.md](docs/IPHONE-SETUP.md). The phone sends instruction
 
 A repository stores code and change history. Hosting serves the app to Safari. Save/push and deploy are separate steps in this setup; changes appear on the hosted app after a verified deployment and refresh. The private Sites source remote is a Git repository, but it is not a GitHub repository.
 
+Working source: `G:/AI/Documents/Codex/NextStep`. Private Git remote: https://git.chatgpt-team.site/62641c01-0939-4d66-a981-655d4b6860fe/appgprj_6aebbc6003688191ad31432a57cb5f24.git. This is an authenticated Git endpoint, not a browser code viewer. GitHub installation and account connection are pending; no GitHub repository URL exists yet.
+
 ## Storage and current limits
 
 Profiles, saved resources, contact cards, calendar entries and drafts use browser-local storage. Uploaded documents use IndexedDB. Each device, browser and origin has separate data; they do not sync across devices. Existing PC demo data is preserved in its original browser profile and is not transferred to the hosted app. Clearing browser/site data can remove stored items.
