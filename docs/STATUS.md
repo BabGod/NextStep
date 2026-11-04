@@ -10,7 +10,9 @@ Publication succeeded on November 4, 2026. Open https://nextstep-braeden-demo.bl
 
 GitHub: connector unavailable in this session; the Site has its own authenticated Git source repository instead. No GitHub repository has been created.
 
-Phone connection: documented in IPHONE-SETUP.md. Braeden prefers Chrome and reports no Codex/Remote option in the iPhone ChatGPT app. PC package OpenAI.Codex 26.1027.3384.0 is installed. Updating the phone app and initiating pairing from codex://settings/connections/computer are the next steps; rollout and workspace settings can affect availability. No connection or physical iPhone test has been confirmed.
+Phone connection: documented in IPHONE-SETUP.md. Braeden prefers Chrome. After being directed to PC connection settings, he reported “we should be connected”; consider pairing provisionally reported, with a phone-origin coding turn still unconfirmed. PC package OpenAI.Codex 26.1027.3384.0 is installed. Rollout and workspace settings can affect availability.
+
+Phone access issue: Braeden reported a 404 immediately on opening the root link. Independent HTTP diagnostics received the expected private-site 401 sign-in page, and /signin-with-chatgpt?return_to=%2F returned 302 to auth.openai.com. Using the existing supported Sites service credential, the index shell, app.js, manifest and reference PDF each returned 200; JavaScript, manifest and PDF were byte-identical to the source, and index HTML contained the expected app shell/assets plus Sites-added HTML. This verifies hosting assets, not the visitor sign-in flow. The direct sign-in link was provided for Chrome; user confirmation remains pending. Do not describe the phone 404 as fixed yet.
 
 Desktop baseline: the original entry point is file-based, with a loopback-only News helper at port 18767. That helper was not listening when checked. The hosted copy uses the bundled reviewed News edition and preserves its dates and review restrictions. The new hosted origin starts with separate local data.
 

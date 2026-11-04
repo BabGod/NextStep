@@ -6,6 +6,8 @@ Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome on your iP
 
 Google's iPhone instructions: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DiOS&hl=en
 
+If the private root link shows a 404 before sign-in, open https://nextstep-braeden-demo.blbabcock03.chatgpt.site/signin-with-chatgpt?return_to=%2F in Chrome and choose the same ChatGPT account as the desktop. If an existing Chrome session selects a different account, use an Incognito tab to choose the owning account. This is an authentication troubleshooting step, not a confirmed fix for every 404. Report if the error remains; do not make the app public merely to avoid sign-in.
+
 ## Work on the code from your phone
 
 1. Update ChatGPT on your PC and iPhone and use the same account and workspace.
