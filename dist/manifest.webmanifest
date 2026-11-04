@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "NextStep — Colorado youth resources",
+  "short_name": "NextStep",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#671c34",
+  "icons": [{"src":"assets/ocr-mark.png","sizes":"700x700","type":"image/png","purpose":"any"}]
+}

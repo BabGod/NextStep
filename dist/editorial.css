@@ -1,0 +1,68 @@
+/* NextStep editorial system: restrained maroon, clear ink, compact reading rhythm. */
+:root{--ink:#29232a;--muted:#584c54;--accent:#671c34;--line:#dcd1d7;--light:#f4edf0}
+body{font-family:"Segoe UI",Arial,sans-serif;font-weight:400;line-height:1.55}
+.main{background:#faf8f9}.content{padding-top:22px}.topbar{height:68px;border-color:#ded4da}
+.topbar-profile{font-size:12px;color:#584c54}.prototype-pill{color:#653248}
+.content :is(h1,h2,h3){color:#412336}
+.content h1,.hero h1,.onboarding-panel .step-title h1,.detail-header h1,.news-detail-header h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,2.6vw,36px);line-height:1.2;letter-spacing:-.65px;font-weight:400}
+.content :is(p,small,.section-hint,.muted,.source,.contact-footnote,.matched-footnote,.document-kind,.preview-caption,.step-meta,.map-caption,.results-caption,.news-card-source,.news-card-top,.news-byline,.news-summary-foot,.footer-note){color:#584c54}
+.content p{font-size:14px;line-height:1.65}
+.content :is(small,.section-hint,.document-kind,.matched-footnote,.contact-footnote){font-size:12px}
+.content .eyebrow{font-size:11px;letter-spacing:1.1px;color:#71304a;margin-bottom:8px}
+.content :is(.hero,.intro){margin-bottom:20px}.hero p,.intro p{margin-top:9px}
+.content :is(.panel,.onboarding-panel,.contact-panel,.reference-share,.news-summary,.news-original){border-radius:14px;padding:22px}
+.onboarding-panel{max-width:1000px}.step-body{min-height:0}.steps-row{margin:12px 0 9px}.step-meta{margin-bottom:18px}.step-title{margin-bottom:18px}.step-title p{margin-top:9px}
+.route,.route[aria-pressed=true]{min-height:122px;padding:18px}.route h3{font-size:17px}.route p{font-size:14px}.route-grid{gap:12px}.choice-grid .choice{min-height:54px;padding:12px}.choice .sub{color:#584c54}
+.step-footer{margin-top:20px;padding-top:14px}.note{margin-top:16px;padding:12px 14px}.review-block{padding:16px}.field{margin-bottom:14px}
+input::placeholder,textarea::placeholder{color:#72636d;opacity:1}input:not([type=checkbox]):not([type=file]),select,textarea{border-color:#aa929f}
+.dashboard-focus{gap:18px}.faq-feature,.document-hub{border-radius:16px;padding:23px}.feature-top,.hub-heading{margin-bottom:14px}.faq-feature h2{font-size:30px;margin-bottom:10px}.faq-topic-pills{margin:14px 0 16px}.hub-item{min-height:64px;padding:10px 0}.hub-items{margin-top:12px}
+.content .faq-feature :is(h2,p,small,.eyebrow,.feature-label){color:#fff}.content .faq-feature .button{color:#671c34}.content .faq-feature p{line-height:1.6}
+.document-hub h2{font-size:25px}.dashboard-recommendations{margin-top:24px}.section-line{margin:22px 0 12px}.resource{min-height:0;padding:18px;border-color:#dcd1d7;border-radius:14px}.resource-top{margin-bottom:8px}.resource h3{font-size:18px;line-height:1.35}.resource p{font-size:14px;line-height:1.6}.resource .resource-bottom{padding-top:12px}.resource .source{font-size:11px}.resource-grid{gap:14px}.resource .resource-includes{margin-top:12px}
+.quick{padding:13px 16px;min-height:68px}.quick-grid{gap:12px}.library-shortcut{margin-bottom:18px}.empty{padding:26px 20px}.footer-note{margin-top:22px;padding-top:16px;font-size:11px}
+.detail-toolbar,.gal-topic .detail-toolbar{margin:0 0 16px}.detail-header{margin-bottom:22px}.detail-header h1{margin:8px 0 12px}.detail-header>p{font-size:15px;line-height:1.65}.detail-facts{padding:16px 0;margin-bottom:24px}.detail-facts dt{color:#654252;font-size:11px;margin-bottom:6px}.detail-layout{gap:26px}.detail-section{margin-bottom:24px}.detail-section h2,.contact-panel h2{font:600 22px/1.3 "Segoe UI",Arial,sans-serif;margin-bottom:12px}.detail-section p{font-size:14px;line-height:1.7}.detail-document{padding:16px 0;gap:16px}.document-actions{padding-top:10px;gap:8px}.detail-document p{font-size:13px}.detail-document h3{font-size:16px}.contact-card{padding:14px 0}.contact-card h3{font-size:15px}.contact-line{font-size:14px}.contact-card p{font-size:13px}
+.matched-section{margin:20px 0 24px}.matched-document{padding:16px;gap:14px}.matched-copy h3{font-size:16px}.matched-copy p{font-size:13px}.matched-actions{margin-top:10px}.matched-intro{margin-bottom:14px}.document-preview>a{margin:14px}
+.gal-library-hero,.news-hero{padding:26px 30px;border-radius:16px}.content :is(.gal-library-hero,.news-hero) :is(h1,p,.eyebrow){color:#fff}.gal-library-hero h1,.news-hero h1{font-size:36px;line-height:1.2;margin:8px 0 12px}.gal-library-hero p,.news-hero p{font-size:15px;line-height:1.65}.gal-library-intro{margin:22px 0}.gal-card{padding:20px;min-height:0}.gal-card h2{font-size:25px}.gal-card p{font-size:14px}.law-scope{padding:18px}.law-excerpt blockquote{font-size:18px;line-height:1.65;color:#372c33}.reference-questions{padding:20px}.reference-questions li{color:#584c54;font-size:14px}
+.news-toolbar{padding:18px 0}.news-refresh-status strong,.news-refresh-status small,.news-detail-kicker,.news-original dt,.news-original dd{color:#584c54}.news-refresh-status small{font-size:11px}.news-detail-header{padding:14px 0 22px;margin-bottom:22px}.news-detail-kicker{margin-bottom:12px}.news-summary>p{font-size:16px}.news-summary h2{font-size:25px}.news-controls{padding:18px 20px 6px}.news-card-preview{color:#584c54}.news-card-source{color:#584c54}.news-card-link{background:white}
+.month-panel,.calendar-connections{border-radius:14px}.calendar-empty{padding:26px 20px}.calendar-dialog{border-radius:16px}.event-notes,.event-location,.event-zone{color:#584c54}.person-card{border-radius:14px}.person-card p{color:#584c54}
+@media(min-width:901px){.sidebar{padding-top:24px;gap:18px}.brand-title{margin-top:16px;padding-top:15px}.nav-main,.nav-secondary{gap:2px}.nav button{min-height:44px;padding:10px 12px}.main{padding-left:30px;padding-right:30px}}
+@media(max-width:900px){.main{padding-left:20px;padding-right:20px}.content{padding-top:18px}.content h1,.hero h1,.detail-header h1,.onboarding-panel .step-title h1{font-size:30px}}
+@media(max-width:700px){.content :is(.panel,.onboarding-panel,.contact-panel,.news-summary,.news-original){padding:18px}.onboarding-panel{border-radius:14px}.step-meta{font-size:12px;flex-wrap:wrap;gap:4px}.route,.route[aria-pressed=true]{min-height:0;padding:16px}.route h3{font-size:16px}.route p{font-size:13px}.detail-layout{gap:18px}.detail-toolbar{gap:10px}.detail-facts>div{padding:10px 16px}.detail-header>p{font-size:14px}.gal-library-hero,.news-hero{padding:22px}.gal-library-hero h1,.news-hero h1{font-size:30px}.faq-feature,.document-hub{padding:20px}.faq-feature h2{font-size:28px}.quick{min-height:64px}.content .news-card-preview{font-size:13px}.content .news-card-source{font-size:10px}.news-card-top{font-size:10px}.news-card-bottom{gap:4px}.news-card h2{font-size:24px}}
+@media(max-width:380px){.main{padding-left:16px;padding-right:16px}.content .news-card-preview{font-size:12px}.news-card h2{font-size:21px}.content .news-card-source{font-size:9px}.content h1,.hero h1,.detail-header h1{font-size:28px}}
+/* Long facility labels and contact actions must wrap inside narrow side panels. */
+.detail-main,.detail-contact,.contact-panel,.detail-document>div{min-width:0}
+.contact-panel .detail-document{flex-direction:column;gap:8px}
+.contact-panel .document-actions{align-items:flex-start;padding-top:0;max-width:100%}
+.document-actions a,.document-actions button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.detail-document a,.contact-panel a{overflow-wrap:anywhere}
+@media(max-width:850px){.detail-contact{grid-row:auto}.detail-layout{grid-template-columns:1fr}.detail-header{max-width:100%}}
+.calendar-weekdays span,.calendar-day.outside-month,.calendar-day.outside-month span,.month-panel footer>span,.news-result-count>span,.calendar-dialog .field small,.detail-guide-label>span{color:#66515e}
+.content .people-section .section-line h2{font-size:23px;line-height:1.3}
+.calendar-dialog{padding:22px}.calendar-dialog form>header{margin-bottom:16px}.calendar-dialog .field{margin-top:10px;margin-bottom:10px}.calendar-dialog textarea{min-height:80px}.calendar-dialog footer{margin-top:16px;padding-top:14px}
+
+/* Profile removal: adjacent actions and a deliberate, accessible two-step dialog. */
+.profile-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;flex-shrink:0}
+.profile-actions .profile-remove{border-color:#8c354c;color:#76263f;background:#fff}
+.profile-remove-dialog{width:min(540px,calc(100vw - 28px));padding:28px}
+.profile-remove-dialog h2{margin:12px 0;font-size:1.65rem;line-height:1.2}
+.profile-remove-dialog .removal-name{font-weight:700;padding:12px 14px;background:#f5edf0;border-radius:10px;overflow-wrap:anywhere;color:#582037}
+.profile-remove-dialog p{line-height:1.6}
+.profile-remove-dialog footer{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;margin-top:24px}
+.profile-remove-dialog .profile-delete-final{background:#76263f;color:white;border-color:#76263f}
+.profile-remove-dialog button{min-height:44px}
+.profile-remove-dialog button:disabled{opacity:.65;cursor:wait}
+@media(max-width:600px){.profile-actions{width:100%}.profile-actions .button{flex:1}.profile-remove-dialog{padding:22px}.profile-remove-dialog footer .button{flex:1}}
+
+/* LEAP: an overview and opt-in connections, available from every route. */
+.leap-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,1fr);gap:32px;background:#4c1426;border-radius:16px;padding:28px 30px;color:#fff}
+.content .leap-hero :is(h1,h2,p,.eyebrow){color:#fff}.leap-hero h1{font:500 38px/1.15 Georgia,serif;margin:12px 0 16px;max-width:560px}.leap-hero p{font-size:15px;line-height:1.65}.leap-hero .eyebrow{color:#edcfb0}.leap-apply{border-left:1px solid #986779;padding-left:28px}.leap-apply h2{font-size:21px;margin:0 0 8px}.leap-apply .leap-apply-button{background:#fff;color:#671c34;border-color:#fff;margin:16px 0 12px}.leap-hero .leap-status{font-size:12px;line-height:1.6;color:#f0dfe5}.leap-status strong{color:#fff}
+.leap-activities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.leap-activities article{border-top:2px solid #caa68a;padding:16px 0 6px}.leap-step{color:#76263f;font-size:12px;letter-spacing:.08em;font-weight:700}.leap-activities h3{font-size:18px;margin:8px 0}.leap-activities p,.leap-connect-intro{font-size:14px;line-height:1.65;color:#584c54}.leap-connect-intro{margin:0 0 16px;max-width:850px}
+.leap-contact-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}.leap-member-list{display:grid;gap:16px}.leap-member{background:#fff;border:1px solid #dcd1d7;border-radius:14px;padding:22px}.leap-member-heading{display:flex;align-items:center;gap:14px;margin-bottom:12px}.leap-avatar{display:grid;place-items:center;background:#f3e7ed;color:#671c34;border-radius:50%;width:48px;height:48px;font-size:15px;font-weight:700;flex-shrink:0}.leap-member h3{font-size:21px;margin:0 0 3px}.leap-member p{font-size:14px;line-height:1.65;color:#584c54}.leap-member-heading p{font-size:12px;margin:0}.leap-member-route{border-top:1px solid #e9dfe4;margin-top:16px;padding-top:14px}.leap-member-route strong{font-size:13px;color:#671c34}.leap-member-route p{font-size:13px;margin:5px 0 12px}.leap-member .button{white-space:normal;text-align:center}.leap-ocr{margin:0;align-self:start}.leap-ocr h3{font-size:21px;margin:8px 0}.leap-ocr p{font-size:14px;line-height:1.65}.leap-ocr .contact-line{display:block;margin:10px 0;overflow-wrap:anywhere}.leap-ocr .contact-save-actions{margin-top:16px}.leap-scope{font-size:12px;line-height:1.6;color:#584c54;margin:16px 0}.leap-source{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid #dcd1d7;padding-top:16px;margin-top:20px;font-size:11px;color:#66515e}
+@media(max-width:1100px){.leap-hero{grid-template-columns:1fr;gap:20px}.leap-apply{border-left:0;border-top:1px solid #986779;padding:18px 0 0}}
+@media(max-width:700px){.leap-hero{padding:22px}.leap-hero h1{font-size:30px}.leap-contact-grid,.leap-activities{grid-template-columns:1fr}.leap-activities{gap:8px}.leap-activities article{padding:12px 0 6px}.leap-member{padding:18px}.leap-about .section-line{align-items:flex-start;flex-direction:column;gap:8px}.leap-apply-button{width:100%;text-align:center}}
+/* Phone input text stays readable without focus zoom; long filenames wrap. */
+@media(max-width:900px){
+ .side-bottom select{font-size:16px}
+ .file-name,.event-notes,.message p{overflow-wrap:anywhere}
+ .document-list .entry>div{min-width:0;max-width:100%}
+ .document-list .actions{flex-wrap:wrap}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "nextstep-colorado",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NextStep youth and caregiver resource prototype",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/verify-delivery.mjs source && node scripts/verify-delivery.mjs web"
+  }
+}

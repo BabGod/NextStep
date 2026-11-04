@@ -1,0 +1,6 @@
+# Preserve the recovered source and bundled skill bytes across Windows/Linux clones.
+* -text
+*.png binary
+*.ico binary
+*.pdf binary
+

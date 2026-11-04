@@ -1,0 +1,33 @@
+# NextStep on iPhone
+
+## Use the app
+
+Open the deployed HTTPS address in docs/STATUS.md in Safari. Sign in with the same ChatGPT account when the private Site requests it. Choose a youth/caregiver route, or skip the optional setup. Use Share → Add to Home Screen and choose Open as Web App if offered. Test reopening the icon before relying on it. Saved data is local to that Safari/web-app storage; this has not been tested on your physical iPhone yet.
+
+## Work on the code from your phone
+
+1. Update ChatGPT on your PC and iPhone and use the same account and workspace.
+2. In the desktop app, open Settings → Connections → Control this Mac or PC → Set up/Add. Complete the remote-access verification and scan its QR code with the iPhone. Labels may vary by installed version.
+3. On iPhone, open Codex (or Remote on versions using that label), select this PC and continue the NextStep chat. Use G:/AI/Documents/Codex/NextStep as the project folder for future coding chats.
+4. Keep the PC awake, online and the desktop app running. The app's keep-awake connection setting can help when available. No router port forwarding is needed.
+5. Ask: “Use $unlazy to work on NextStep. Read AGENTS.md and docs/STATUS.md. Edit and test the app, then deploy the verified update to its existing private Site.”
+
+The phone is a control surface. Files, shell commands and skills run on the connected PC. An iPad Pro is not required for this workflow. A separate ordinary iPhone ChatGPT chat does not automatically have this PC's source or tools.
+
+## How an update reaches your phone
+
+Phone prompt → connected PC → edit and test source → Git commit/push → deploy the verified Site version → refresh Safari.
+
+This setup does not automatically deploy on every save or Git push. It also does not synchronize user profiles/documents between PC and phone. Code updates and personal-data synchronization are different features.
+
+Official setup: https://learn.chatgpt.com/docs/remote-connections (read November 4, 2026).
+
+## Physical phone check
+
+- Open the private link and complete sign-in.
+- Complete/skip onboarding, open Resources and LEAP, save a sample resource and reopen it.
+- Open a reference PDF; test contact and calendar exports before relying on iOS imports.
+- Close and reopen Safari/Home Screen and confirm the sample profile persists.
+- Send a follow-up in the connected PC chat from the phone and confirm Codex reads this repository and unlazy.
+
+These actions need the actual iPhone; desktop verification cannot certify them.
