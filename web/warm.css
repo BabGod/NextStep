@@ -114,3 +114,15 @@ input:not([type=checkbox]):not([type=file]),select,textarea{border-color:#bca99b
  .contact-first-resource .detail-facts{display:block;padding:4px 14px}
  .contact-first-resource .detail-facts>div{padding:8px 0;border-right:0}
 }
+/* Summaries explain the destination before the reader opens it. */
+.resource-summary{background:var(--paper);border:1px solid #e4d9cb;border-radius:9px;padding:13px 15px;margin:10px 0}
+.content .resource-summary p{font-size:14px;line-height:1.7;color:var(--ink);margin:0}
+.content .resource-summary p+p{margin-top:10px}
+.resource-detail .detail-document{display:block}
+.resource-detail .detail-document-copy{min-width:0}
+.resource-detail .detail-document h3{font-size:17px;line-height:1.4;margin:6px 0 8px;color:var(--accent)}
+.resource-detail .detail-document .document-actions{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:0;min-width:0}
+.resource-detail .detail-document .document-actions .text-link{font-size:13px;min-height:44px}
+.resource-detail .detail-document .contact-save-actions{margin:0}
+.resource-detail .faq-questions details>.resource-summary{margin:8px 0 12px}
+@media(max-width:600px){.resource-summary{padding:12px}.content .resource-summary p{font-size:14px;line-height:1.65}}

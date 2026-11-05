@@ -1,3 +1,21 @@
+# Fuller resource summaries preview - November 5, 2026
+
+The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now has fuller descriptions under its crimson resource headings. All 45 linked items across 20 resources and 12 document entries across seven GAL reference topics have original briefs of 39–59 words. The OCR youth library and feedback entries explain their distinct purposes. Generated descriptions for all 12 selectable facilities and case-district directories are fuller, and five FAQ answers are expanded. Browsing tiles remain compact.
+
+Summaries appear in tan panels using the same paper color as the surrounding app, with dark text and natural height. Open link/Open PDF actions sit below the text. Resource overview and next-step paragraphs use the same treatment. Contacts remain above the reading content; citations remain at the bottom. No URLs, contact data, legal excerpts or PDF bytes were changed. AGENTS.md and docs/RESOURCE-EDITORIAL.md establish the continuing standard: substantive headings, digestible explanations of content/use, primary-source checking, meaningful audience distinctions and no filler or invented details.
+
+The item-by-item review is in docs/verification/resource-summary-review.json. Some CDHS/CDLE production pages returned 403; indexed department mirrors corroborated general descriptions while production links were preserved. Certain OCR/Google Drive downloads and Title 22 were unavailable to the research tool. Those entries are limited to the purpose supported by publisher pages, previously reviewed catalog information and related primary guidance; no unverified form fields, eligibility rules, fees or new legal conclusions were introduced. The preserved adjudication packet was read locally. This review does not certify that every third-party site or PDF opens on the phone.
+
+Preview version 4: appgprj_6aec2ca75c948191981feed54955dd5e~appgver_0083185105f88191a0a3bf443cce08f8. Deployment appgdep_6aec41a3589c81918e93fb1315c364e9 succeeded from preview source bb8295aa2785b03d101410c479966498596bd5ed at 2026-11-05T08:43:21Z, environment revision 1. The preview remains owner-private. Anonymous access returns 401/Sign in required. The supported private-service diagnostic verified all 96 assets, ten rejected PIN attempts followed by a successful unlock, session checks, origin checks, logout and PDF ranges. See docs/verification/resource-summaries-preview-http.json.
+
+The source checks cover all 20 rendered resource pages across the four routes, all seven GAL topics, the 57 linked summaries, all 12 facility-description variants, escaped markup and a negative control rejecting thin captions. A data-integrity digest preserves contacts, URLs, legal excerpts and other catalog fields. Existing document persistence/failure, content exclusions, contact/calendar and source-preservation checks pass. The generated preview Worker passes 247 assertions and is 9,566,637 gzip bytes. No dependency or service was added.
+
+GATES-RESOURCE-SUMMARIES.md: four met, one unmet, zero abandoned. Actual phone reading comfort, panel appearance and Braeden’s preference remain pending; Browser Use still cannot verify its saved permissions, so no rendered phone QA was performed. Preview review is required before promotion. The prior iPhone document/calendar interaction limits also remain unresolved.
+
+The shared production Site remains version 4; its version number is separate from preview version 4. GitHub main is unchanged at 2b586b6d6eb205e3ca48572720befcc6128fd0aa. Source work remains on codex/warm-design-preview. No main push or production deployment was performed. Earlier records below are historical.
+
+---
+
 # Documents and resource layout preview - November 5, 2026
 
 Private sample: https://nextstep-design-preview.blbabcock03.chatgpt.site. Refresh/reopen to load version 3. Contacts now appear immediately below resource introductions, redundant introductory labels are removed, reading sections have white surfaces and tighter spacing, and background facts/source citations sit in a collapsed footer. The same order applies to the DYS FAQ, with facility information before the questions. Contact actions and source content remain available.

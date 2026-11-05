@@ -1,0 +1,660 @@
+{
+  "reviewed": "2026-11-05",
+  "method": "Primary-source reading with documented access limits; prior catalog used only where explicitly noted. Editorial review distinguishes destination purpose, audience and next step.",
+  "preservedDataSha256": "024fcfb9b33a779ba2154781497d89806a5f529f580f7300e93422312622b711",
+  "items": [
+    {
+      "key": "211:0",
+      "title": "Search local services",
+      "url": "https://search.211colorado.org/",
+      "summarySha256": "76c860242cb2c6d82e5336938cd71de88de93588a8a355dbacdbce4ad3d214a2",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://search.211colorado.org/",
+        "https://www.211colorado.org/"
+      ],
+      "scopeNote": "Search shell only; official main page establishes location/category search and service categories."
+    },
+    {
+      "key": "211:1",
+      "title": "211 contact options",
+      "url": "https://www.211colorado.org/",
+      "summarySha256": "9406b59c0cdeba855c8c1b71f1003823f325e90c1a2e83360262f480014ee3e8",
+      "wordCount": 48,
+      "supportingSources": [
+        "https://www.211colorado.org/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "dys-faq:0",
+      "title": "DYS frequently asked questions",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-faqs",
+      "summarySha256": "776dd3c6e033fb6387527ae58e07f7f900e9a8492cf4765a38d08d166feefbfd",
+      "wordCount": 46,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-faqs",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/division-of-youth-services-faqs"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "royal-rise:0",
+      "title": "Make a youth referral",
+      "url": "https://www.royalforyouth.org/client-referals",
+      "summarySha256": "45a9f7ab3e37dc9b6d411bccce19e72e95347a7922ab08074120e2aa60c0120a",
+      "wordCount": 52,
+      "supportingSources": [
+        "https://www.royalforyouth.org/client-referals",
+        "https://www.royalforyouth.org/royal-rise"
+      ],
+      "scopeNote": "Referral destination unreadable; provider program page identifies mentoring and links its referral route. No intake fields, costs or availability inferred."
+    },
+    {
+      "key": "halo-youth:0",
+      "title": "New client intake form",
+      "url": "https://forms.zohopublic.com/haloreentry/form/HaloYouthIntake/formperma/kX8vd_Sa1ZX7otoOcp8_0lNYhRX1YW_j33EWScwA6U4",
+      "summarySha256": "d28b18ac2a03d99c1a41a5468aea3897a136f6c2bbceec32f1534f737034d231",
+      "wordCount": 53,
+      "supportingSources": [
+        "https://forms.zohopublic.com/haloreentry/form/HaloYouthIntake/formperma/kX8vd_Sa1ZX7otoOcp8_0lNYhRX1YW_j33EWScwA6U4",
+        "https://haloreentry.com/services"
+      ],
+      "scopeNote": "Provider services page supports program description and links intake; embedded form fields not inspected or described."
+    },
+    {
+      "key": "yfc-denver:0",
+      "title": "Prairie Vista mentoring",
+      "url": "https://yfcdenver.org/ministries/prairie-vista-youth-services-center/",
+      "summarySha256": "0996f426ad39eef00e70bcda0c2a5311682e55017a5c82013ee0d094d8ec717b",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://yfcdenver.org/ministries/prairie-vista-youth-services-center/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "yfc-denver:1",
+      "title": "Mentoring program overview",
+      "url": "https://yfcdenver.org/ministry/mentoring/",
+      "summarySha256": "04273958773f41d79bc7cbef0ec12ad0e8a57e45ba5d8c04ba5da1aebd82631e",
+      "wordCount": 53,
+      "supportingSources": [
+        "https://yfcdenver.org/ministry/mentoring/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "friends-youth:0",
+      "title": "Program descriptions",
+      "url": "https://friendsforyouth.com/programs/",
+      "summarySha256": "3703f89aacb77adceef9571616bbb2e794416ad87f271f6c184cba01522b74b9",
+      "wordCount": 53,
+      "supportingSources": [
+        "https://friendsforyouth.com/programs/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "friends-youth:1",
+      "title": "Contact the program",
+      "url": "https://friendsforyouth.com/contact/",
+      "summarySha256": "109d57749e276aae68f49b7455d141a0a1bf3f1bb71d877fd6a56f928230a3af",
+      "wordCount": 47,
+      "supportingSources": [
+        "https://friendsforyouth.com/contact/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "dys-family:0",
+      "title": "DYS family handbook",
+      "url": "https://coloradocpo.org/wp-content/uploads/2020/06/Family-Handbook-5th-Edition-2020.pdf",
+      "summarySha256": "a9ffef2b86b8e02d408216f2092a515622ab4bf0918e01006963e9ea80732cfa",
+      "wordCount": 55,
+      "supportingSources": [
+        "https://coloradocpo.org/wp-content/uploads/2020/06/Family-Handbook-5th-Edition-2020.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "dys-family:1",
+      "title": "Current family information & handbooks",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients",
+      "summarySha256": "f3de005ebd9e1490e197f5df5da0218301e9db495ee6260a83f0cddcbde4ee54",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/families-of-youth-services-clients"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "dys-centers:0",
+      "title": "All DYS residential centers",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers",
+      "summarySha256": "5b65b7e906f240ba572e7c2469c2a0c33c6f0ef9699918b192bbba8f00920f58",
+      "wordCount": 51,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-residential-youth-centers"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "gal-lists:0",
+      "title": "All district appointment lists",
+      "url": "https://coloradochildrep.org/attorneys/attorneys-help-center/",
+      "summarySha256": "90427ce4cf3aaeac6736826f4217c0ea83f1b1a8b6d1a99851c4086c0065c1c4",
+      "wordCount": 53,
+      "supportingSources": [
+        "https://coloradochildrep.org/attorneys/attorneys-help-center/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "dys-records:0",
+      "title": "General youth file · English",
+      "url": "https://drive.google.com/file/d/1X20u9CgBCmJuSxq1CTIN7_dKmGNh03Bf/view?usp=sharing",
+      "summarySha256": "d2f352096faf4fca5b60aba538ba0d399b283916362117020a2cefe4eca0d6f7",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1X20u9CgBCmJuSxq1CTIN7_dKmGNh03Bf/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-records:1",
+      "title": "General youth file · Español",
+      "url": "https://drive.google.com/file/d/1Q19KbsA_bVCtVwuMduoN3J_4IdqJP5_L/view?usp=sharing",
+      "summarySha256": "b7b1b71adbd7382c6444cc938037375ae213deefb86aa969c46a89bf7f7f7dc4",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1Q19KbsA_bVCtVwuMduoN3J_4IdqJP5_L/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-records:2",
+      "title": "Education records · English",
+      "url": "https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing",
+      "summarySha256": "1edb2009cf217ac8f6d6716554749cbb131be2362ecd771108e73469afab4f56",
+      "wordCount": 47,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-records:3",
+      "title": "Education records · Español",
+      "url": "https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing",
+      "summarySha256": "b9f7dda0622f91bfd37a506a3409779128f1ca7b49c4fc140295da11b86b6117",
+      "wordCount": 46,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-records:4",
+      "title": "All forms & instructions",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests",
+      "summarySha256": "da01b22fead8798da0e643ff42543de45c81577713cadecae90a293e77137675",
+      "wordCount": 48,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "dys-records:5",
+      "title": "Records request fee schedule",
+      "url": "https://drive.google.com/file/d/1Ux9RPFbQj7fLEW2cF8eHM7_pqpeZVzaP/view",
+      "summarySha256": "36364000c0f1933a5dc0ac608b9f6139d6abeb6375c5c46810d0cf192e79e87d",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1Ux9RPFbQj7fLEW2cF8eHM7_pqpeZVzaP/view"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "court-records:0",
+      "title": "Record/document request form",
+      "url": "https://www.coloradojudicial.gov/recorddocument-request-form",
+      "summarySha256": "0268a1df47b260da83333609fb4311344b91f4975bed0223b96a784eb0c4ef73",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/recorddocument-request-form"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "cpo:0",
+      "title": "CPO information for parents & youth",
+      "url": "https://coloradocpo.org/wp-content/uploads/2020/06/CPO-onepager-parent-ENG-062320-screen.pdf",
+      "summarySha256": "e12bd0aeae19a8292ae4ddc4a2688d9cb07e94b14eab99d8599264a8e4800090",
+      "wordCount": 54,
+      "supportingSources": [
+        "https://coloradocpo.org/wp-content/uploads/2020/06/CPO-onepager-parent-ENG-062320-screen.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "cpo:1",
+      "title": "File a complaint",
+      "url": "https://coloradocpo.org/complaint-form/",
+      "summarySha256": "9d3c2629245d3133d41ddcbe51e82d770c78abb8729b9227d6571da7813cb56b",
+      "wordCount": 51,
+      "supportingSources": [
+        "https://coloradocpo.org/complaint-form/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "cpo:2",
+      "title": "Outreach materials",
+      "url": "https://coloradocpo.org/outreach-materials/",
+      "summarySha256": "3fb13c1f4e54878d90db6f54c04948e2137a7ef329896bb77d0a15e5bafaa679",
+      "wordCount": 51,
+      "supportingSources": [
+        "https://coloradocpo.org/outreach-materials/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "adjudication-packet:0",
+      "title": "Consequences of Adjudication",
+      "url": "resources/Consequences-of-Adjudication-2019-Edition.pdf",
+      "summarySha256": "8d311344222da9cc6d22680d30710bfc4a0e55a6efc6b33a7009f9518c5f91e4",
+      "wordCount": 57,
+      "supportingSources": [
+        "resources/Consequences-of-Adjudication-2019-Edition.pdf"
+      ],
+      "scopeNote": "Preserved local 2019 PDF title, disclaimer and contents read with bundled pypdf. No PDF bytes changed."
+    },
+    {
+      "key": "checklist:0",
+      "title": "LEAP Transition to Adulthood Checklist",
+      "url": "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/?wpdmdl=17799",
+      "summarySha256": "365c79f1c0d11788a636f103c043599376f015dd161f86ce08374a19a52c512a",
+      "wordCount": 54,
+      "supportingSources": [
+        "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/?wpdmdl=17799",
+        "https://coloradochildrep.org/youth/for-youth/"
+      ],
+      "scopeNote": "Direct download unavailable. OCR publication/library listing and the preserved reviewed catalog establish document purpose; no unverified form fields or new legal rules added."
+    },
+    {
+      "key": "checklist:1",
+      "title": "Checklist publication page",
+      "url": "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/",
+      "summarySha256": "ab79aaa956fa0c932ffb3e4bf24e227aa1bfd1d672d4d217e014ff8970b4552c",
+      "wordCount": 47,
+      "supportingSources": [
+        "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/",
+        "https://coloradochildrep.org/youth/for-youth/"
+      ],
+      "scopeNote": "Direct download unavailable. OCR publication/library listing and the preserved reviewed catalog establish document purpose; no unverified form fields or new legal rules added."
+    },
+    {
+      "key": "ocr-youth:0",
+      "title": "What to expect from your GAL in a juvenile delinquency case",
+      "url": "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
+      "summarySha256": "eed298505f514628f6f85ac53e7ff5de4581bd3219875504ab16e00a018a2bac",
+      "wordCount": 57,
+      "supportingSources": [
+        "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
+        "https://coloradochildrep.org/youth/for-youth/"
+      ],
+      "scopeNote": "Direct download unavailable. OCR publication/library listing and the preserved reviewed catalog establish document purpose; no unverified form fields or new legal rules added."
+    },
+    {
+      "key": "ocr-youth:1",
+      "title": "OCR youth resource library",
+      "url": "https://coloradochildrep.org/youth/for-youth/",
+      "summarySha256": "d39dbd7ffe244cc2c00322b84554b998d155a3abafb6500a3c7e44a623aab85c",
+      "wordCount": 59,
+      "supportingSources": [
+        "https://coloradochildrep.org/youth/for-youth/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "ocr-youth:2",
+      "title": "Youth feedback & input",
+      "url": "https://coloradochildrep.org/youth/feedback/",
+      "summarySha256": "00a8aca715679c0fb57633aafb2ea47c538d968d90199402958bcf8d3084a7b2",
+      "wordCount": 56,
+      "supportingSources": [
+        "https://coloradochildrep.org/youth/feedback/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "coverage:0",
+      "title": "Health First Colorado Member Handbook · English",
+      "url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf",
+      "summarySha256": "1472504ad5f0770807a1a610922f41166587d72ff645531c1ee8cd651ad57c2f",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "coverage:1",
+      "title": "Manual del miembro · Español",
+      "url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
+      "summarySha256": "c6f23c32385bf0e452ea1d1acc31a84ec7446d3c7ec04af39829ab2dd2121941",
+      "wordCount": 51,
+      "supportingSources": [
+        "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "coverage:2",
+      "title": "Apply or manage coverage in PEAK",
+      "url": "https://co.gov/PEAK",
+      "summarySha256": "419de6f9cfaf0413450ed7e7c5d053d2139c47db6fbf728069726c788c3def27",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://co.gov/PEAK",
+        "https://www.healthfirstcolorado.gov/apply-now/",
+        "https://www.healthfirstcolorado.gov/get-help/"
+      ],
+      "scopeNote": "Official Health First Colorado pages establish PEAK application/status/account functions; no account opened or submitted."
+    },
+    {
+      "key": "coverage:3",
+      "title": "Find a doctor or dentist",
+      "url": "https://www.healthfirstcolorado.gov/find-doctors/",
+      "summarySha256": "116b3a1432ea3d54fd9f851fcebccc678a88316a8ea2fa5949ca66042096af83",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.healthfirstcolorado.gov/find-doctors/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "coverage:4",
+      "title": "Application assistance near you",
+      "url": "https://www.healthfirstcolorado.gov/get-help",
+      "summarySha256": "3208b75e3dbf9bc5a15eb07e29d623cb8252a24bdee190531c4aca53a1b689f9",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.healthfirstcolorado.gov/get-help"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "work:0",
+      "title": "Training for youth",
+      "url": "https://cdle.colorado.gov/jobs-training/youth/training-for-youth",
+      "summarySha256": "9ec9ae7b16d35879b3c277b916ab055bc3245c47f2c1d09d055a58cb5efaf236",
+      "wordCount": 52,
+      "supportingSources": [
+        "https://cdle.colorado.gov/jobs-training/youth/training-for-youth",
+        "https://cdle.nxt-dev.colorado.gov/jobs-training/youth/training-for-youth"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed training description corroborates navigation and service categories; exact eligibility rules are intentionally not reproduced."
+    },
+    {
+      "key": "work:1",
+      "title": "Find a workforce center",
+      "url": "https://cdle.colorado.gov/jobs-training/workforce-centers",
+      "summarySha256": "43b25b623da7a54cec1231b44b74c7571415e16a808e3398fc3964eb52606d89",
+      "wordCount": 52,
+      "supportingSources": [
+        "https://cdle.colorado.gov/jobs-training/workforce-centers",
+        "https://cdle.nxt-dev.colorado.gov/jobs-training/youth/training-for-youth"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed training description corroborates navigation and service categories; exact eligibility rules are intentionally not reproduced."
+    },
+    {
+      "key": "work:2",
+      "title": "Youth jobs & training hub",
+      "url": "https://cdle.colorado.gov/jobs-training/youth",
+      "summarySha256": "93c42732d7702609f287100195cd3f6b02e2d9358b25ee13be1cd3b0a3c2bc29",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://cdle.colorado.gov/jobs-training/youth",
+        "https://cdle.nxt-dev.colorado.gov/jobs-training/youth/training-for-youth"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed training description corroborates navigation and service categories; exact eligibility rules are intentionally not reproduced."
+    },
+    {
+      "key": "dys-education:0",
+      "title": "DYS education programs & frequently asked questions",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-education",
+      "summarySha256": "14c2d43309b5df47098fe0ab33c6e4cffd2f2328d069526bdfb1ff0ba758e27d",
+      "wordCount": 54,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-education",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/division-of-youth-services-education"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "dys-education:1",
+      "title": "Education records · English",
+      "url": "https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing",
+      "summarySha256": "1edb2009cf217ac8f6d6716554749cbb131be2362ecd771108e73469afab4f56",
+      "wordCount": 47,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-education:2",
+      "title": "Education records · Español",
+      "url": "https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing",
+      "summarySha256": "b9f7dda0622f91bfd37a506a3409779128f1ca7b49c4fc140295da11b86b6117",
+      "wordCount": 46,
+      "supportingSources": [
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing"
+      ],
+      "scopeNote": "Google Drive body unavailable or viewer-only. Publisher form categories and instructions corroborate the purpose; form fields, signature rules and exact fees are not asserted."
+    },
+    {
+      "key": "dys-education:3",
+      "title": "Records request instructions",
+      "url": "https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests",
+      "summarySha256": "66fea5cd47060195cca967e88a13427a6aa9059fa33ffade90b1b1fedba94176",
+      "wordCount": 47,
+      "supportingSources": [
+        "https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests",
+        "https://cdhs.nxt-dev.colorado.gov/our-services/youth-services/dys-records-requests"
+      ],
+      "scopeNote": "Production fetch returned 403. Department indexed copy and prior reviewed catalog support this general description; no staff or eligibility updates inferred from the mirror."
+    },
+    {
+      "key": "urban-peak:0",
+      "title": "Get connected with Urban Peak",
+      "url": "https://www.urbanpeak.org/find-help-now",
+      "summarySha256": "a400a0f4abcb72a5c95fb939d3a6e770aa7a7af26e52606743b96b40c1656793",
+      "wordCount": 52,
+      "supportingSources": [
+        "https://www.urbanpeak.org/find-help-now"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "urban-peak:1",
+      "title": "Programs & services",
+      "url": "https://www.urbanpeak.org/services",
+      "summarySha256": "989ef5f978f380251c5c1ac3f02e69b6e1e8569af18331fbf2fa2bb15f257e06",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.urbanpeak.org/services"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "requirements:0",
+      "title": "Public defender office directory",
+      "url": "https://www.coloradodefenders.us/offices/",
+      "summarySha256": "28f8bbf65067f77ced9cbaed297821bc67a1f54946c01a7d424dfd097f887457",
+      "wordCount": 53,
+      "supportingSources": [
+        "https://www.coloradodefenders.us/offices/"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "requirements:1",
+      "title": "What to expect from a GAL in a juvenile delinquency case",
+      "url": "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
+      "summarySha256": "eed298505f514628f6f85ac53e7ff5de4581bd3219875504ab16e00a018a2bac",
+      "wordCount": 57,
+      "supportingSources": [
+        "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
+        "https://coloradochildrep.org/youth/for-youth/"
+      ],
+      "scopeNote": "Direct download unavailable. OCR publication/library listing and the preserved reviewed catalog establish document purpose; no unverified form fields or new legal rules added."
+    },
+    {
+      "key": "gal/gal-role:0",
+      "title": "GAL duties · Chief Justice Directive 04-06",
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf",
+      "summarySha256": "66559a02672107302f9676270a8b26840243a2d70054cb13840e72567612c2e9",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/gal-role:1",
+      "title": "Children’s Code · 2026",
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "summarySha256": "ff6877003a9aa91593c5f88de3e84d2791933da94d243b2b3157dfe5736a1571",
+      "wordCount": 39,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-19.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/gal-communication:0",
+      "title": "GAL duties · Chief Justice Directive 04-06",
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf",
+      "summarySha256": "66559a02672107302f9676270a8b26840243a2d70054cb13840e72567612c2e9",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/detention-hearings:0",
+      "title": "Children’s Code · 2026",
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "summarySha256": "ff6877003a9aa91593c5f88de3e84d2791933da94d243b2b3157dfe5736a1571",
+      "wordCount": 39,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-19.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/juvenile-records:0",
+      "title": "Children’s Code · 2026",
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "summarySha256": "ff6877003a9aa91593c5f88de3e84d2791933da94d243b2b3157dfe5736a1571",
+      "wordCount": 39,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-19.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/juvenile-expungement:0",
+      "title": "JDF 301 · Juvenile expungement instructions",
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2025-02/JDF301.pdf",
+      "summarySha256": "6e5a94b5ce019a0573f365b6fa0e1bccb0f2ad3f4fe2bf60522ed66cb8ab8352",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/sites/default/files/2025-02/JDF301.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/juvenile-expungement:1",
+      "title": "Expungement instructions · official page",
+      "url": "https://www.coloradojudicial.gov/self-help-and-forms/self-help-forms/how-expunge-juvenile-delinquency-records",
+      "summarySha256": "ce484ba8286de038346b2dcee2de2e9ceb0d7da9b39c3d2a4467caaf425b820a",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/self-help-and-forms/self-help-forms/how-expunge-juvenile-delinquency-records"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/juvenile-expungement:2",
+      "title": "Children’s Code · 2026",
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "summarySha256": "ff6877003a9aa91593c5f88de3e84d2791933da94d243b2b3157dfe5736a1571",
+      "wordCount": 39,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-19.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/education-return:0",
+      "title": "Justice-engaged youth education guidance",
+      "url": "https://ed.cde.state.co.us/fs/resource-manager/view/9c20ee40-28ff-4a93-87c0-233d49bcf419",
+      "summarySha256": "695d39fd9e573768ba0200610c08b2b11fa9aed6eb0c206b59254c2b8d85fbe7",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://ed.cde.state.co.us/fs/resource-manager/view/9c20ee40-28ff-4a93-87c0-233d49bcf419"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/education-return:1",
+      "title": "Education law · 2026",
+      "url": "https://olls.info/crs/crs2026-title-22.pdf",
+      "summarySha256": "6c7a221080310cae3c76208e0fe67a6c8bc3bb9da66cbf3ffad91aa5d4f5373f",
+      "wordCount": 49,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-22.pdf",
+        "https://ed.cde.state.co.us/fs/resource-manager/view/9c20ee40-28ff-4a93-87c0-233d49bcf419"
+      ],
+      "scopeNote": "Statute download unavailable. Retains previously verified article reference; CDE guidance corroborates topic. Navigation description adds no legal conclusion."
+    },
+    {
+      "key": "gal/gal-after-release:0",
+      "title": "Children’s Code · 2026",
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "summarySha256": "ff6877003a9aa91593c5f88de3e84d2791933da94d243b2b3157dfe5736a1571",
+      "wordCount": 39,
+      "supportingSources": [
+        "https://olls.info/crs/crs2026-title-19.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "gal/gal-after-release:1",
+      "title": "GAL duties · Chief Justice Directive 04-06",
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf",
+      "summarySha256": "66559a02672107302f9676270a8b26840243a2d70054cb13840e72567612c2e9",
+      "wordCount": 50,
+      "supportingSources": [
+        "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf"
+      ],
+      "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    }
+  ]
+}

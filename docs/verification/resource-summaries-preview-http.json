@@ -1,0 +1,691 @@
+{
+  "checkedAt": "2026-11-05T08:44:10.147Z",
+  "mode": "private-service",
+  "url": "https://nextstep-design-preview.blbabcock03.chatgpt.site",
+  "entryPage": true,
+  "fourDigitNumericInput": true,
+  "mobileFormPolicyVerified": true,
+  "rejectedRetriesBeforeValidPin": 10,
+  "wrongCodeRejected": true,
+  "validCodeAccepted": true,
+  "cookieFlags": true,
+  "originRejected": true,
+  "tamperedCookieRejected": true,
+  "logoutVerified": true,
+  "pdfRangeVerified": true,
+  "files": 96,
+  "results": [
+    {
+      "path": "/app.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/assets/ocr-logo-white.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/assets/ocr-logo.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/assets/ocr-mark.ico",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/assets/ocr-mark.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/compact-tiles.css",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/data.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/device-formats.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/document-library.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/editorial.css",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/gal-contact-data.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/gal-resources.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/illustrations.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/index.html",
+      "anonymousStatus": 200,
+      "authorizedStatus": 200,
+      "exactBytes": false,
+      "verified": true
+    },
+    {
+      "path": "/leap-data.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/matched-document-data.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/news-data.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/news-presentation.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/packet-asset.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resource-details.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/Consequences-of-Adjudication-2019-Edition.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/dys-youth-handbook.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/dys-youth-handbook.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/dys-youth-handbook.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-1.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-1.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-1.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-10.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-10.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-10.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-11.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-11.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-11.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-12.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-12.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-12.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-13.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-13.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-13.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-14.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-14.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-14.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-15.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-15.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-15.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-16.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-16.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-16.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-17.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-17.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-17.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-18.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-18.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-18.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-19.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-19.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-19.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-2.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-2.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-2.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-20.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-20.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-20.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-21.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-21.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-21.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-22.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-22.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-22.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-23.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-23.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-23.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-3.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-3.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-3.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-4.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-4.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-4.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-5.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-5.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-5.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-6.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-6.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-6.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-7.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-7.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-7.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-8.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-8.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-8.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-9.js",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-9.pdf",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/resources/matched/ocr-district-9.png",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/styles.css",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    },
+    {
+      "path": "/warm.css",
+      "anonymousStatus": 401,
+      "authorizedStatus": 200,
+      "exactBytes": true,
+      "verified": true
+    }
+  ]
+}

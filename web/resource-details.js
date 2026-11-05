@@ -6,15 +6,15 @@ window.RESOURCE_DETAILS={
   facts:[['For','Parents & guardians during detention'],['Scope','Statewide DYS guidance'],['Format','Official webpage · online']],
   summary:['A starting point for common questions during your youth’s stay. DYS publishes one FAQ covering detention and other stages of DYS involvement.','The FAQ is statewide. Your youth’s center can explain its local procedures.'],
   faq:[
-   ['How do visits and phone calls work?','DYS encourages family contact. Youth can call approved contacts; call procedures and visiting hours vary by center.'],
-   ['Can my youth receive mail?','Youth can send and receive mail. Mail may be inspected for contraband. Ask the center about permitted publications.'],
-   ['What about belongings or gifts?','DYS provides clothing and hygiene items. Ask the center which personal items or gifts are permitted.'],
-   ['Does school continue during detention?','DYS’s FAQ describes education provided by the local school district during detention.'],
-   ['Who can I contact with a concern?','Start with the center’s administrators. DYS also points families to the independent Colorado Child Protection Ombudsman.']
+   ['How do visits and phone calls work?','DYS encourages contact with family and other approved people. Youth can make outgoing calls, while visiting schedules and call procedures differ between centers. Check the center’s current instructions so you know who can participate and how to arrange contact.'],
+   ['Can my youth receive mail?','Youth can send and receive mail, and DYS describes inspection for contraband and safety concerns. Individual centers may have rules about magazines or other publications. Ask staff for the mailing instructions and approved items before sending something to the youth.'],
+   ['What about belongings or gifts?','DYS supplies clothing and personal hygiene items during placement. Rules for additional belongings and special-occasion gifts depend on the youth center. Check with staff before purchasing, mailing or bringing an item so you know what the center permits.'],
+   ['Does school continue during detention?','School continues during detention through the local school district serving the center. DYS describes education in commitment separately, so the two settings should not be confused. Ask the education team about the youth’s current classes, records and any existing learning supports.'],
+   ['Who can I contact with a concern?','The center’s administrators can explain local procedures and respond to questions about a youth’s stay. DYS also directs families with concerns about services or well-being to the independent Child Protection Ombudsman. Choose the contact that fits the issue you want addressed.']
   ],
   start:'Open the detention and general facilities sections of the full FAQ. Use your selected facility links below for local information.',
   contacts:[{label:'Your youth’s facility',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers',linkLabel:'Find facility contacts & visiting information'}],
-  links:[{title:'DYS frequently asked questions',url:'https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-faqs',kind:'Official webpage · online',desc:'Read the complete statewide FAQ. This is a webpage, not a facility-specific PDF.'}],
+  links:[{title:'DYS frequently asked questions',url:'https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-faqs',kind:'Official webpage · online',desc:"DYS answers common questions about detention, commitment and everyday life in its youth centers. Topics include education, family contact, mail, belongings and religious activities. Start with the section that matches your youth’s situation, then check with their center about local procedures, approved contacts and visiting arrangements."}],
   sources:[['DYS frequently asked questions','https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-faqs']]
  },
 
@@ -23,7 +23,7 @@ window.RESOURCE_DETAILS={
   summary:['Royal Rise describes individual mentoring inside juvenile detention facilities, with visits, phone calls and video contact. Mentoring can continue after release.','Mentors offer life coaching, goal planning and support with community connections.'],
   start:'Call or use the referral page. Ask whether the program can work with your youth’s facility, who can refer, and what costs or coverage apply.',
   contacts:[{label:'R.O.Y.A.L. Mentoring Group',phone:'720-532-5519',email:'info@royalforyouth.org',address:'1980 S Quebec St #102, Denver, CO 80231'}],
-  links:[{title:'Make a youth referral',url:'https://www.royalforyouth.org/client-referals',kind:'Online referral',desc:'Open the provider’s referral page to ask about getting connected.'}],
+  links:[{title:'Make a youth referral',url:'https://www.royalforyouth.org/client-referals',kind:'Online referral',desc:"This is the provider’s starting point for referring a young person to R.O.Y.A.L. Mentoring Group. Royal Rise describes mentoring, life coaching and support for youth in the community and in detention. Use the referral route to discuss the youth’s goals and ask which program, service area and participation requirements fit their situation."}],
   sources:[['Royal Rise program','https://www.royalforyouth.org/royal-rise']]
  },
  'halo-youth':{
@@ -31,7 +31,7 @@ window.RESOURCE_DETAILS={
   summary:['HALO works with youth affected by incarceration, detention, probation and other system involvement. It describes building mentoring relationships while youth are still incarcerated.','After release, support includes one-to-one mentoring, peer coaching and connections to practical resources.'],
   start:'Contact HALO or open its new-client intake form. Ask about your youth’s facility, age, service area and current openings before completing an intake.',
   contacts:[{label:'HALO Youth Reentry',phone:'719-644-4387',email:'jpavlik@haloreentry.com',address:'685 Citadel Drive E, Suite 312, Colorado Springs, CO 80909'}],
-  links:[{title:'New client intake form',url:'https://forms.zohopublic.com/haloreentry/form/HaloYouthIntake/formperma/kX8vd_Sa1ZX7otoOcp8_0lNYhRX1YW_j33EWScwA6U4',kind:'Online form',desc:'HALO’s intake form, linked from its services page.'}],
+  links:[{title:'New client intake form',url:'https://forms.zohopublic.com/haloreentry/form/HaloYouthIntake/formperma/kX8vd_Sa1ZX7otoOcp8_0lNYhRX1YW_j33EWScwA6U4',kind:'Online form',desc:"HALO links this intake form for young people seeking its support. Its services include mentoring before release, reentry planning, life skills and connections to education and employment resources. Contact the program if you need help deciding whether it fits your needs or completing the intake; submitting a form does not confirm a place."}],
   sources:[['HALO services & contacts','https://haloreentry.com/services']]
  },
  'yfc-denver':{
@@ -39,7 +39,7 @@ window.RESOURCE_DETAILS={
   summary:['Denver Area Youth for Christ’s Juvenile Justice Ministry offers mentoring and chaplaincy in youth facilities. Its Prairie Vista page specifically describes voluntary one-to-one mentoring.','This is a Christian program. Its activities include faith conversations and Bible study; ask how mentoring and religious activities are offered at your youth’s facility.'],
   start:'Call or email the ministry to ask about participation at your youth’s center. Confirm current access, availability and the youth’s interest.',
   contacts:[{label:'Denver Area Youth for Christ',phone:'303-843-0370',email:'info@yfcdenver.org',address:'16965 Pine Lane, Suite 200, Parker, CO 80134'},{label:'Prairie Vista ministry contact',email:'dluna@yfcdenver.org'}],
-  links:[{title:'Prairie Vista mentoring',url:'https://yfcdenver.org/ministries/prairie-vista-youth-services-center/',kind:'Facility program',desc:'Published description of voluntary mentoring at this detention center.'},{title:'Mentoring program overview',url:'https://yfcdenver.org/ministry/mentoring/',kind:'Program page',desc:'Read about the organization’s mentoring approach.'}],
+  links:[{title:'Prairie Vista mentoring',url:'https://yfcdenver.org/ministries/prairie-vista-youth-services-center/',kind:'Facility program',desc:"This page describes Youth for Christ’s work at Prairie Vista, including voluntary mentoring, pastoral care, small groups and religious activities. It also identifies a site chaplain to contact. Use it to understand the Christian setting and ask how a young person at this particular center can choose to participate."},{title:'Mentoring program overview',url:'https://yfcdenver.org/ministry/mentoring/',kind:'Program page',desc:"Youth for Christ explains its approach to matching a young person with a trusted adult mentor in the Denver area, including youth with system involvement. The page also contains information for prospective volunteers. Families seeking a mentor should use the program contact to ask about youth referrals, local availability and the faith-based setting."}],
   sources:[['Juvenile Justice Ministry','https://yfcdenver.org/ministry/juvenile-justice-ministry/'],['Prairie Vista program','https://yfcdenver.org/ministries/prairie-vista-youth-services-center/']]
  },
  'friends-youth':{
@@ -47,7 +47,7 @@ window.RESOURCE_DETAILS={
   summary:['Friends for Youth offers individual mentoring and Family Advocates and Mentoring (FAM). Its Success Journey program describes work with incarcerated youth.','The program website uses some older agency terminology. Ask staff specifically about support for youth currently in detention.'],
   start:'Contact staff about a youth referral, participating facilities, age limits and whether mentoring can begin before release.',
   contacts:[{label:'Friends for Youth',phone:'303-756-9285',email:'info@friendsforyouth.com',address:'Mailing address: PO Box 271034, Littleton, CO 80127'}],
-  links:[{title:'Program descriptions',url:'https://friendsforyouth.com/programs/',kind:'Program page',desc:'Read about individual mentoring, family advocacy and Success Journey.'},{title:'Contact the program',url:'https://friendsforyouth.com/contact/',kind:'Contact page',desc:'Use the published phone or email to ask about youth referrals.'}],
+  links:[{title:'Program descriptions',url:'https://friendsforyouth.com/programs/',kind:'Program page',desc:"Compare Friends for Youth’s individual mentoring, Family Advocates and Mentoring, and Success Journey programs. The descriptions explain how adult relationships, family support and community connections can help young people facing difficult transitions. Use this overview to identify a possible fit, then ask staff about current referrals and support during detention or after release."},{title:'Contact the program',url:'https://friendsforyouth.com/contact/',kind:'Contact page',desc:"Find the organization’s published phone number, email, mailing address and website contact form in one place. This is a practical next step after reading the program descriptions: explain whether you are seeking support for a youth or information about mentoring, and ask staff which referral route applies."}],
   sources:[['Programs','https://friendsforyouth.com/programs/'],['Contact details','https://friendsforyouth.com/contact/']]
  },
  'dys-family':{
@@ -55,7 +55,7 @@ window.RESOURCE_DETAILS={
   summary:['DYS describes parent-led virtual family support groups for adult family members with a current or past DYS connection, including a brief detention stay.','Family Advisory Councils give families a way to share experiences and suggestions with facility staff. Council availability varies by center.'],
   start:'Ask the family support contact about the next group and how to join. For a council, ask your youth’s center or behavioral health specialist who coordinates family involvement.',
   contacts:[{label:'Melinda Holt · family support groups',phone:'720-287-9455',email:'Melinda.Holt@state.co.us'},{label:'Colleen Krueger · family support groups',phone:'303-550-8190',email:'ColleenReillyKrueger@gmail.com'},{label:'Fitzgerald Clark · Family Advisory Councils',phone:'303-720-5589',email:'Fitzgerald.Clark@state.co.us',url:'https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients',linkLabel:'Council contacts on the DYS family page'}],
-  links:[{title:'DYS family handbook',url:'https://coloradocpo.org/wp-content/uploads/2020/06/Family-Handbook-5th-Edition-2020.pdf',kind:'PDF · 5th edition · 2020',desc:'66 pages about family involvement, visits and DYS services. Older edition hosted by CPO; confirm current procedures and contacts with DYS.',pdf:true},{title:'Current family information & handbooks',url:'https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients',kind:'Official DYS page',desc:'Current family information, council contacts and handbook links.'}],
+  links:[{title:'DYS family handbook',url:'https://coloradocpo.org/wp-content/uploads/2020/06/Family-Handbook-5th-Edition-2020.pdf',kind:'PDF · 5th edition · 2020',desc:"This family guide introduces the people and stages involved in DYS, along with family participation, staying in contact and preparing for a youth’s return to the community. Its contents page helps you find the topic you need without reading the whole booklet. This is the 2020 edition; confirm current procedures and contacts with the center.",pdf:true},{title:'Current family information & handbooks',url:'https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients',kind:'Official DYS page',desc:"The DYS family page brings together support groups, Family Advisory Councils, handbook links and information about education and family contact. It helps relatives find ways to stay involved and raise questions during a youth’s stay. Use the relevant section to locate the current program contact and learn how participation works."}],
   sources:[['DYS family information','https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients']]
  },
  'dys-centers':{
@@ -63,7 +63,7 @@ window.RESOURCE_DETAILS={
   summary:['Find the official page for a DYS center, including its contact information and facility-specific guidance.','Your selected facilities appear below. A case county does not determine where a youth is placed.'],
   start:'Contact the center directly about visiting, calls, mail and connecting with a staff member. Check its page before making travel plans.',
   contacts:[{label:'DYS center contacts',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers',linkLabel:'Choose a facility for its direct phone & address'}],
-  links:[{title:'All DYS residential centers',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers',kind:'Facility directory',desc:'Open a center’s page for its current contact details.'}],
+  links:[{title:'All DYS residential centers',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers',kind:'Facility directory',desc:"Use the statewide directory to find the official page for the center where a young person is staying. Individual center pages provide the appropriate starting point for contact details and local guidance. Check that you have the correct facility before asking about visits, calls, mail or connecting with a staff member."}],
   sources:[['Official center directory','https://cdhs.colorado.gov/our-services/youth-services/dys-residential-youth-centers']]
  },
  'gal-lists':{
@@ -71,7 +71,7 @@ window.RESOURCE_DETAILS={
   summary:['OCR’s public appointment lists contain attorney contact information by judicial district. Lists for the case counties you selected appear below.','An appointment list does not establish who is assigned to a case. Confirm the youth’s GAL with the court or existing case team.'],
   start:'Open the relevant district list to find a public contact. For questions about OCR or finding its directory, use the general office contact.',
   contacts:[{label:'OCR general office',phone:'303-860-1517',email:'info@coloradochildrep.org',address:'1300 Broadway, Suite 320, Denver, CO 80203'}],
-  links:[{title:'All district appointment lists',url:'https://coloradochildrep.org/attorneys/attorneys-help-center/',kind:'District map & documents',desc:'Choose any district to view the public appointment list.'}],
+  links:[{title:'All district appointment lists',url:'https://coloradochildrep.org/attorneys/attorneys-help-center/',kind:'District map & documents',desc:"OCR groups its public attorney appointment eligibility lists by judicial district and provides a district map and staff liaison information. Open the district connected with the youth’s case to look for a public attorney contact. A name on an eligibility list does not mean that attorney has been appointed to the youth’s case."}],
   sources:[['OCR appointment lists','https://coloradochildrep.org/attorneys/attorneys-help-center/'],['OCR contact details','https://coloradochildrep.org/contact/']]
  },
  'dys-records':{
@@ -79,7 +79,7 @@ window.RESOURCE_DETAILS={
   summary:['DYS processes requests for records from a youth’s time in its care. Different record categories have separate authorization forms.','Use DYS’s current forms and instructions. Ask the records unit which forms, signatures and fees apply to the records you want.'],
   start:'Start with the official instructions, then contact the records unit with process questions. Court documents are requested separately from the court.',
   contacts:[{label:'DYS Records Unit',phone:'719-225-5796',email:'cdhs_dys_records@state.co.us'}],
-  links:[{title:'General youth file · English',url:'https://drive.google.com/file/d/1X20u9CgBCmJuSxq1CTIN7_dKmGNh03Bf/view?usp=sharing',kind:'DYS authorization form',desc:'Open the DYS-linked document to view or download the form.'},{title:'General youth file · Español',url:'https://drive.google.com/file/d/1Q19KbsA_bVCtVwuMduoN3J_4IdqJP5_L/view?usp=sharing',kind:'DYS authorization form',desc:'Spanish version linked by DYS.'},{title:'Education records · English',url:'https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing',kind:'DYS authorization form',desc:'DYS’s form for education records.'},{title:'Education records · Español',url:'https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing',kind:'DYS authorization form',desc:'Spanish version linked by DYS.'},{title:'All forms & instructions',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests',kind:'Official DYS page',desc:'Includes medical, mental health, psychotherapy and substance use records forms.'},{title:'Records request fee schedule',url:'https://drive.google.com/file/d/1Ux9RPFbQj7fLEW2cF8eHM7_pqpeZVzaP/view',kind:'DYS document',desc:'Review fees and confirm the amount with the records unit.'}],
+  links:[{title:'General youth file · English',url:'https://drive.google.com/file/d/1X20u9CgBCmJuSxq1CTIN7_dKmGNh03Bf/view?usp=sharing',kind:'DYS authorization form',desc:"This English consent form is the DYS route for requesting general youth-file information. Use the records instructions alongside it to identify the information you need and check the required authorization. Education and health-related records have separate forms, so ask the Records Unit which categories apply before submitting a request."},{title:'General youth file · Español',url:'https://drive.google.com/file/d/1Q19KbsA_bVCtVwuMduoN3J_4IdqJP5_L/view?usp=sharing',kind:'DYS authorization form',desc:"This is the Spanish version of the consent form for general DYS youth-file information. It gives Spanish-speaking families the corresponding starting document for a request. Read it with the Records Unit’s instructions and confirm the required authorization; choosing this form does not also request every other category of records."},{title:'Education records · English',url:'https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing',kind:'DYS authorization form',desc:"Use this English authorization when seeking DYS education records, such as transcripts, education plans or evaluations. Be specific about the documents you need so the Records Unit can understand the request. Read the official instructions for the required signatures and submission process before sending the completed form."},{title:'Education records · Español',url:'https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing',kind:'DYS authorization form',desc:"This Spanish authorization is for requesting education information held by DYS. It is useful when a youth or family needs school records for planning, enrollment or a conversation with the school team. Identify the documents being sought and follow the official instructions for authorization and submission."},{title:'All forms & instructions',url:'https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests',kind:'Official DYS page',desc:"The official instructions explain how DYS handles youth-record requests and separates general, education and different health-related records. They link the current English and Spanish forms, completion tips, fee information and Records Unit contacts. Start here when you are unsure which form to use or how to submit it."},{title:'Records request fee schedule',url:'https://drive.google.com/file/d/1Ux9RPFbQj7fLEW2cF8eHM7_pqpeZVzaP/view',kind:'DYS document',desc:"DYS links this document to explain charges associated with youth-record requests. Read it while planning the scope of a request, and ask the Records Unit to clarify the expected cost before arranging payment. The schedule explains fees; it is separate from the authorization forms needed to request the records."}],
   sources:[['DYS records requests','https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests']]
  },
  'court-records':{
@@ -87,7 +87,7 @@ window.RESOURCE_DETAILS={
   summary:['The Colorado Judicial Branch provides an online record/document request form. It asks for the county, case information and the documents being requested.','The court reviews access and any fees. Sending a request does not automatically provide access to a juvenile case file.'],
   start:'Open the court’s form and read its instructions. For case-specific access questions, contact the clerk for the county handling the case.',
   contacts:[{label:'Court records contact',url:'https://www.coloradojudicial.gov/recorddocument-request-form',linkLabel:'Choose the county on the official request form'}],
-  links:[{title:'Record/document request form',url:'https://www.coloradojudicial.gov/recorddocument-request-form',kind:'Official online form',desc:'Prepare and submit a request on the court’s website.'}],
+  links:[{title:'Record/document request form',url:'https://www.coloradojudicial.gov/recorddocument-request-form',kind:'Official online form',desc:"The court’s form collects contact details, the case or party information you know, and the documents you are requesting. It also explains possible fees and access restrictions, including additional identification for some protected records. Use it for court documents; the clerk determines what can be released after reviewing the request."}],
   sources:[['Colorado Judicial Branch request form','https://www.coloradojudicial.gov/recorddocument-request-form']]
  },
  'cpo':{
@@ -95,7 +95,7 @@ window.RESOURCE_DETAILS={
   summary:['The Child Protection Ombudsman reviews concerns about services and conditions affecting youth in DYS and other child-serving systems. It can help families find information and understand whom to contact.','Call or use the complaint form to describe a concern. Interpreter and translation services are available.'],
   start:'Call during office hours or open the complaint form. The office does not accept walk-in complaints.',
   contacts:[{label:'Child Protection Ombudsman',phone:'720-625-8640',address:'1300 Broadway, Suite 430, Denver, CO 80203',hours:'Monday–Friday, 8 a.m.–5 p.m.',url:'https://coloradocpo.org/complaint-form/',linkLabel:'Open the complaint form'}],
-  links:[{title:'CPO information for parents & youth',url:'https://coloradocpo.org/wp-content/uploads/2020/06/CPO-onepager-parent-ENG-062320-screen.pdf',kind:'PDF · 1 page · 2020',desc:'An introduction to the office, common questions and how to contact it.',pdf:true},{title:'File a complaint',url:'https://coloradocpo.org/complaint-form/',kind:'Online form',desc:'Describe your concern directly to CPO.'},{title:'Outreach materials',url:'https://coloradocpo.org/outreach-materials/',kind:'English & Spanish documents',desc:'Browse the office’s downloadable information sheets.'}],
+  links:[{title:'CPO information for parents & youth',url:'https://coloradocpo.org/wp-content/uploads/2020/06/CPO-onepager-parent-ENG-062320-screen.pdf',kind:'PDF · 1 page · 2020',desc:"This one-page introduction explains how the Child Protection Ombudsman can help youth and families understand services, decisions and concerns about treatment or living conditions. It gives examples involving visits, discipline and access to information, plus ways to contact the office. Use it to decide whether CPO is a useful place to bring a concern.",pdf:true},{title:'File a complaint',url:'https://coloradocpo.org/complaint-form/',kind:'Online form',desc:"The complaint form asks you to describe your concern, identify the agency involved and provide contact information so CPO can follow up. It begins the office’s intake process rather than resolving a complaint immediately. Prepare a clear account of what happened and what you want help understanding before completing the form."},{title:'Outreach materials',url:'https://coloradocpo.org/outreach-materials/',kind:'English & Spanish documents',desc:"CPO’s outreach library offers short information sheets about the office and its work with parents and young people, with English and Spanish options. These are useful for sharing with a family member or support person who wants an introduction before making contact. Choose the audience and language that fit the reader."}],
   sources:[['CPO contacts','https://coloradocpo.org/contact/'],['CPO parent information sheet','https://coloradocpo.org/wp-content/uploads/2020/06/CPO-onepager-parent-ENG-062320-screen.pdf']]
  },
  'adjudication-packet':{
@@ -104,7 +104,7 @@ window.RESOURCE_DETAILS={
   summary:['This packet introduces possible consequences beyond a juvenile sentence. Use it as a reference when gathering questions and looking for more information.','It is a 2019 publication. Laws may have changed, and a consequence described in the packet does not necessarily apply to a particular youth.'],
   start:'Open the PDF or download your own copy. For information about a youth’s case, start with their defense attorney.',
   contacts:[{label:'Colorado State Public Defender · main office',phone:'303-764-1400',url:'https://www.coloradodefenders.us/',linkLabel:'Official website & office directory'}],
-  links:[{title:'Consequences of Adjudication',url:'resources/Consequences-of-Adjudication-2019-Edition.pdf',kind:'PDF · 67 pages · 2019 · offline',desc:'The original, unchanged packet supplied for this app.',pdf:true,offline:true}],
+  links:[{title:'Consequences of Adjudication',url:'resources/Consequences-of-Adjudication-2019-Edition.pdf',kind:'PDF · 67 pages · 2019 · offline',desc:"This reference describes ways a juvenile adjudication may affect life beyond the sentence, including records, school, employment and public benefits. Its contents and topic sections can help you prepare focused questions for a defense attorney. The preserved packet is the 2019 edition, so its legal details need to be checked against current law and the individual case.",pdf:true,offline:true}],
   sources:[['Colorado State Public Defender','https://www.coloradodefenders.us/']]
  },
 "211":{
@@ -141,13 +141,13 @@ window.RESOURCE_DETAILS={
       "title": "Search local services",
       "url": "https://search.211colorado.org/",
       "kind": "Online resource directory",
-      "desc": "Search by location and the kind of support you need."
+      "desc": "Find nearby help with food, housing, transportation, bills and other everyday needs by searching a service category and your location. This is useful when you know what support you need but do not know which organization provides it. Contact a promising provider to confirm its service area, requirements and availability."
     },
     {
       "title": "211 contact options",
       "url": "https://www.211colorado.org/",
       "kind": "Phone, text & online chat",
-      "desc": "Find current contact options and regional offices on the official site."
+      "desc": "211 offers several ways to connect with a resource navigator when searching on your own feels difficult. Its main page brings together phone, text and online options, along with categories of local assistance. Use it to explain what you need and ask for help finding a suitable service."
     }
   ],
   "sources": [
@@ -193,14 +193,14 @@ window.RESOURCE_DETAILS={
       "title": "LEAP Transition to Adulthood Checklist",
       "url": "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/?wpdmdl=17799",
       "kind": "PDF · 4 pages · source updated 2024",
-      "desc": "Download the checklist directly from OCR. Opens online; you can save a copy on your device.",
+      "desc": "LEAP’s planning checklist organizes practical steps toward adulthood, including important documents, money, housing, transportation, education and supportive relationships. Work through the sections that matter to you and identify people who can help with each step. Some referenced programs relate to foster-care experience, so check the fit before treating an item as an available benefit.",
       "pdf": true
     },
     {
       "title": "Checklist publication page",
       "url": "https://coloradochildrep.org/download/leap-transition-to-adulthood-checklist/",
       "kind": "Official OCR document page",
-      "desc": "Find the publisher’s download and update information."
+      "desc": "OCR’s publication page identifies the checklist and provides the publisher’s download and update information. Use this page when you want to check the source of a saved copy or find the download again. The checklist itself is the working document for organizing your next steps toward adulthood."
     }
   ],
   "sources": [
@@ -254,20 +254,20 @@ window.RESOURCE_DETAILS={
       "title": "What to expect from your GAL in a juvenile delinquency case",
       "url": "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
       "kind": "PDF · 1 page · May 2024",
-      "desc": "OCR’s guide to communication, contact, court participation and the GAL’s role.",
+      "desc": "OCR’s short youth-facing guide introduces what a guardian ad litem does in a juvenile delinquency case and the support a young person can expect from that role. Read it before a conversation with your GAL to help identify questions about communication and advocacy. Keep the GAL’s role separate from the defense attorney’s role in handling the allegations.",
       "pdf": true
     },
     {
       "title": "OCR youth resource library",
       "url": "https://coloradochildrep.org/youth/for-youth/",
       "kind": "Official resource library",
-      "desc": "Find guides grouped by case type and topic."
+      "desc": "OCR’s youth library gathers guides about court cases, the roles of GALs and Counsel for Youth, rights and planning for adulthood. It is useful when you want a clear starting point or a document to discuss with a trusted adult. Choose the guide that matches your case type; foster-care and dependency-and-neglect resources do not apply to every DYS youth."
     },
     {
       "title": "Youth feedback & input",
       "url": "https://coloradochildrep.org/youth/feedback/",
       "kind": "OCR feedback page",
-      "desc": "Learn how to share your experience with OCR."
+      "desc": "OCR offers different routes for sharing your experience: a survey about your GAL or Counsel for Youth, formal compliments or complaints, and directions for concerns about other agencies. The page also introduces LEAP as a way to contribute ideas for broader change. Choose the route that fits your goal so your feedback reaches the right place."
     }
   ],
   "sources": [
@@ -324,33 +324,33 @@ window.RESOURCE_DETAILS={
       "title": "Health First Colorado Member Handbook · English",
       "url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook.pdf",
       "kind": "PDF · 48 pages · English",
-      "desc": "Official handbook currently linked by Health First Colorado. Check the program website for updates.",
+      "desc": "The member handbook explains how Health First Colorado works, including finding providers, getting care, covered services and benefits for children and youth. It also describes complaints, appeals and member rights. Use the contents page to find your question, then contact the program for help with a specific coverage decision.",
       "pdf": true
     },
     {
       "title": "Manual del miembro · Español",
       "url": "https://www.healthfirstcolorado.gov/wp-content/uploads/2020/05/Health-First-Colorado-Member-Handbook-Spanish.pdf",
       "kind": "PDF · 48 pages · Español",
-      "desc": "Official Spanish-language member handbook.",
+      "desc": "This Spanish handbook explains Health First Colorado coverage, how to find care, benefits for children and young people, and member rights and responsibilities. It also includes sections on complaints and appeals. Use it when Spanish is the preferred reading language and keep the relevant pages available for conversations with the program.",
       "pdf": true
     },
     {
       "title": "Apply or manage coverage in PEAK",
       "url": "https://co.gov/PEAK",
       "kind": "Official benefits portal",
-      "desc": "Apply, update information and check application status on the state’s website."
+      "desc": "PEAK is Colorado’s online route to apply for benefits and manage an existing account. Health First Colorado directs people here to apply for coverage, check an application’s status and report account changes. Have the information requested by the official application ready; the program determines eligibility after reviewing the application."
     },
     {
       "title": "Find a doctor or dentist",
       "url": "https://www.healthfirstcolorado.gov/find-doctors/",
       "kind": "Provider directory",
-      "desc": "Contact a listed provider to confirm they accept new patients."
+      "desc": "Search for Health First Colorado or CHP+ doctors, dentists, pharmacies and other providers. This helps you identify possible care near you once you know your coverage. Because directory information is supplied by providers, call the office to confirm that it accepts your plan and is taking new patients before scheduling."
     },
     {
       "title": "Application assistance near you",
       "url": "https://www.healthfirstcolorado.gov/get-help",
       "kind": "Official application support",
-      "desc": "Use the program’s county and application-site links for local assistance."
+      "desc": "The help page separates PEAK technical support from assistance with applications and existing benefits. It links county offices, local application-assistance sites and member support options. Use it to find the right person when you are stuck on an application, cannot access your account or need help understanding the next step."
     }
   ],
   "sources": [
@@ -407,19 +407,19 @@ window.RESOURCE_DETAILS={
       "title": "Training for youth",
       "url": "https://cdle.colorado.gov/jobs-training/youth/training-for-youth",
       "kind": "Official program overview",
-      "desc": "Explore training supports and ask a local counselor about eligibility."
+      "desc": "CDLE describes training and employment support that may be available through youth workforce programs, such as school completion help, work readiness, mentoring and work experience. This is useful when you want a path toward employment but need preparation or support first. A local workforce counselor can explain current eligibility and available opportunities."
     },
     {
       "title": "Find a workforce center",
       "url": "https://cdle.colorado.gov/jobs-training/workforce-centers",
       "kind": "Statewide directory",
-      "desc": "Choose a local center for current services, contacts and referral steps."
+      "desc": "Find the workforce office serving your area so you can ask about job-search help, career planning, workshops and youth programs. A center can help you explore options rather than requiring you to choose a training course on your own. Contact the local office about appointments, available services and any documents to bring."
     },
     {
       "title": "Youth jobs & training hub",
       "url": "https://cdle.colorado.gov/jobs-training/youth",
       "kind": "Official youth resource hub",
-      "desc": "Find job-search, youth employment and training information."
+      "desc": "CDLE’s youth hub brings together starting points for employment and training information for young people. Use it to explore the available topics before choosing a specific program or contacting a workforce center. It is an information hub, so follow the relevant program’s instructions to learn about participation and next steps."
     }
   ],
   "sources": [
@@ -473,25 +473,25 @@ window.RESOURCE_DETAILS={
       "title": "DYS education programs & frequently asked questions",
       "url": "https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-education",
       "kind": "Official education information",
-      "desc": "Read the detention and commitment education guidance, then confirm your center’s current programs."
+      "desc": "DYS explains education during detention and commitment, including the role of local school districts, school credit, graduation pathways and special education. Its questions and answers help families understand what to ask the education team. Use the page when planning school continuity or discussing the records and support needed for a return to the community."
     },
     {
       "title": "Education records · English",
       "url": "https://drive.google.com/file/d/1OVf1eyv4JbQDRg4f9z9Jsp74rAfYBGOg/view?usp=sharing",
       "kind": "DYS authorization form",
-      "desc": "Open the official DYS-linked education records form to view or download it."
+      "desc": "Use this English authorization when seeking DYS education records, such as transcripts, education plans or evaluations. Be specific about the documents you need so the Records Unit can understand the request. Read the official instructions for the required signatures and submission process before sending the completed form."
     },
     {
       "title": "Education records · Español",
       "url": "https://drive.google.com/file/d/1dWnPj44NPDuu3Rs1kctWqbbw13PADpxS/view?usp=sharing",
       "kind": "DYS authorization form",
-      "desc": "Spanish education-records form linked by DYS."
+      "desc": "This Spanish authorization is for requesting education information held by DYS. It is useful when a youth or family needs school records for planning, enrollment or a conversation with the school team. Identify the documents being sought and follow the official instructions for authorization and submission."
     },
     {
       "title": "Records request instructions",
       "url": "https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests",
       "kind": "Official process & contacts",
-      "desc": "Review the current requirements before submitting a records request."
+      "desc": "The records page explains the request process, links the available authorization forms and identifies the DYS Records Unit. For school planning, use it alongside the education-records form to check how to describe and submit your request. It also distinguishes education records from other information held by DYS."
     }
   ],
   "sources": [
@@ -555,13 +555,13 @@ window.RESOURCE_DETAILS={
       "title": "Get connected with Urban Peak",
       "url": "https://www.urbanpeak.org/find-help-now",
       "kind": "Current service contacts",
-      "desc": "Find the shelter, day services and outreach contact options."
+      "desc": "Urban Peak’s help page is a starting point for young people who need a meal, a safer place to stay or someone to discuss their situation with. It directs you toward immediate contact and relevant services. Call the program to explain your needs and confirm where to go and what is available."
     },
     {
       "title": "Programs & services",
       "url": "https://www.urbanpeak.org/services",
       "kind": "Provider program overview",
-      "desc": "Read about the shelter age groups, housing and education/employment supports."
+      "desc": "Compare Urban Peak’s outreach, day services, shelter, housing and ongoing support for youth experiencing homelessness. The descriptions show how practical help connects with case management, education and employment goals. Use this overview to identify the kind of support you want to discuss, then contact staff about access and current availability."
     }
   ],
   "sources": [
@@ -621,13 +621,13 @@ window.RESOURCE_DETAILS={
       "title": "Public defender office directory",
       "url": "https://www.coloradodefenders.us/offices/",
       "kind": "County-based contact directory",
-      "desc": "Find regional office information. A directory listing does not confirm representation in a particular case."
+      "desc": "The Public Defender’s office directory helps you locate an office and its published contact details. Use it when you need to ask which office handles the youth’s case or how to reach defense counsel. The directory is a contact route; it does not itself confirm eligibility, representation or what a court order requires."
     },
     {
       "title": "What to expect from a GAL in a juvenile delinquency case",
       "url": "https://coloradochildrep.org/download/what-you-can-expect-from-your-guardian-ad-litem-gal-if-you-have-juvenile-delinquency-jd-case/?wpdmdl=17247",
       "kind": "PDF · 1 page · May 2024",
-      "desc": "OCR’s guide explains the GAL’s role and how it differs from a defense attorney.",
+      "desc": "OCR’s short youth-facing guide introduces what a guardian ad litem does in a juvenile delinquency case and the support a young person can expect from that role. Read it before a conversation with your GAL to help identify questions about communication and advocacy. Keep the GAL’s role separate from the defense attorney’s role in handling the allegations.",
       "pdf": true
     }
   ],
