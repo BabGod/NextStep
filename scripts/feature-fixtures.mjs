@@ -7,11 +7,11 @@ const require=createRequire(import.meta.url),F=require('../web/device-formats.js
 
 export async function checkFeatures({inspect}={}){
  const local=new Map(),nodes=new Map(),downloads=[],timers=[];let network=0,denyStorage=false;
- const node=id=>{if(!nodes.has(id))nodes.set(id,{value:'',files:[],textContent:'',innerHTML:'',disabled:false,classList:{add(){},remove(){}},querySelectorAll(){return []},focus(){},reset(){},reportValidity(){return true},showModal(){this.open=true},close(){this.open=false},setAttribute(){},scrollIntoView(){}});return nodes.get(id)};
+ const node=id=>{if(!nodes.has(id))nodes.set(id,{value:'',files:[],textContent:'',innerHTML:'',disabled:false,classList:{add(){},remove(){}},querySelectorAll(){return []},focus(){},addEventListener(){},reset(){},reportValidity(){return true},showModal(){this.open=true},close(){this.open=false},setAttribute(){},scrollIntoView(){}});return nodes.get(id)};
  const doc={getElementById:node,querySelector:()=>null,querySelectorAll:()=>[],hidden:false,body:{appendChild(a){a.attached=true}},createElement(tag){return {tag,click(){assert(this.attached,'Downloads attach their anchor before click');downloads.push({href:this.href,name:this.download})},remove(){this.attached=false}}}};
  const win={matchMedia:()=>({addEventListener(){}}),addEventListener(){}};
  const localStorage={getItem:k=>local.get(k)||null,setItem(k,v){if(denyStorage)throw Error('Quota exceeded');local.set(k,v)}};
- const context=vm.createContext({window:win,document:doc,localStorage,location:{protocol:'https:',href:'https://fixture.invalid/',hash:'',pathname:'/',search:''},history:{state:null,replaceState(s){this.state=s},pushState(s){this.state=s}},navigator:{},URL,URLSearchParams,Blob,File,TextEncoder,TextDecoder,Uint8Array,Intl,Date,Math,console,AbortController,atob,btoa,setTimeout(fn){timers.push(fn);return timers.length},clearTimeout(){},setInterval(){},scrollTo(){},fetch(){network++;throw Error('Unexpected network request')},CSS:{escape:s=>s}});
+ const context=vm.createContext({window:win,document:doc,localStorage,location:{protocol:'https:',href:'https://fixture.invalid/',hash:'',pathname:'/',search:''},history:{state:null,replaceState(s){this.state=s},pushState(s){this.state=s}},navigator:{},URL,URLSearchParams,Blob,File,TextEncoder,TextDecoder,Uint8Array,Intl,Date,Math,console,AbortController,atob,btoa,setTimeout(fn){timers.push(fn);return timers.length},clearTimeout(){},setInterval(){},scrollY:0,scrollTo(){},fetch(){network++;throw Error('Unexpected network request')},CSS:{escape:s=>s}});
  let fixtureSource='';
  const html=fs.readFileSync('web/index.html','utf8');
  const scripts=[...html.matchAll(/<script\b[^>]*src="([^"]+)"/g)].map(m=>m[1]);
@@ -19,7 +19,7 @@ export async function checkFeatures({inspect}={}){
   let source=fs.readFileSync('web/'+name,'utf8');
   if(name==='app.js'){
    assert(source.includes('save();restoreLocation();render();'),'Known fixture entry point');
-   source=source.replace('save();restoreLocation();render();',`window.fixture={detailLink,summaryPanel,facilityResource,galTopicPage,resourcePage,resourceCatalog,resetDocumentDatabase:()=>dbPromise=undefined,referenceDocument,matchedDocumentsSection,documentsPage,matchedDocumentPage,loadReferenceCopies,loadDocuments,referenceStore,referenceUrls,resetDocumentLinks,setDetail:id=>detailId=id,calendarContacts,calendarContactFields,bindCalendar,calendarDialog,eventCard,shareCalendar,peoplePage,galPersonCard,extras,roles,profile,fresh,save,saveMessageDraft,toggleSavedResource,onboardingSteps,onboarding,page,sidebar,refreshNews,normalizeNews,download,downloadUrl,shareContacts,uploadDocument,restoreLocation,contactExportData,matchedDocuments,downloadMatchedDocument,getState:()=>state,setActive:id=>state.active=id,setView:v=>view=v,getView:()=>view};`);
+   source=source.replace('save();restoreLocation();render();',`window.fixture={dashboard,homeProfiles,bind,navigate,switchProfile,addProfile,openDetail,detailLink,summaryPanel,facilityResource,galTopicPage,resourcePage,resourceCatalog,resetDocumentDatabase:()=>dbPromise=undefined,referenceDocument,matchedDocumentsSection,documentsPage,matchedDocumentPage,loadReferenceCopies,loadDocuments,referenceStore,referenceUrls,resetDocumentLinks,setDetail:id=>detailId=id,calendarContacts,calendarContactFields,bindCalendar,calendarDialog,eventCard,shareCalendar,peoplePage,galPersonCard,extras,roles,profile,fresh,save,saveMessageDraft,toggleSavedResource,onboardingSteps,onboarding,page,sidebar,refreshNews,normalizeNews,download,downloadUrl,shareContacts,uploadDocument,restoreLocation,contactExportData,matchedDocuments,downloadMatchedDocument,getState:()=>state,setActive:id=>state.active=id,setView:v=>view=v,getView:()=>view};`);
   }
   if(name==='app.js')fixtureSource=source;
   new vm.Script(source,{filename:name}).runInContext(context);
@@ -33,7 +33,7 @@ export async function checkFeatures({inspect}={}){
   for(const view of ['home','explore','saved','documents','people','calendar','leap','news','gal-resources','records','profile','sources']){
    app.setView(view);const html=app.page();assert(html&&html.length>100,role.id+' '+view);assert(!/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/u.test(html),'No rendered emoji');assert(!html.includes('<sample>'),'User text is escaped');screens++;
   }
-  const nav=app.sidebar();for(const name of ['calendar','documents','people','leap'])assert(nav.includes('data-nav="'+name+'"'));
+  const nav=app.sidebar();for(const name of ['home','explore','gal-resources','people','calendar'])assert(nav.includes('data-nav="'+name+'"'));const home=app.dashboard();for(const name of ['documents','news','leap','saved','records','profile'])assert(home.includes('data-nav="'+name+'"'));
  }
  const first=app.profile();first.saved.push('211');first.messages.push({id:'fixture-draft',to:'Sample advocate',body:'Fixture only',date:Date.now()});assert(app.save());
  const other=app.fresh();app.getState().profiles.push(other);app.setActive(other.id);assert.equal(app.profile().saved.length,0);assert.equal(app.profile().messages.length,0);app.setActive(first.id);

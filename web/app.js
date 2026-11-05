@@ -78,20 +78,34 @@ function names(ids,collection=D.counties){return ids.map(id=>collection.find(c=>
 function districtIds(){return [...new Set(profile().caseCounties.map(id=>D.counties.find(c=>c.id===id)?.district).filter(Boolean))]}
 function labelName(p){return p.nickname||(roles.find(r=>r.id===p.role)?.short||'My resource profile')}
 function navigate(v){view=v;search='';filter='all';editing=false;detailId=null;detailReturn=null;history.replaceState({view:v,profileId:profile().id},'',plainUrl());render();scrollTo(0,0);document.querySelector('h1')?.focus({preventScroll:true})}
-window.matchMedia('(max-width:900px)').addEventListener('change',()=>{if(document.querySelector('.menu-open'))document.getElementById('close-more')?.click()});
+
 function render(){
  resetDocumentLinks();
  const p=profile(),ids=onboardingSteps();
  if(!ids.includes(p.step)){p.step=ids.find(id=>id>p.step)??ids[0];save();}
- const title=({leap:'LEAP',news:'News','news-detail':'News summary',home:'For you',explore:'Resources',saved:'Saved resources',documents:'Documents',people:'Your people',calendar:'Calendar','gal-resources':'GAL Resources','gal-topic':'GAL reference',records:'Records',profile:'Your profile',onboarding:'Your starting point',resource:'Resource guide','matched-document':'Document library',sources:'About NextStep'})[view];
+ const title=({leap:'LEAP',news:'News','news-detail':'News summary',home:'Home',explore:'Resources',saved:'Saved resources',documents:'Documents',people:'Your people',calendar:'Calendar','gal-resources':'GAL Resources','gal-topic':'GAL reference',records:'Records',profile:'Your profile',onboarding:'Your starting point',resource:'Resource guide','matched-document':'Document library',sources:'About NextStep'})[view];
  document.getElementById('app').innerHTML='<div class="app-shell '+(view==='onboarding'?'is-onboarding':'')+'"><a class="skip-content" href="#content">Skip to content</a>'+sidebar()+'<main class="main"><header class="topbar"><div><span class="topbar-title">'+title+'</span><span class="topbar-profile">'+esc(labelName(p))+'</span></div><div class="topbar-actions"><span class="pill prototype-pill"><i class="dot"></i> Review prototype</span><button class="profile-avatar" data-nav="profile" aria-label="Open my profile">'+icon('user')+'</button></div></header><div class="content '+(view==='home'?'dashboard-content':'')+'" id="content" tabindex="-1">'+(view==='onboarding'?'<section class="onboarding-panel">'+onboarding()+'</section>':page())+'<footer class="footer-note"><span>Prepared for Chris Henderson · A project by Braeden</span><button class="quiet" data-nav="sources">About this demo & sources</button></footer></div></main></div>';
  document.querySelector('h1')?.setAttribute('tabindex','-1');bind();if(view==='documents'){loadDocuments();loadReferenceCopies(matchedDocuments())}else if(view==='matched-document'){const doc=referenceDocument(detailId);if(doc)loadReferenceCopies([doc])}
 }
 function sidebar(){
  const originView=(view==='resource'||view==='matched-document')?(detailReturn?.view||(view==='matched-document'?'documents':'explore')):view;
- const activeView=originView==='news-detail'?'news':originView==='gal-topic'?'gal-resources':originView;
+ const activeView=originView==='gal-topic'?'gal-resources':['home','explore','gal-resources','people','calendar'].includes(originView)?originView:'home';
  const item=([v,i,l])=>'<button data-nav="'+v+'" class="'+(activeView===v?'active':'')+'" '+(activeView===v?'aria-current="page"':'')+'>'+icon(i)+'<span>'+l+'</span></button>';
- return '<aside class="sidebar"><div class="brand"><img class="ocr-wordmark" src="assets/ocr-logo-white.png" alt="Colorado Office of the Child’s Representative"><div class="brand-title">NextStep<small>Youth & family resources</small></div></div><nav class="nav" aria-label="Main navigation"><div class="nav-main">'+[['home','home','For you'],['explore','compass','Resources'],['documents','folder','Documents'],['people','people','People'],['calendar','calendar','Calendar']].map(item).join('')+'</div><button class="mobile-more '+(['news','leap','gal-resources','gal-topic','saved','records','profile'].includes(activeView)?'active':'')+'" id="mobile-more" aria-expanded="false" aria-controls="nav-more" aria-label="More navigation">'+icon('more')+'<span>More</span></button><div class="nav-more" id="nav-more"><div class="more-heading">Your space <button id="close-more" aria-label="Close navigation">×</button></div><div class="nav-secondary">'+[['news','news','News'],['leap','people','LEAP'],['gal-resources','book','GAL Resources'],['saved','bookmark','Saved resources'],['records','file','Get my records'],['profile','user','My profile']].map(item).join('')+'</div><div class="side-bottom"><label for="profile-switch"><small>YOUR RESOURCE PROFILE</small></label><select id="profile-switch" aria-label="Switch profile">'+state.profiles.map(p=>'<option value="'+p.id+'" '+(p.id===state.active?'selected':'')+'>'+esc(labelName(p))+'</option>').join('')+'</select><button id="add-profile">＋ Add a profile</button><p>Selections and files stay with each profile.</p></div></div></nav></aside><button class="menu-scrim" id="menu-scrim" aria-label="Close navigation" tabindex="-1"></button>';
+ return '<aside class="sidebar"><div class="brand"><img class="ocr-wordmark" src="assets/ocr-logo-white.png" alt="Colorado Office of the Child’s Representative"><div class="brand-title">NextStep<small>Youth & family resources</small></div></div><nav class="nav" aria-label="Main navigation"><div class="nav-main">'+[['home','home','Home'],['explore','compass','Resources'],['gal-resources','book','GAL Resources'],['people','people','People'],['calendar','calendar','Calendar']].map(item).join('')+'</div></nav></aside>';
+}
+function homeProfiles(){
+ return '<section class="home-profiles" aria-label="Resource profiles"><label for="profile-switch">Current profile<select id="profile-switch" aria-label="Switch profile">'+state.profiles.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===state.active?'selected':'')+'>'+esc(labelName(p))+'</option>').join('')+'</select></label><button class="button secondary" id="add-profile">'+icon('user')+'Add profile</button><small>Each profile keeps its own selections and files on this device.</small></section>';
+}
+function switchProfile(id){
+ if(!state.profiles.some(p=>p.id===id))return false;
+ const previous=state.active;state.active=id;
+ if(!save()){state.active=previous;const select=document.getElementById('profile-switch');if(select)select.value=previous;return false;}
+ navigate(profile().ready?'home':'onboarding');return true;
+}
+function addProfile(){
+ const previous=state.active,p=fresh();state.profiles.push(p);state.active=p.id;
+ if(!save()){state.profiles=state.profiles.filter(x=>x.id!==p.id);state.active=previous;return false;}
+ navigate('onboarding');return true;
 }
 const steps=['Starting point','Case counties','DYS facilities','Your GAL','Extra topics','Your community','Age & timing','Your priorities','Making it work','Your profile'];
 function onboardingSteps(p=profile()){return steps.map((_,i)=>i).filter(i=>p.role!=='care-detention'||(i!==4&&i!==8))}
@@ -245,7 +259,7 @@ function resourceIncludes(id){
  return '<span>Overview</span>'+((d.contacts||[]).length?'<span>Contacts</span>':'')+((d.links||[]).some(l=>l.pdf||l.offline)?'<span>Documents</span>':'<span>Useful links</span>');
 }
 function openDetail(kind,id){
- const valid=kind==='news'?!!currentNewsItem(id):kind==='resource'?resourceCatalog().some(r=>r.id===id)&&window.RESOURCE_DETAILS[id]:kind==='document'?matchedDocuments().some(d=>d.id===id):galTopics().some(t=>t.id===id);
+ const valid=kind==='news'?!!currentNewsItem(id):kind==='resource'?resourceCatalog().some(r=>r.id===id)&&window.RESOURCE_DETAILS[id]:kind==='document'?!!referenceDocument(id):galTopics().some(t=>t.id===id);
  if(!valid)return;
  const previous={view,search,filter,galSearch,galFilter,newsQuery,newsCategory,newsSource,newsLimit,y:scrollY,focus:id,focusType:kind,profileId:profile().id,detail:detailId,returnTo:detailReturn};
  history.replaceState(previous,'',location.href);
@@ -261,7 +275,7 @@ function restoreLocation(){
  if(!profile().ready&&!onboardingSteps().includes(profile().step)){detailId=null;detailReturn=null;view='onboarding';history.replaceState(null,'',plainUrl());return;}
  const h=history.state,match=location.hash.match(/^#(resource|document|gal|news)\/([a-z0-9-]+)$/),same=h?.profileId===profile().id;
  if(same){newsQuery=h.newsQuery||'';newsCategory=h.newsCategory||'all';newsSource=h.newsSource||'all';newsLimit=Math.max(12,Number(h.newsLimit)||12);}
- if(match&&((match[1]==='news')||(match[1]==='resource'&&resourceCatalog().some(r=>r.id===match[2])&&window.RESOURCE_DETAILS[match[2]])||(match[1]==='document'&&matchedDocuments().some(d=>d.id===match[2]))||(match[1]==='gal'&&galTopics().some(t=>t.id===match[2])))){
+ if(match&&((match[1]==='news')||(match[1]==='resource'&&resourceCatalog().some(r=>r.id===match[2])&&window.RESOURCE_DETAILS[match[2]])||(match[1]==='document'&&referenceDocument(match[2]))||(match[1]==='gal'&&galTopics().some(t=>t.id===match[2])))){
   detailId=match[2];detailReturn=same?(h.returnTo||(h.detail?{...h}:null)):null;view=match[1]==='news'?'news-detail':match[1]==='gal'?'gal-topic':match[1]==='document'?'matched-document':'resource';
   if(same){search=h.search||'';filter=h.filter||'all';galSearch=h.galSearch||'';galFilter=h.galFilter||'all';}
  }else{
@@ -368,7 +382,7 @@ function resourcePage(){
 }
 
 
-function referenceDocument(id){return window.MATCHED_DOCUMENT_DATA.documents[id]||null}
+function referenceDocument(id){const docs=window.MATCHED_DOCUMENT_DATA.documents;return Object.prototype.hasOwnProperty.call(docs,id)?docs[id]:null}
 function matchedDocuments(p=profile()){
  const catalog=window.MATCHED_DOCUMENT_DATA,grouped=new Map();
  for(const id of ['dys-youth-handbook','adjudication-packet']){const doc=catalog.documents[id];if(doc)grouped.set(id,{...doc,facilities:[],counties:[]})}
@@ -406,16 +420,20 @@ function bindMatchedDocuments(){
  const picker=document.getElementById('directory-choice');if(picker)picker.onchange=()=>{const doc=referenceDocument(picker.value),host=document.getElementById('chosen-directory');host.innerHTML=doc?matchedDocumentCard(doc):'';bindMatchedDocuments();if(doc)loadReferenceCopies([doc])};
  const back=document.getElementById('document-back');if(back)back.onclick=()=>navigate('documents');
 }
-function documentHub(){
- return '<section class="document-hub" aria-label="Included documents"><div class="hub-heading"><span class="hub-icon">'+icon('folder')+'</span><span class="eyebrow">Ready when you need them</span></div><h2>Your document library</h2><div class="hub-items">'+['dys-youth-handbook','adjudication-packet'].map(id=>{const doc=referenceDocument(id);return '<a class="hub-item" href="#document/'+id+'" data-open-document="'+id+'">'+icon('file')+'<span><strong>'+esc(doc.title)+'</strong><small>'+esc(doc.edition)+'</small></span></a>'}).join('')+'<button class="hub-item" data-nav="documents">'+icon('people')+'<span><strong>GAL directories</strong><small>Browse by district</small></span></button></div><button class="quiet hub-all" data-nav="documents">Open all documents</button></section>';
-}
-function faqFeature(){
- return '<section class="faq-feature" aria-label="DYS frequently asked questions"><div class="feature-top"><span class="feature-icon">'+icon('question')+'</span><span class="eyebrow">For parents during detention</span><span class="feature-label">DYS guide</span></div><h2>Questions about<br>your youth’s stay?</h2><p>Start with DYS’s frequently asked questions about visits, calls, mail and everyday life.</p><div class="faq-topic-pills"><span>Visits & calls</span><span>Mail & belongings</span><span>Who to contact</span></div><a href="#resource/dys-faq" data-open-resource="dys-faq" class="button">Explore the DYS FAQ '+''+'</a><small>Statewide guidance · local rules vary by facility</small></section>';
-}
 function dashboard(){
- const p=profile(),parent=p.role==='care-detention',top=scored().filter(r=>r.id!=='dys-faq'&&(!r.counties||r.near)).slice(0,3);
- const heading=p.nickname?'Here for '+esc(p.nickname)+'.':parent?'Here for your family.':'Your next step starts here.';
- return '<section class="hero"><div><div class="eyebrow">'+(care()?'Connection through every step':'Your pace. Your path.')+'</div><h1>'+heading+'</h1><p>'+(parent?'Clear information. The right contacts. A place to keep it together.':'Resources and connections for the things that matter to you.')+'</p></div>'+illustration('path')+'</section>'+(parent?'<div class="dashboard-focus">'+faqFeature()+documentHub()+'</div>':'<div class="quick-grid dashboard-shortcuts">'+[['explore','compass','Find resources','Start with what you need'],['documents','folder','My documents','Your files in one place'],['people','people','My people','Keep your connections close']].map(([v,i,l,s])=>'<button class="quick" data-nav="'+v+'">'+icon(i)+'<span><strong>'+l+'</strong><small>'+s+'</small></span>'+''+'</button>').join('')+'</div>')+'<section class="dashboard-recommendations"><div class="section-line"><div><div class="eyebrow">Selected for this profile</div><h2>'+(parent?'Support worth exploring':'A few places to begin')+'</h2></div><button class="quiet" data-nav="explore">View all resources '+''+'</button></div><div class="resource-grid">'+top.map(r=>resourceCard(r,true)).join('')+'</div><div class="priority-note"><span class="priority-summary">'+(selectedPriorities(p).length?selectedPriorities(p).slice(0,3).map(id=>'<span data-priority="'+id+'">'+esc(topics.find(t=>t[0]===id)?.[1])+'</span>').join(''):'<span data-priority="">A statewide starting point</span>')+'</span><button class="quiet" data-edit="7">Edit your priorities</button></div></section>';
+ const p=profile(),top=scored().filter(r=>r.id!=='dys-faq'&&(!r.counties||r.near)).slice(0,4);
+ const shortcuts=[
+  ['documents','folder','Documents','Handbooks, directories and your files'],
+  ['news','news','News','Reviewed updates for youth and families'],
+  ['gal-resources','book','GAL Resources','Roles, rights and legal references'],
+  ['leap','people','LEAP','Lived experience and ways to take part'],
+  ['saved','bookmark','Saved resources',p.saved.length?p.saved.length+' saved for this profile':'Keep useful resources close'],
+  ['records','file','Get my records','Find request forms and instructions'],
+  ...(p.role==='care-detention'?[['resource:dys-faq','question','DYS questions','Family contact and everyday life']]:[]),
+  ['profile','user','My profile','Review your choices and preferences']
+ ];
+ const tiles=shortcuts.map(([target,art,title,description])=>'<button class="home-shortcut" '+(target.startsWith('resource:')?'data-open-resource="'+target.slice(9)+'"':'data-nav="'+target+'"')+'>'+icon(art)+'<span><strong>'+title+'</strong><small>'+description+'</small></span></button>').join('');
+ return '<section class="hero home-hero"><div><div class="eyebrow">NextStep</div><h1>'+(p.nickname?'Here for '+esc(p.nickname)+'.':'A place to begin.')+'</h1><p>Your guides, connections and next steps, together.</p></div>'+illustration('home')+'</section>'+homeProfiles()+'<section class="home-hub" aria-labelledby="home-hub-title"><div class="section-line"><h2 id="home-hub-title">Where would you like to go?</h2></div><div class="home-shortcut-grid">'+tiles+'</div></section><section class="dashboard-recommendations"><div class="section-line"><h2>Selected for you</h2><button class="quiet" data-nav="explore">All resources</button></div><div class="resource-grid">'+top.map(r=>resourceCard(r,true)).join('')+'</div><div class="priority-note"><span class="priority-summary">'+(selectedPriorities(p).length?selectedPriorities(p).slice(0,3).map(id=>'<span data-priority="'+id+'">'+esc(topics.find(t=>t[0]===id)?.[1])+'</span>').join(''):'<span data-priority="">A statewide starting point</span>')+'</span><button class="quiet" data-edit="7">Edit priorities</button></div></section>';
 }
 
 function explore(){const saved=view==='saved',parent=profile().role==='care-detention';if(!resourceFilters().some(([id])=>id===filter))filter='all';return '<div class="intro"><div><div class="eyebrow">'+(saved?'Keep what matters':'Find your kind of support')+'</div><h1>'+(saved?'Saved resources':'Explore resources')+'</h1><p>'+(saved?'Your own short list, ready when you need it.':parent?'Family involvement, advocacy, youth mentoring and case records for parents and guardians of detained youth.':'Browse every resource or narrow it to what would help today.')+'</p></div>'+(!saved?'<button class="button secondary" data-nav="saved">'+icon('bookmark')+'Saved resources</button>':'')+'</div>'+(!saved&&parent?'<div class="library-shortcut"><span>'+icon('folder')+' Your matched handbooks and GAL directories are in Documents.</span><button class="quiet" data-nav="documents">Open library</button></div>':'')+'<label class="field search"><span>Search resources</span><input id="resource-search" type="search" value="'+esc(search)+'" placeholder="'+(parent?'FAQs, groups, mentors, records…':'Housing, school, records…')+'"></label><div class="filter-row">'+resourceFilters().map(([id,l])=>'<button class="filter '+(filter===id?'active':'')+'" data-filter="'+id+'">'+l+'</button>').join('')+'</div><div id="resource-results">'+resourceResults()+'</div>'}
@@ -559,30 +577,10 @@ function recordsPage(){
 }
 function sourcesPage(){return '<div class="intro"><div><div class="eyebrow">Behind this draft</div><h1>Built around the next step.</h1><p>A Colorado DYS resource app concept prepared for Chris Henderson by Braeden.</p></div></div><div class="panel source-panel"><h2>What works in this web demo</h2><p>Optional onboarding, multiple counties and DYS facilities, GAL contacts with phone and email, saved resource contacts, separate profiles, resource matching, saved resources, document upload/download, a calendar for important dates, calendar/contact file exports and directions for finding the right records office.</p><p>This web version can be opened on phones and computers. Live messaging, identity checks, agency integrations, cloud backup, automatic device calendar sync and court submission are not connected in this demo.</p><h3>Made with Braeden’s starting point</h3><p>Braeden is a LEAP member and helped write OCR’s Transition to Adulthood Checklist. That work is a foundation for this resource navigator. This is a review prototype prepared for Chris Henderson. The OCR logo is included at Braeden’s direction.</p><h3>How matching works</h3><p>Selected priorities and access needs raise relevant resource categories. Your starting route selects which resources appear; your answers help order them. Service counties highlight location-specific providers; case counties suggest court-area contacts. Skipped answers keep general resources available. Age, language, interests and case labels are stored for planning; this demo does not use them to claim eligibility or provider accommodations.</p><h3>Visual identity</h3><p>OCR logo assets are sourced from <a href="https://coloradochildrep.org/" target="_blank" rel="noopener noreferrer">OCR’s official website</a>. The interface uses a maroon-and-white presentation palette; the official logo artwork is preserved.</p><h3>Directory sources · checked '+D.checked+'</h3><ul><li>'+external(D.districtSource,'Colorado Judicial Branch district directory')+' — 64 counties and 23 current districts.</li><li>'+external(D.mapSource,'US Atlas / Census-derived county geometry')+' — embedded for offline selection.</li><li>'+external(D.facilitySource,'DYS residential youth centers')+' — center names and regional suggestions; historical facility names can be added manually.</li><li>'+external('https://coloradochildrep.org/attorneys/attorneys-help-center/','OCR FY2027 appointment lists')+' — name suggestions from relevant appointment categories, with official list links for restrictions and contact details.</li></ul><p>Directories change. A saved GAL name is a user selection, not a verified assignment. Regional suggestions do not restrict DYS placement. Use source websites for current information.</p><h3>Detained-parent family resources · checked September 26, 2026</h3><p>'+external('https://cdhs.colorado.gov/our-services/youth-services/families-of-youth-services-clients','DYS family involvement')+', '+external('https://www.royalforyouth.org/royal-rise','Royal Rise')+', '+external('https://haloreentry.com/services','HALO Youth')+', '+external('https://yfcdenver.org/ministry/juvenile-justice-ministry/','Denver Area Youth for Christ')+' and '+external('https://friendsforyouth.com/programs/','Friends for Youth')+' provide starting points for family participation, peer support and mentoring. Provider pages explain current contacts and referral steps. Friends for Youth describes services in the Denver metro area.</p><h3>Your data in this demo</h3><p>Profiles and files stay in this browser on this device. They do not sync between your phone and computer. Clearing site data can remove them. Profiles are separated for organization; they are not separate authenticated accounts. Anyone using this demo in the same browser can switch profiles. Use sample data while reviewing the design.</p><p>Resource websites need an internet connection and have their own policies. This demo sends no profile data with the links. Closing the app does not delete your saved information.</p>'+(location.protocol==='https:'?'<p><a href="/access">Access settings and locking this browser</a></p>':'')+'</div>'}
 function bind(){
- const more=document.getElementById('mobile-more'),panel=document.getElementById('nav-more');
- function setMenu(open){
-  document.querySelector('.app-shell').classList.toggle('menu-open',open);more.setAttribute('aria-expanded',String(open));
-  for(const el of document.querySelectorAll('.main,.brand,.nav-main'))el.inert=open;
-  if(open){panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.setAttribute('aria-label','More navigation');panel.querySelector('[data-nav]')?.focus();}
-  else{panel.removeAttribute('role');panel.removeAttribute('aria-modal');panel.removeAttribute('aria-label');more.focus();}
- }
- more.onclick=()=>setMenu(more.getAttribute('aria-expanded')!=='true');
- document.getElementById('close-more').onclick=()=>setMenu(false);
- document.getElementById('menu-scrim').onclick=()=>setMenu(false);
- panel.onkeydown=e=>{
-  if(e.key==='Escape'){e.preventDefault();setMenu(false)}
-  if(e.key==='Tab'&&more.getAttribute('aria-expanded')==='true'){
-   const controls=[...panel.querySelectorAll('button,select,a[href]')].filter(el=>el.getClientRects().length);
-   const first=controls[0],last=controls[controls.length-1];
-   if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
-   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
-  }
- };
-
- 
  document.querySelectorAll('[data-nav]').forEach(el=>el.onclick=()=>navigate(el.dataset.nav));
- document.getElementById('profile-switch').onchange=e=>{state.active=e.target.value;save();navigate(profile().ready?'home':'onboarding')};
- document.getElementById('add-profile').onclick=()=>{const p=fresh();state.profiles.push(p);state.active=p.id;save();navigate('onboarding')};
+ const switcher=document.getElementById('profile-switch'),addProfileButton=document.getElementById('add-profile');
+ if(switcher)switcher.onchange=e=>switchProfile(e.target.value);
+ if(addProfileButton)addProfileButton.onclick=addProfile;
  document.querySelectorAll('[data-role]').forEach(el=>el.onclick=()=>{profile().role=el.dataset.role;save();render()});
  document.querySelectorAll('[data-field]').forEach(el=>el.oninput=()=>{if(el.type==='number'&&el.value!==''&&(!Number.isInteger(Number(el.value))||Number(el.value)<0||Number(el.value)>99)){el.setCustomValidity('Use a whole age from 0 to 99, or leave blank.');return;}el.setCustomValidity('');profile()[el.dataset.field]=el.value;save()});
  document.querySelectorAll('[data-status]').forEach(el=>el.onchange=()=>{profile()[el.dataset.status][el.dataset.id]=el.value;save()});

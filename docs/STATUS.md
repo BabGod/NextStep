@@ -1,3 +1,19 @@
+# Home and navigation preview - November 5, 2026
+
+The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now uses five primary tabs: Home, Resources, GAL Resources, People and Calendar. Your space and the More drawer are removed. Home presents compact shortcuts for Documents, News, GAL Resources, LEAP, Saved resources, Get my records and My profile, with the DYS questions shortcut retained for the detained-parent route. Phone shortcuts use two columns; the greeting panel is shorter and four recommendations follow the shortcuts.
+
+Documents opens its full separate library from Home. The handbook, adjudication packet, GAL directories, stored reference copies and uploads remain there, rather than being embedded in Home. Profile switching and Add profile are on Home; failed storage writes leave the original profile selected. During navigation checks, an existing directory Details bug was found and fixed: any known directory chosen in Documents can now open and reload even when it is outside the profile's selected districts. Unknown IDs and inherited object properties are rejected.
+
+Preview version 5: appgprj_6aec2ca75c948191981feed54955dd5e~appgver_74e642b5cea88191bbccf027259bc65c. Deployment appgdep_6aec48a5b2248191b567cc2e8b172efd succeeded at 2026-11-05T09:13:15Z from source bfae582087b6418ccad3b68b7755c3345ae314c4, environment revision 1. The owner-private audience is unchanged, with no external visitors. Anonymous access returns 401/Sign in required. The private-service diagnostic verified all 96 assets, ten rejected PIN attempts followed by successful unlock, session/origin handling, logout and PDF ranges. Reports: docs/verification/home-nav-preview-http.json and home-nav-preview-worker.json. The protected preview Worker passes 247 assertions and is 9,566,292 gzip bytes.
+
+Navigation fixtures exercise all four routes, the seven Home destinations, all five primary tabs, the contextual FAQ opener, document/GAL active states, directory reloads, profile creation/switching and storage-failure rollback. Document storage/catalog, contact/calendar, fuller resource summaries, content exclusions and source checks pass. Checks use synthetic data; no existing browser profile or document was changed. No dependency or service was added.
+
+GATES-HOME-NAV.md: three met, one unmet, zero abandoned. Braeden's iPhone appearance/tap review remains pending. Browser Use cannot verify its saved permissions, so no native phone or browser rendering verification is claimed. The prior document/calendar phone checks remain unresolved. This preview needs approval before promotion.
+
+The shared production Site remains version 4; GitHub main remains 2b586b6d6eb205e3ca48572720befcc6128fd0aa. Work stays on codex/warm-design-preview. No main push or production deployment was performed. Earlier records below are historical.
+
+---
+
 # Fuller resource summaries preview - November 5, 2026
 
 The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now has fuller descriptions under its crimson resource headings. All 45 linked items across 20 resources and 12 document entries across seven GAL reference topics have original briefs of 39–59 words. The OCR youth library and feedback entries explain their distinct purposes. Generated descriptions for all 12 selectable facilities and case-district directories are fuller, and five FAQ answers are expanded. Browsing tiles remain compact.
