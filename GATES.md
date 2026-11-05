@@ -45,10 +45,10 @@ GitHub follow-up: migrate the complete source and Git history to BabGod's privat
   EXPECT: NEXTSTEP_GITHUB_VERIFIED
   EVIDENCE: automatic-evidence=v1; definition-sha256=6250f2e5fba3443de5cda441c0b2296eea606c681a865466b0056d2ae23d946c; exit=0; EXPECT=matched; output-sha256=66742a7e9b9059496ce9db67ed51274d1c5b4648e8aab0d549e5de6beb294a5f; output-bytes=198; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
-- [x] G10: The access-code server fails closed and protects every app asset; valid sessions, rejection, expiry, rotation, logout and PDF ranges pass isolated tests without exposing credentials in the bundle.
+- [x] G10: The server protects every app asset with the requested four-digit PIN and unlimited retries; compatible phone form headers, valid sessions, rejection, expiry, rotation, logout and PDF ranges pass isolated tests without embedded runtime secrets.
   CHECK: node scripts/verify-access-gate.mjs
   EXPECT: NEXTSTEP_ACCESS_GATE_VERIFIED
-  EVIDENCE: automatic-evidence=v1; definition-sha256=308ffa0ad928be45c592811c640a2745459e9e8f2f58c62668c13a0e706a58eb; exit=0; EXPECT=matched; output-sha256=e99648875395442ffdf3af1a75b91a622ca523be71b531d4e5b06b97fb60ca60; output-bytes=525; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=308ffa0ad928be45c592811c640a2745459e9e8f2f58c62668c13a0e706a58eb; exit=0; EXPECT=matched; output-sha256=782b7412c164838dea93ae33787cb2c0d85027f03c8fc44eb24b58500cb53ae4; output-bytes=566; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
 - [ ] G11: The deployed URL opens the code entry page without ChatGPT sign-in and requires a valid code/session for every app asset, including direct file requests.
   EVIDENCE: pending deployment and fresh anonymous, incorrect-code and valid-code HTTP checks; physical iPhone checks remain separate in G6.

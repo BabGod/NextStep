@@ -11,7 +11,8 @@ const commonHeaders = {
   'Pragma': 'no-cache',
   'X-Content-Type-Options': 'nosniff',
   'X-Frame-Options': 'DENY',
-  'Referrer-Policy': 'no-referrer',
+  // HTML form navigation under no-referrer sends Origin:null, including iOS Chrome.
+  'Referrer-Policy': 'same-origin',
   'X-Robots-Tag': 'noindex, nofollow',
 };
 function response(body, status = 200, headers = {}) {
@@ -19,8 +20,8 @@ function response(body, status = 200, headers = {}) {
 }
 function gatePage(message = '', status = 200, unlocked = false, headers = {}) {
   // Only fixed server strings reach this page. No submitted value is reflected.
-  return response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>NextStep · Access code</title><style>
-  *{box-sizing:border-box}body{margin:0;min-height:100svh;background:#f4edf0;color:#29232a;font:17px/1.5 system-ui,sans-serif;display:grid;place-items:center;padding:24px;padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom))}main{width:100%;max-width:440px;background:#fff;border:1px solid #dcd1d7;border-radius:22px;padding:clamp(24px,6vw,40px);box-shadow:0 12px 40px #29232a10}h1{font-size:34px;line-height:1.15;letter-spacing:-1px;margin:0 0 16px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;color:#671c34;margin-bottom:14px}p{color:#584c54}label{display:block;font-weight:650;margin-top:24px}input{display:block;width:100%;font:18px/1.4 system-ui;letter-spacing:.04em;border:1px solid #9c7d8d;border-radius:10px;padding:14px;margin:8px 0 18px}button,.button{display:block;width:100%;border:0;border-radius:10px;background:#671c34;color:white;font:650 17px system-ui;padding:16px;text-align:center;text-decoration:none;cursor:pointer}a{color:#671c34}input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #d9a847;outline-offset:3px}.error{color:#9b2727}.hint{font-size:14px;margin:18px 0 0}.secondary{margin-top:12px;background:#f4edf0;color:#29232a}</style></head><body><main><div class="eyebrow">Your next step starts here</div><h1>NextStep</h1><p>${unlocked ? 'This browser is unlocked.' : 'Enter the access code shared with you to open NextStep.'}</p>${message ? `<p class="error" role="alert">${message}</p>` : ''}${unlocked ? '<a class="button" href="/">Open NextStep</a><form method="post" action="/__logout"><button class="secondary" type="submit">Lock this browser</button></form>' : '<form method="post" action="/__access"><label for="code">Access code</label><input id="code" name="code" type="password" autocomplete="current-password" autocapitalize="characters" spellcheck="false" maxlength="80" required aria-describedby="access-hint"><button type="submit">Open NextStep</button></form><p class="hint" id="access-hint">Ask the person who shared this app for the code. No ChatGPT account is needed.</p>'}</main></body></html>`, status, {
+  return response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>NextStep · Enter PIN</title><style>
+  *{box-sizing:border-box}body{margin:0;min-height:100svh;background:#f4edf0;color:#29232a;font:17px/1.5 system-ui,sans-serif;display:grid;place-items:center;padding:24px;padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom))}main{width:100%;max-width:440px;background:#fff;border:1px solid #dcd1d7;border-radius:22px;padding:clamp(24px,6vw,40px);box-shadow:0 12px 40px #29232a10}h1{font-size:34px;line-height:1.15;letter-spacing:-1px;margin:0 0 16px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;color:#671c34;margin-bottom:14px}p{color:#584c54}label{display:block;font-weight:650;margin-top:24px}input{display:block;width:100%;font:18px/1.4 system-ui;letter-spacing:.04em;border:1px solid #9c7d8d;border-radius:10px;padding:14px;margin:8px 0 18px}button,.button{display:block;width:100%;border:0;border-radius:10px;background:#671c34;color:white;font:650 17px system-ui;padding:16px;text-align:center;text-decoration:none;cursor:pointer}a{color:#671c34}input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #d9a847;outline-offset:3px}.error{color:#9b2727}.hint{font-size:14px;margin:18px 0 0}.secondary{margin-top:12px;background:#f4edf0;color:#29232a}</style></head><body><main><div class="eyebrow">Your next step starts here</div><h1>NextStep</h1><p>${unlocked ? 'This browser is unlocked.' : 'Enter the four-digit PIN shared with you.'}</p>${message ? `<p class="error" role="alert">${message}</p>` : ''}${unlocked ? '<a class="button" href="/">Open NextStep</a><form method="post" action="/__logout"><button class="secondary" type="submit">Lock this browser</button></form>' : '<form method="post" action="/__access"><label for="code">4-digit PIN</label><input id="code" name="code" type="password" autocomplete="current-password" inputmode="numeric" pattern="[0-9]{4}" spellcheck="false" maxlength="4" required aria-describedby="access-hint"><button type="submit">Open NextStep</button></form><p class="hint" id="access-hint">Ask the person who shared this app for the PIN. No ChatGPT account is needed.</p>'}</main></body></html>`, status, {
     'Content-Type': 'text/html; charset=utf-8',
     'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
     ...headers,
@@ -70,9 +71,6 @@ export function assetBytes(asset, assets) {
   return Uint8Array.from(atob(asset.base64), c => c.charCodeAt(0));
 }
 export function createHandler(assets, clock = () => Math.floor(Date.now() / 1000)) {
-  // Supplementary per-isolate throttling. The generated code has 100 bits of entropy;
-  // access control does not depend on a globally shared attempt counter.
-  const attempts = new Map();
   return {
     async fetch(request, env) {
       try {
@@ -85,22 +83,15 @@ export function createHandler(assets, clock = () => Math.floor(Date.now() / 1000
           if (request.headers.get('Origin') !== url.origin) return response('Request origin not allowed.', 403);
           if (url.pathname === '/__logout') return response(null, 303, { Location: '/access', 'Set-Cookie': `${COOKIE}=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=Lax` });
           if (!request.headers.get('Content-Type')?.toLowerCase().startsWith('application/x-www-form-urlencoded')) return response('Unsupported form format.', 415);
-          const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
-          for (const [key, value] of attempts) if (value.until <= now) attempts.delete(key);
-          const prior = attempts.get(ip);
-          if (prior && prior.count >= 8) return gatePage('Too many attempts. Wait a minute, then try again.', 429, false, { 'Retry-After': String(prior.until - now) });
           const body = await readSmallBody(request);
           if (body === null) return response('Form is too large.', 413);
           const form = new URLSearchParams(body); const codes = form.getAll('code');
           const code = codes.length === 1 ? normalizeCode(codes[0]) : '';
           const actual = await digest(code); let difference = 0;
           for (let i = 0; i < 64; i++) difference |= actual.charCodeAt(i) ^ env.NEXTSTEP_ACCESS_CODE_HASH.charCodeAt(i);
-          if (code.length < 16 || code.length > 64 || difference !== 0) {
-            if (attempts.size >= 512 && !prior) attempts.delete(attempts.keys().next().value);
-            attempts.set(ip, {count: (prior?.count || 0) + 1, until: prior?.until || now + 60});
-            return gatePage('That code did not work. Check it and try again.', 401);
+          if (!/^\d{4}$/.test(code) || difference !== 0) {
+            return gatePage('That PIN did not work. Check the four digits and try again.', 401);
           }
-          attempts.delete(ip);
           return response(null, 303, { Location: '/', 'Set-Cookie': await sessionCookie(env, url.origin, now) });
         }
         if (!['GET', 'HEAD'].includes(request.method)) return response('Method not allowed.', 405, { Allow: 'GET, HEAD' });
