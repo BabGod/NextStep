@@ -13,10 +13,10 @@
 - [x] C3: Remaining app and LEAP summaries are reviewed, writing guidance has no minimum word count, and integrated resource/news/access checks pass.
   CHECK: node scripts/verify-copy-integration.mjs
   EXPECT: NEXTSTEP_COPY_INTEGRATED
-  EVIDENCE: automatic-evidence=v1; definition-sha256=56f3ddd8d172ddde5998b40539f34c7064ebae204c18e3e6f16350a24cc73bf3; exit=0; EXPECT=matched; output-sha256=d3523d90ef088f2689f328e18fda7c84f13823a209c49d7051d39fbd05023c38; output-bytes=3727; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=2c59a07aa33f/35 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=56f3ddd8d172ddde5998b40539f34c7064ebae204c18e3e6f16350a24cc73bf3; exit=0; EXPECT=matched; output-sha256=dd9f6258cb01c48bcbe98b6177f310c5752b13cafa28920cf58f7e64c29a9e87; output-bytes=3727; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=2c59a07aa33f/35 entries
 
 - [x] C4: Root independently reviewed all summaries and confirmed plain language without redundant language labels or padding.
   EVIDENCE: Parent read all 115 resource fields and 65 GAL/news fields, requested and verified final filler/language-label cuts, and reviewed all resource cards, generated facility/district explanations, Documents introductions and LEAP copy. Both exact leaf ledgers reverified with zero failures and leases released. No minimum word or sentence rule remains. Copy comparison preserves noncopy data and app logic; sources, PDFs and legal quotations are unchanged.
 
-- [ ] C5: Corrected summaries are on private GitHub main and the existing PIN-protected shared app; exact deployed files verified.
-  EVIDENCE: pending
+- [x] C5: Corrected summaries are on private GitHub main and the existing PIN-protected shared app; exact deployed files verified.
+  EVIDENCE: Production version 7 / deployment appgdep_6aec5a84619881918b5b2722e1feb5d7 published source 5065fa77ffba56cfda830c3788c608948351b78e on November 5, 2026. Private GitHub main verified with the same source. Live PIN/session/origin/logout/PDF checks and all 96 deployed assets passed at 10:29:54Z. See copy-production-http.json, copy-production-worker.json and docs/releases/beta-1-release.json. No browser storage or PIN change.

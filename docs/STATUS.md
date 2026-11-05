@@ -1,3 +1,17 @@
+# Beta 1 and plain-language revision live — November 5, 2026
+
+NextStep is published at https://nextstep-braeden-demo.blbabcock03.chatgpt.site with PIN 3637. The first beta and subsequent copy revision are on private GitHub main. Production version 7 uses source 5065fa77ffba56cfda830c3788c608948351b78e; deployment appgdep_6aec5a84619881918b5b2722e1feb5d7 succeeded at 2026-11-05T10:29:30Z. The live 10:29:54Z check verified all 96 assets, repeated wrong PINs followed by successful unlock, session/origin controls, logout and PDF ranges. Release and rollback identities are in docs/releases/beta-1-release.json and beta-1-rollback.json. Subsequent documentation-only commits do not change deployed application bytes.
+
+Every resource overview, next step, linked description and FAQ answer was reviewed (115 fields), along with every GAL introduction/document/takeaway and news summary/preview (65 fields). Of these 180 fields, 113 were rewritten, including all 47 linked resource descriptions and all five FAQ answers. Resource cards, facility/district explanations and LEAP copy were also revised. Repeated language labels, generic instructions and filler were removed. The continuing editorial standard has no word or sentence minimum. Useful details, dated availability caveats, legal quotations, URLs, contact information and every original PDF remain intact.
+
+Both independent leaves were reverified and released. Integrated checks cover the revised copy, preserved noncopy data/app logic, all routes, document storage/failure handling, contact/calendar exports, source preservation and the protected Worker. A specific fixture confirms an older news cache is rejected and the current nine stories load after refresh. Users can refresh or reopen the existing app; profiles, contacts, dates and documents remain in the same browser storage.
+
+GATES-BETA.md and GATES-COPY.md each have five met gates, zero unmet and zero abandoned. This release does not close the historical native-phone verification gates: Browser Use cannot verify saved permissions, so rendered iPhone layouts and native file/calendar actions remain untested. Four external URLs retain documented limitations: Friends for Youth program/contact TLS failures and Medium/JURIST automated access challenges. Their evidence and fallbacks are in beta-link-decisions.json. The 132-target audit otherwise records 126 reachable targets and two non-browsing templates.
+
+The owner-private design sample remains the older preview, separate from this shared release. Earlier entries below are historical work records.
+
+---
+
 # First beta published; plain-language copy revision in progress — November 5, 2026
 
 The shared app is now beta 1 at https://nextstep-braeden-demo.blbabcock03.chatgpt.site, protected by the existing PIN. Production version 6 was deployed from 2147ae77bd21dfd1dbb80b534f5848a14854975f; deployment appgdep_6aec576d4f2c8191b1bd0dc99dcbe01c succeeded at 2026-11-05T10:16:18Z. GitHub main contains that source and the full approved preview history. A packaging mismatch in the first attempt was corrected by rebuilding and saving a new source version. The final live check passed all 96 assets, ten rejected PIN attempts followed by successful unlock, session/origin checks, logout and PDF ranges. Evidence: beta-production-http.json and beta-production-worker.json. Protected rollback remains recorded in docs/releases/beta-1-rollback.json.

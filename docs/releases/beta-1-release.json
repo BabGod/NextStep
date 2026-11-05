@@ -1,0 +1,30 @@
+{
+  "released": "2026-11-05",
+  "url": "https://nextstep-braeden-demo.blbabcock03.chatgpt.site",
+  "sourceRepository": "https://github.com/BabGod/NextStep",
+  "beta": {
+    "version": 6,
+    "versionId": "appgprj_6aebbc6003688191ad31432a57cb5f24~appgver_295696875c8481918daefe3a506a236b",
+    "source": "2147ae77bd21dfd1dbb80b534f5848a14854975f",
+    "deployment": "appgdep_6aec576d4f2c8191b1bd0dc99dcbe01c"
+  },
+  "copyRevision": {
+    "version": 7,
+    "versionId": "appgprj_6aebbc6003688191ad31432a57cb5f24~appgver_2904fcd531008191a5cbf7b245cdde81",
+    "source": "5065fa77ffba56cfda830c3788c608948351b78e",
+    "deployment": "appgdep_6aec5a84619881918b5b2722e1feb5d7",
+    "publishedAt": "2026-11-05T10:29:30.477735+00:00"
+  },
+  "verification": [
+    "docs/verification/beta-production-http.json",
+    "docs/verification/copy-production-http.json",
+    "docs/verification/copy-production-worker.json",
+    "docs/verification/copy-resources.json",
+    "docs/verification/copy-gal-news.json",
+    "docs/verification/copy-app.json"
+  ],
+  "limits": [
+    "Four external URL checks have documented provider TLS/access exceptions.",
+    "Native iPhone rendering, file sharing and calendar import were not exercised; browser permission verification is unavailable."
+  ]
+}
