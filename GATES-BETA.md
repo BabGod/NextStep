@@ -12,10 +12,10 @@ Scope: User authorized promotion of the latest preview plus audit fixes on Novem
   EXPECT: NEXTSTEP_BETA_VERIFIED
   EVIDENCE: automatic-evidence=v1; definition-sha256=c6c7b5f081c5fd39d01bac3b614f033b6dd6da12dbd0d91d7dc2878a364b4771; exit=0; EXPECT=matched; output-sha256=2edf3c3f79588f76fd05529d6a1121b68e5b40177886e20b70952d4541572be1; output-bytes=3253; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=2c59a07aa33f/35 entries
 
-- [ ] B3: The private GitHub main branch contains the complete approved beta source and preserved history.
+- [x] B3: The private GitHub main branch contains the complete approved beta source and preserved history.
   CHECK: node scripts/verify-github.mjs
   EXPECT: NEXTSTEP_GITHUB_VERIFIED
-  EVIDENCE: pending
+  EVIDENCE: automatic-evidence=v1; definition-sha256=6250f2e5fba3443de5cda441c0b2296eea606c681a865466b0056d2ae23d946c; exit=0; EXPECT=matched; output-sha256=d8f44b161ce104b71441220cf6b00533ebbfcac110d8f8ad9ee74c5854967052; output-bytes=199; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=2c59a07aa33f/35 entries
 
 - [ ] B4: The beta is deployed to the existing shared Site with PIN 3637 and unchanged browser storage keys, all deployed assets/access checks pass, and the previous protected deployment remains recorded for rollback.
   EVIDENCE: pending
