@@ -4,6 +4,8 @@ OWNS: **
 
 Scope: Preserve the current NextStep demo in a portable repository, bundle unlazy, provide a phone-accessible app, and explain and verify the mobile development connection.
 
+GitHub follow-up: migrate the complete source and Git history to BabGod's private GitHub repository, with GitHub as the primary development remote. Keep the existing Site available until replacement hosting is verified. Phone app access remains required by G6.
+
 - [x] G1: The repository contains the original app assets, portable startup and complete unlazy skill without private runtime data.
   CHECK: node scripts/verify-delivery.mjs source
   EXPECT: NEXTSTEP_SOURCE_VERIFIED
@@ -37,3 +39,16 @@ Scope: Preserve the current NextStep demo in a portable repository, bundle unlaz
   CHECK: node scripts/verify-delivery.mjs performance
   EXPECT: NEXTSTEP_STARTUP_VERIFIED
   EVIDENCE: automatic-evidence=v1; definition-sha256=b6c078f58564682b1b776af0d2a084615ac65fa7bd08919aa28e038ff83b082f; exit=0; EXPECT=matched; output-sha256=202902ff06a11920be1cfc74751185ff3697407b33a2db99c7363deda0070274; output-bytes=231; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
+
+- [ ] G9: GitHub holds the complete NextStep history in a private BabGod/NextStep repository, and the local primary remote and branch point to that verified repository.
+  CHECK: node scripts/verify-github.mjs
+  EXPECT: NEXTSTEP_GITHUB_VERIFIED
+  EVIDENCE: pending; GitHub connector confirms BabGod. PC Git authentication is awaiting device authorization before repository creation and push.
+
+- [ ] G10: The access-code server fails closed and protects every app asset; valid sessions, rejection, expiry, rotation, logout and PDF ranges pass isolated tests without exposing credentials in the bundle.
+  CHECK: node scripts/verify-access-gate.mjs
+  EXPECT: NEXTSTEP_ACCESS_GATE_VERIFIED
+  EVIDENCE: pending implementation.
+
+- [ ] G11: The deployed URL opens the code entry page without ChatGPT sign-in and requires a valid code/session for every app asset, including direct file requests.
+  EVIDENCE: pending deployment and fresh anonymous, incorrect-code and valid-code HTTP checks; physical iPhone checks remain separate in G6.

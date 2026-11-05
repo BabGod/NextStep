@@ -4,13 +4,13 @@ Source recovered from the original NextStep PC demo, including the October 15 LE
 
 Working repository: G:/AI/Documents/Codex/NextStep.
 
-Site identity: appgprj_6aebbc6003688191ad31432a57cb5f24. Audience: owner-private.
+Site identity: appgprj_6aebbc6003688191ad31432a57cb5f24. Platform audience currently owner-private; Braeden now requests access for people with a code. A server gate is being deployed and verified before changing the platform entry-page audience.
 
 Publication succeeded on November 4, 2026. Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome or Safari, using the owning ChatGPT account when prompted. The Site is private. Published source was pushed through the Sites helper and the packaged static assets were accepted by the deployment service.
 
-GitHub: connector unavailable in this session; the Site has its own authenticated Git source repository instead. No GitHub repository has been created.
+GitHub: installation and account connection are confirmed as BabGod. PC Git Credential Manager authorization succeeded. Private repository https://github.com/BabGod/NextStep was created; source/history push and verification are in progress. Local origin points to GitHub; the previous remote is retained as sites.
 
-Repository follow-up: the GitHub capability still returned an unavailable-tool error on November 4. Plugin discovery confirmed GitHub is available but not installed; installation/account connection was offered and remains unconfirmed. The current private remote is https://git.chatgpt-team.site/62641c01-0939-4d66-a981-655d4b6860fe/appgprj_6aebbc6003688191ad31432a57cb5f24.git (Git endpoint, not a web code viewer). Local source is safe in the working repository above.
+Repository follow-up: previous connection blockers are resolved. Do not ask Braeden to install GitHub or authorize the PC again without a new authentication failure.
 
 Phone connection: documented in IPHONE-SETUP.md. Braeden prefers Chrome. After being directed to PC connection settings, he reported “we should be connected”; consider pairing provisionally reported, with a phone-origin coding turn still unconfirmed. PC package OpenAI.Codex 26.1027.3384.0 is installed. Rollout and workspace settings can affect availability.
 
@@ -27,3 +27,5 @@ Mobile fixes: Home Screen manifest and icon metadata; device-local storage help;
 Outstanding: browser visual and interaction checks were blocked because Browser Use could not verify saved browser permissions. No alternative browser-control method was used. Real Chrome/Safari tests, document upload/download round trips, iOS file imports, share sheet, Home Screen persistence, and phone-to-PC pairing remain unverified. No cloud data sync, live messaging, calendar sync or production document vault has been added.
 
 Gate status: six met, two unmet (G3 browser flow, G6 actual phone and pairing), zero abandoned. Source and skill ZIPs are under exports/. GATES.md contains command-bound evidence; raw reports are in ignored work/.
+
+November 4 code-access work: browser source moved from dist/ to web/ without losing the original files. The dependency-free Worker protects all 92 assets, including direct PDFs and scripts. Twenty-five duplicate PDF payloads are reconstructed byte-for-byte. Generated dist/ contains only server/index.js and hosting metadata; no public asset directory is packaged. Isolated access tests cover invalid/missing/expired/tampered sessions, rotation, form origin/body limits, logout, throttling and PDF byte ranges. Two hosting secrets were configured without storing plaintext in Git. Actual code-gate deployment and new phone access remain pending.

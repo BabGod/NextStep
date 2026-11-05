@@ -2,13 +2,15 @@
 
 ## Use the app
 
-Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome on your iPhone (your preferred browser); Safari is also an option. Sign in with the same ChatGPT account when the private Site requests it. Choose a youth/caregiver route, or skip the optional setup. In Chrome, use Share beside the address bar → Add to Home Screen → Add. Choose Open as Web App if offered. Test reopening the icon before relying on it. Saved data belongs to the browser/web-app storage; switching browsers does not transfer it. This has not been tested on your physical iPhone yet.
+App: https://nextstep-braeden-demo.blbabcock03.chatgpt.site. Open it in Chrome on your iPhone, enter the access code shared by Braeden, then choose a youth/caregiver route or skip optional setup. The code entry deployment is being verified; check STATUS.md for its current state. No ChatGPT account is needed once that deployment is enabled.
 
-Google's iPhone instructions: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DiOS&hl=en
+In Chrome, use Share beside the address bar → Add to Home Screen → Add. Choose Open as Web App if offered. Test reopening the icon before relying on it. Browser and Home Screen storage may be separate; saved data does not transfer automatically. This still needs a physical iPhone test. Google's instructions: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DiOS&hl=en
 
-If the private root link shows a 404 before sign-in, open https://nextstep-braeden-demo.blbabcock03.chatgpt.site/signin-with-chatgpt?return_to=%2F in Chrome and choose the same ChatGPT account as the desktop. If an existing Chrome session selects a different account, use an Incognito tab to choose the owning account. This is an authentication troubleshooting step, not a confirmed fix for every 404. Report if the error remains; do not make the app public merely to avoid sign-in.
+An unlocked browser session lasts up to seven days. About this demo → Access settings provides a lock button. Locking does not delete local profiles or documents. Share the code separately from the link; anyone with that code can open the prototype.
 
-On November 4, Braeden reported that the direct sign-in link instead opened ordinary web ChatGPT. The private landing page has a ChatGPT logo linking to `https://chatgpt.com/` and a separate **Continue with ChatGPT** sign-in button. Paste the full NextStep URL into Chrome's address bar and use that button if the sign-in page appears. Clicking the logo could explain the report, but this cause is unconfirmed. HTTP inspection confirms that the sign-in route supplies the correct NextStep `/callback` return URL; it does not verify completion on the phone.
+Code repository: https://github.com/BabGod/NextStep (private; sign into GitHub as BabGod to browse it). GitHub access and the app access code are separate.
+
+The previous ChatGPT sign-in flow returned a 404 or ordinary ChatGPT on Braeden's phone. It is being replaced with server-enforced code entry at Braeden's request. Do not send the old `/signin-with-chatgpt` link as the app entry point.
 
 ## Work on the code from your phone
 
@@ -16,7 +18,7 @@ On November 4, Braeden reported that the direct sign-in link instead opened ordi
 2. In the desktop app, open Settings → Connections → Control this Mac or PC → Set up/Add, or open codex://settings/connections/computer. Complete the remote-access verification and scan its QR code with the iPhone. Labels may vary by installed version. This setup must be completed by you; no pairing or access grant has been performed by the agent.
 3. On iPhone, open Codex (or Remote on versions using that label), select this PC and continue the NextStep chat. Use G:/AI/Documents/Codex/NextStep as the project folder for future coding chats.
 4. Keep the PC awake, online and the desktop app running. The app's keep-awake connection setting can help when available. No router port forwarding is needed.
-5. Ask: “Use $unlazy to work on NextStep. Read AGENTS.md and docs/STATUS.md. Edit and test the app, then deploy the verified update to its existing private Site.”
+5. Ask: “Use $unlazy to work on NextStep. Read AGENTS.md and docs/STATUS.md. Edit and test the app, then deploy the verified update to its existing code-protected Site.”
 
 The phone is a control surface. Files, shell commands and skills run on the connected PC. An iPad Pro is not required for this workflow. A separate ordinary iPhone ChatGPT chat does not automatically have this PC's source or tools.
 
@@ -30,7 +32,7 @@ Official setup: https://learn.chatgpt.com/docs/remote-connections (read November
 
 ## Physical phone check
 
-- Open the private link and complete sign-in.
+- Open the app link and enter the shared access code.
 - Complete/skip onboarding, open Resources and LEAP, save a sample resource and reopen it.
 - Open a reference PDF; test contact and calendar exports before relying on iOS imports.
 - Close and reopen Chrome/Home Screen and confirm the sample profile persists.

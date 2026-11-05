@@ -4,77 +4,77 @@
   "originals": [
     {
       "name": "app.js",
-      "target": "dist/app.js",
+      "target": "web/app.js",
       "bytes": 147304,
       "sha256": "2df1a7b69602547b74b1b5c961afbd226ffc8ced1a7516b47bb1fd90cd51f9ca",
       "modified": true
     },
     {
       "name": "assets/ocr-logo-white.png",
-      "target": "dist/assets/ocr-logo-white.png",
+      "target": "web/assets/ocr-logo-white.png",
       "bytes": 39223,
       "sha256": "4c51447fc0e9465fdae1c2cc6527345ccb52b96e169d0c61cbf923004ecf4c55",
       "modified": false
     },
     {
       "name": "assets/ocr-logo.png",
-      "target": "dist/assets/ocr-logo.png",
+      "target": "web/assets/ocr-logo.png",
       "bytes": 40322,
       "sha256": "1d88293a32d911fcfb3f9dc7574bd1f03603df75d12a9e076d4f0a4f8a412b3e",
       "modified": false
     },
     {
       "name": "assets/ocr-mark.ico",
-      "target": "dist/assets/ocr-mark.ico",
+      "target": "web/assets/ocr-mark.ico",
       "bytes": 16960,
       "sha256": "d99997b4007fdc9f5ebeacae4c09eaef1e89f789d736ed4da3e9d9f83877b53b",
       "modified": false
     },
     {
       "name": "assets/ocr-mark.png",
-      "target": "dist/assets/ocr-mark.png",
+      "target": "web/assets/ocr-mark.png",
       "bytes": 31515,
       "sha256": "cae10b77e6336ec24dab2da241044e32ada7830db5089abd5c121cdd40bb1d23",
       "modified": false
     },
     {
       "name": "data.js",
-      "target": "dist/data.js",
+      "target": "web/data.js",
       "bytes": 61358,
       "sha256": "60fc94dac2a93c0e6f67e025c963e4ba9e3de870135e69eb5fac56a37e611aff",
       "modified": false
     },
     {
       "name": "device-formats.js",
-      "target": "dist/device-formats.js",
+      "target": "web/device-formats.js",
       "bytes": 6694,
       "sha256": "7b617e9ec9b4c1df0980a44e5f42dea4a63e2aebdd99907d0d90790ee31426b8",
       "modified": false
     },
     {
       "name": "editorial.css",
-      "target": "dist/editorial.css",
+      "target": "web/editorial.css",
       "bytes": 12153,
       "sha256": "113db90a0e9f5f11f1154c034896117c9628e97cac9fe4f0dcdcd432bf96137a",
       "modified": true
     },
     {
       "name": "gal-contact-data.js",
-      "target": "dist/gal-contact-data.js",
+      "target": "web/gal-contact-data.js",
       "bytes": 53293,
       "sha256": "779e9708612875f5bdf12caf1939efec706442e7ede5d1558001b8f44b66d3fe",
       "modified": false
     },
     {
       "name": "gal-resources.js",
-      "target": "dist/gal-resources.js",
+      "target": "web/gal-resources.js",
       "bytes": 22881,
       "sha256": "9792bfec45ad407aed0fbbbd77d447fbe3e9e3337072de65e41e94a45c631ec6",
       "modified": false
     },
     {
       "name": "index.html",
-      "target": "dist/index.html",
+      "target": "web/index.html",
       "bytes": 1043,
       "sha256": "bf7e3d530509d697082068361b64476f8f9fe7452ce24c3cd7e07ea0279d6f25",
       "modified": true
@@ -88,14 +88,14 @@
     },
     {
       "name": "leap-data.js",
-      "target": "dist/leap-data.js",
+      "target": "web/leap-data.js",
       "bytes": 1630,
       "sha256": "9d35ae23f7d67798ec81d75a02a78a59f45da62ed4d30de2f70473e6e56aefa0",
       "modified": false
     },
     {
       "name": "matched-document-data.js",
-      "target": "dist/matched-document-data.js",
+      "target": "web/matched-document-data.js",
       "bytes": 21374,
       "sha256": "7c3fef4fe41ae6804579bec47b2abe0c409f1f4151cb97b608db2b92be966699",
       "modified": false
@@ -116,14 +116,14 @@
     },
     {
       "name": "news-data.js",
-      "target": "dist/news-data.js",
+      "target": "web/news-data.js",
       "bytes": 20571,
       "sha256": "8277f66a8f2c2b3b41b7dfc31160b767035250644f325124c54b62431f856e03",
       "modified": false
     },
     {
       "name": "news-presentation.js",
-      "target": "dist/news-presentation.js",
+      "target": "web/news-presentation.js",
       "bytes": 4015,
       "sha256": "2d06d53339d59c49fa389c9a3976550dbbb2e0773920c199bebdc857475b7130",
       "modified": false
@@ -137,7 +137,7 @@
     },
     {
       "name": "packet-asset.js",
-      "target": "dist/packet-asset.js",
+      "target": "web/packet-asset.js",
       "bytes": 1475452,
       "sha256": "a165e1594f14023412c8ee60d8d264c0cc4ac54afdedb48074c683597f737ef5",
       "modified": false
@@ -151,518 +151,518 @@
     },
     {
       "name": "resource-details.js",
-      "target": "dist/resource-details.js",
+      "target": "web/resource-details.js",
       "bytes": 37297,
       "sha256": "2d3ca6ca964e7948454950d06fdf11e3a604d120b5fb7bbf89f2cc974b86bf52",
       "modified": false
     },
     {
       "name": "resources/Consequences-of-Adjudication-2019-Edition.pdf",
-      "target": "dist/resources/Consequences-of-Adjudication-2019-Edition.pdf",
+      "target": "web/resources/Consequences-of-Adjudication-2019-Edition.pdf",
       "bytes": 1106559,
       "sha256": "e137a74cd44f8844fbd9a9550e0b786c2ef4273f8e82d5d6735b34259d0d5cab",
       "modified": false
     },
     {
       "name": "resources/matched/dys-youth-handbook.js",
-      "target": "dist/resources/matched/dys-youth-handbook.js",
+      "target": "web/resources/matched/dys-youth-handbook.js",
       "bytes": 875697,
       "sha256": "9f1d504b95e34a5849a93014d6c1e886d92f9ac54e4b219e4827243fd6ed6412",
       "modified": false
     },
     {
       "name": "resources/matched/dys-youth-handbook.pdf",
-      "target": "dist/resources/matched/dys-youth-handbook.pdf",
+      "target": "web/resources/matched/dys-youth-handbook.pdf",
       "bytes": 656681,
       "sha256": "3290c78b1d088a54925e6d350554c05ebaf3d1a73254f6912e30e6a5b8829c97",
       "modified": false
     },
     {
       "name": "resources/matched/dys-youth-handbook.png",
-      "target": "dist/resources/matched/dys-youth-handbook.png",
+      "target": "web/resources/matched/dys-youth-handbook.png",
       "bytes": 600729,
       "sha256": "8e76afab1e9b97a01c3dbe9030767ffc6d81a27227506c8ef9cf8c338cfdd1c3",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-1.js",
-      "target": "dist/resources/matched/ocr-district-1.js",
+      "target": "web/resources/matched/ocr-district-1.js",
       "bytes": 182545,
       "sha256": "863474b2b95b0812a86bea292f0ea6fa331e18c9a2bb8e1d6537e55e248cc3b3",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-1.pdf",
-      "target": "dist/resources/matched/ocr-district-1.pdf",
+      "target": "web/resources/matched/ocr-district-1.pdf",
       "bytes": 136821,
       "sha256": "3781b356803df3a124340e7c9b956674693caa4ef3c4919d6f0ebbab2a5ef729",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-1.png",
-      "target": "dist/resources/matched/ocr-district-1.png",
+      "target": "web/resources/matched/ocr-district-1.png",
       "bytes": 255217,
       "sha256": "e6f65c7a5c722a13b7f3d6cf18b363893b5b3d14d60a320da92395c721fab001",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-10.js",
-      "target": "dist/resources/matched/ocr-district-10.js",
+      "target": "web/resources/matched/ocr-district-10.js",
       "bytes": 188618,
       "sha256": "057ddee25b17d5f58fe30e0864c171bef9f3ae3b9bc9cf4657319540a638e36f",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-10.pdf",
-      "target": "dist/resources/matched/ocr-district-10.pdf",
+      "target": "web/resources/matched/ocr-district-10.pdf",
       "bytes": 141375,
       "sha256": "29d117ef41297a51a6b90022a9653171684decc6cfd856ce0afa9a7f3a72f44a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-10.png",
-      "target": "dist/resources/matched/ocr-district-10.png",
+      "target": "web/resources/matched/ocr-district-10.png",
       "bytes": 235139,
       "sha256": "bfa24b41f0ec1bf8c222e85e0dac59eef0d22fd02004ed2c82b8865d3582e23c",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-11.js",
-      "target": "dist/resources/matched/ocr-district-11.js",
+      "target": "web/resources/matched/ocr-district-11.js",
       "bytes": 168326,
       "sha256": "bf51d674f3ebea3402ab5cb4a70f44c52fd6bb2bf2baeb0f85e5a2438a801240",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-11.pdf",
-      "target": "dist/resources/matched/ocr-district-11.pdf",
+      "target": "web/resources/matched/ocr-district-11.pdf",
       "bytes": 126156,
       "sha256": "7cf14969f1f61ca994e43e73c7a88ad616fabec4e96b70d6a0b976c0b0c25ef4",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-11.png",
-      "target": "dist/resources/matched/ocr-district-11.png",
+      "target": "web/resources/matched/ocr-district-11.png",
       "bytes": 235250,
       "sha256": "1afda1d4581ac64604c4b7d8559d45e9e72690f0bc395f8dd908bdbee876d801",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-12.js",
-      "target": "dist/resources/matched/ocr-district-12.js",
+      "target": "web/resources/matched/ocr-district-12.js",
       "bytes": 176582,
       "sha256": "4859995d12110fbed5146d0a3ddf7d44db32db101eb06b40b6ae211ccc71114a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-12.pdf",
-      "target": "dist/resources/matched/ocr-district-12.pdf",
+      "target": "web/resources/matched/ocr-district-12.pdf",
       "bytes": 132348,
       "sha256": "2c49159219ec88320dd67145702057505b78ab460a30d7356ff3a080873b2d7d",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-12.png",
-      "target": "dist/resources/matched/ocr-district-12.png",
+      "target": "web/resources/matched/ocr-district-12.png",
       "bytes": 216521,
       "sha256": "caa3734f1d3364679ee0b11e808399f2d1eeaed31952f98bcc8b49f4bd92afeb",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-13.js",
-      "target": "dist/resources/matched/ocr-district-13.js",
+      "target": "web/resources/matched/ocr-district-13.js",
       "bytes": 164394,
       "sha256": "7b0abaaac889744098cc23dc85b2b0dcc4656db58f222a21f588b09d18ff7cb7",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-13.pdf",
-      "target": "dist/resources/matched/ocr-district-13.pdf",
+      "target": "web/resources/matched/ocr-district-13.pdf",
       "bytes": 123206,
       "sha256": "90ffead6ddb0c8cbee0f01a0dd5dcfd769b1f5ad8637395bf765d2fc95e70f3c",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-13.png",
-      "target": "dist/resources/matched/ocr-district-13.png",
+      "target": "web/resources/matched/ocr-district-13.png",
       "bytes": 217520,
       "sha256": "0ffbe9f2b9ee81f43c5fcc0ba9196ed7fb716d2c71fd3dff8f261b53420b0ec6",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-14.js",
-      "target": "dist/resources/matched/ocr-district-14.js",
+      "target": "web/resources/matched/ocr-district-14.js",
       "bytes": 150554,
       "sha256": "95c42356525ccd4163ed7180916f46ce169bfe5789930e4ad851af02aacdacf0",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-14.pdf",
-      "target": "dist/resources/matched/ocr-district-14.pdf",
+      "target": "web/resources/matched/ocr-district-14.pdf",
       "bytes": 112825,
       "sha256": "5ff484a76ce1b3372ebf18ce49fed225285f2ebd307a2bb3cd230e58743c18c9",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-14.png",
-      "target": "dist/resources/matched/ocr-district-14.png",
+      "target": "web/resources/matched/ocr-district-14.png",
       "bytes": 114227,
       "sha256": "1d1e949ac4fa7907420323670c73308bff4975c89fd000ee5cd4db4072772140",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-15.js",
-      "target": "dist/resources/matched/ocr-district-15.js",
+      "target": "web/resources/matched/ocr-district-15.js",
       "bytes": 152506,
       "sha256": "becf6aa5de53c43eb7d5bb78c5261821a57c89917d3ad9e143f73d91d36a6b9b",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-15.pdf",
-      "target": "dist/resources/matched/ocr-district-15.pdf",
+      "target": "web/resources/matched/ocr-district-15.pdf",
       "bytes": 114290,
       "sha256": "3f49327c3fdaf24d731a68b190745d48c79692726de59c018083616738b9f488",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-15.png",
-      "target": "dist/resources/matched/ocr-district-15.png",
+      "target": "web/resources/matched/ocr-district-15.png",
       "bytes": 117183,
       "sha256": "3dc44a64b780388d50a0554bab278e07f96cb838500b87310820fadfecd8ec79",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-16.js",
-      "target": "dist/resources/matched/ocr-district-16.js",
+      "target": "web/resources/matched/ocr-district-16.js",
       "bytes": 166418,
       "sha256": "5af6f733cb211a359ec4878b4cbeefc7ab0b386cbd1ab7131bdee32ba0a5f453",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-16.pdf",
-      "target": "dist/resources/matched/ocr-district-16.pdf",
+      "target": "web/resources/matched/ocr-district-16.pdf",
       "bytes": 124725,
       "sha256": "b004e7c732ae9c8540228890eba6df7d0c42962ea3e8df637467ee52f0b78d09",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-16.png",
-      "target": "dist/resources/matched/ocr-district-16.png",
+      "target": "web/resources/matched/ocr-district-16.png",
       "bytes": 223452,
       "sha256": "f8404f2b63a193899faadfdb26a70437d0566492ec4b4c2d6bbf319e780b944a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-17.js",
-      "target": "dist/resources/matched/ocr-district-17.js",
+      "target": "web/resources/matched/ocr-district-17.js",
       "bytes": 195110,
       "sha256": "364fcf84903884e5dd89f75becfda04b7daea188e6a67ef9c4c0c58f99fc07da",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-17.pdf",
-      "target": "dist/resources/matched/ocr-district-17.pdf",
+      "target": "web/resources/matched/ocr-district-17.pdf",
       "bytes": 146244,
       "sha256": "f03116ba2ab6629146e609e9db6b6bbc23ae518079f3d74686cf483d757ed893",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-17.png",
-      "target": "dist/resources/matched/ocr-district-17.png",
+      "target": "web/resources/matched/ocr-district-17.png",
       "bytes": 276871,
       "sha256": "e3f11d9a2342d626b9ca82224b722cf10da1c4d6346a34b33372309e7f26d772",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-18.js",
-      "target": "dist/resources/matched/ocr-district-18.js",
+      "target": "web/resources/matched/ocr-district-18.js",
       "bytes": 179242,
       "sha256": "2716ab33409a87b843d22bd9c74f739982ba9f4affdd7af9cb97b7758c0df275",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-18.pdf",
-      "target": "dist/resources/matched/ocr-district-18.pdf",
+      "target": "web/resources/matched/ocr-district-18.pdf",
       "bytes": 134343,
       "sha256": "0a0157cd493a54e072ddde45d98d21056c6666a44b308d06301a1f56f8dc81a6",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-18.png",
-      "target": "dist/resources/matched/ocr-district-18.png",
+      "target": "web/resources/matched/ocr-district-18.png",
       "bytes": 257436,
       "sha256": "46f36644be3e490fa13b9a8118de4295de433cb4cfbe912e4ac1cbee702b82fc",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-19.js",
-      "target": "dist/resources/matched/ocr-district-19.js",
+      "target": "web/resources/matched/ocr-district-19.js",
       "bytes": 176270,
       "sha256": "d10f6158b9cddfe8032e1acc50f6ec216ce6da55a990406aa6a085c3fe6229cf",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-19.pdf",
-      "target": "dist/resources/matched/ocr-district-19.pdf",
+      "target": "web/resources/matched/ocr-district-19.pdf",
       "bytes": 132112,
       "sha256": "286ea1f5027f5d39a9b5079419a1c36695bd0f9bd86afb45d247c52820841448",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-19.png",
-      "target": "dist/resources/matched/ocr-district-19.png",
+      "target": "web/resources/matched/ocr-district-19.png",
       "bytes": 228450,
       "sha256": "0420eddae4b56e71635ea4a58b81807f62819f8825a945bb0ba24d18052f2fe0",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-2.js",
-      "target": "dist/resources/matched/ocr-district-2.js",
+      "target": "web/resources/matched/ocr-district-2.js",
       "bytes": 201873,
       "sha256": "6eed65781e952bf0a30ec2a6a8e07fbc8d973588bd3ed0bcc3209a4dc93593c5",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-2.pdf",
-      "target": "dist/resources/matched/ocr-district-2.pdf",
+      "target": "web/resources/matched/ocr-district-2.pdf",
       "bytes": 151315,
       "sha256": "147e832c40ff74f08fa6e05ab00dd61f24984321df8fb703560611d2962afec3",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-2.png",
-      "target": "dist/resources/matched/ocr-district-2.png",
+      "target": "web/resources/matched/ocr-district-2.png",
       "bytes": 198156,
       "sha256": "6af7ef7f4dcce83966c5bf022a53203293c06058cf5545cc21fe710680e0429a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-20.js",
-      "target": "dist/resources/matched/ocr-district-20.js",
+      "target": "web/resources/matched/ocr-district-20.js",
       "bytes": 168758,
       "sha256": "c20bf0beccb3872b3a57e111e575b06843b9ba5f418cd56811d4dc02be77ff9e",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-20.pdf",
-      "target": "dist/resources/matched/ocr-district-20.pdf",
+      "target": "web/resources/matched/ocr-district-20.pdf",
       "bytes": 126478,
       "sha256": "59d01dada67e31a4745ef4e3344dcf74e194f7e5af277c2b4bd4b4cd8777f7ee",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-20.png",
-      "target": "dist/resources/matched/ocr-district-20.png",
+      "target": "web/resources/matched/ocr-district-20.png",
       "bytes": 211616,
       "sha256": "d62747efc5903f5aa0403e4e0dbce81e1b2132e9e658bb9713f776f3d616f176",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-21.js",
-      "target": "dist/resources/matched/ocr-district-21.js",
+      "target": "web/resources/matched/ocr-district-21.js",
       "bytes": 164494,
       "sha256": "c1b1f08d5f12d227309ef26d9b718410b99c00140dcb83dc39f99592bf67f373",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-21.pdf",
-      "target": "dist/resources/matched/ocr-district-21.pdf",
+      "target": "web/resources/matched/ocr-district-21.pdf",
       "bytes": 123280,
       "sha256": "fb798ba005036927ea7e9d0ff841b3adc0e6ff0729314624dda21b992c305316",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-21.png",
-      "target": "dist/resources/matched/ocr-district-21.png",
+      "target": "web/resources/matched/ocr-district-21.png",
       "bytes": 219932,
       "sha256": "d54c5227651408ce2ad87eb16bd07b3702ce23cf68436860dcd25172c0d91f89",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-22.js",
-      "target": "dist/resources/matched/ocr-district-22.js",
+      "target": "web/resources/matched/ocr-district-22.js",
       "bytes": 154850,
       "sha256": "acac27a815567c7e0628a0b54fb0235bc81c1e38346ec7cb274bd9802982627a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-22.pdf",
-      "target": "dist/resources/matched/ocr-district-22.pdf",
+      "target": "web/resources/matched/ocr-district-22.pdf",
       "bytes": 116049,
       "sha256": "536a81321574d2177f0d3968e2d4bb111a97b4072a4f8e589759defc93889c93",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-22.png",
-      "target": "dist/resources/matched/ocr-district-22.png",
+      "target": "web/resources/matched/ocr-district-22.png",
       "bytes": 141355,
       "sha256": "0723f8e1951acfb1dc0d2c2d582e633245c90052dfe8d7ea885d5d4cdbd2460d",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-23.js",
-      "target": "dist/resources/matched/ocr-district-23.js",
+      "target": "web/resources/matched/ocr-district-23.js",
       "bytes": 173062,
       "sha256": "d8c65d4f3c5d73ec26b785abe2fb8950e655a2cdf762c13af0c66036d6098bf2",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-23.pdf",
-      "target": "dist/resources/matched/ocr-district-23.pdf",
+      "target": "web/resources/matched/ocr-district-23.pdf",
       "bytes": 129706,
       "sha256": "3cd867887c94df8a408e01d6d8938c9e0af8c78107c495c29d4ddd19f04cc87a",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-23.png",
-      "target": "dist/resources/matched/ocr-district-23.png",
+      "target": "web/resources/matched/ocr-district-23.png",
       "bytes": 262308,
       "sha256": "e7669e4e24809f1b564bca6d64679e086f2931843d7bf9c14ad33c4852b27ecb",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-3.js",
-      "target": "dist/resources/matched/ocr-district-3.js",
+      "target": "web/resources/matched/ocr-district-3.js",
       "bytes": 133829,
       "sha256": "6a5649b5e8547b5900aae8dd4d9ced49cc46997481418059f7235784b547882c",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-3.pdf",
-      "target": "dist/resources/matched/ocr-district-3.pdf",
+      "target": "web/resources/matched/ocr-district-3.pdf",
       "bytes": 100283,
       "sha256": "61d75a32bc7a21993d2af125a716a6429e42a4b3273247378b60b4618f079816",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-3.png",
-      "target": "dist/resources/matched/ocr-district-3.png",
+      "target": "web/resources/matched/ocr-district-3.png",
       "bytes": 191667,
       "sha256": "dc9e3f1c89f4fa3192a50bf9c374ddcfdfe832e5c959bb1a8e451b11ba2f2ac9",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-4.js",
-      "target": "dist/resources/matched/ocr-district-4.js",
+      "target": "web/resources/matched/ocr-district-4.js",
       "bytes": 201429,
       "sha256": "814d6e8ed3ce940e6d67b20e3c31d246e80a09706690612cf373a1ae5fda0eea",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-4.pdf",
-      "target": "dist/resources/matched/ocr-district-4.pdf",
+      "target": "web/resources/matched/ocr-district-4.pdf",
       "bytes": 150982,
       "sha256": "a3b03d29dbd59260f556d054351e9bdf0f828197b5b37bf26ece255aaf5f9aa3",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-4.png",
-      "target": "dist/resources/matched/ocr-district-4.png",
+      "target": "web/resources/matched/ocr-district-4.png",
       "bytes": 93828,
       "sha256": "777645affd0e99a18d8c87d27c7670671db34065c359e1904e6dc32e6cf768bd",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-5.js",
-      "target": "dist/resources/matched/ocr-district-5.js",
+      "target": "web/resources/matched/ocr-district-5.js",
       "bytes": 140813,
       "sha256": "859ec1ad5e2f7b8f95bca0c8bd550e24cb3969d4db5081846fce41a75569d9c6",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-5.pdf",
-      "target": "dist/resources/matched/ocr-district-5.pdf",
+      "target": "web/resources/matched/ocr-district-5.pdf",
       "bytes": 105520,
       "sha256": "a4817be070812098bf032bd00cec7aab40a9e95b9e60d45845e91dab0afd7d22",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-5.png",
-      "target": "dist/resources/matched/ocr-district-5.png",
+      "target": "web/resources/matched/ocr-district-5.png",
       "bytes": 230216,
       "sha256": "75a78edd2b9b3fa8481564e06a5ffbf7ba72ff02bb93068a993d236627e64f6e",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-6.js",
-      "target": "dist/resources/matched/ocr-district-6.js",
+      "target": "web/resources/matched/ocr-district-6.js",
       "bytes": 127249,
       "sha256": "39f7024087c05b0238ebd049be6bafe6a525be4bd8039dc73651198b8ebcc39b",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-6.pdf",
-      "target": "dist/resources/matched/ocr-district-6.pdf",
+      "target": "web/resources/matched/ocr-district-6.pdf",
       "bytes": 95347,
       "sha256": "773e4f37a1a640fc5e13b3a844dd6dad9908a656f25dc55cab7145f841c53545",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-6.png",
-      "target": "dist/resources/matched/ocr-district-6.png",
+      "target": "web/resources/matched/ocr-district-6.png",
       "bytes": 127737,
       "sha256": "e9a2024176ec97faaea77e94904adec0019fab0eb531a2ec3258bc6069023ba9",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-7.js",
-      "target": "dist/resources/matched/ocr-district-7.js",
+      "target": "web/resources/matched/ocr-district-7.js",
       "bytes": 164733,
       "sha256": "d46de05abc725d3612c2ac75c2a74faf54eb5b94195384649c9ce768ba487140",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-7.pdf",
-      "target": "dist/resources/matched/ocr-district-7.pdf",
+      "target": "web/resources/matched/ocr-district-7.pdf",
       "bytes": 123462,
       "sha256": "34527d37886bc98fb06ef7d7bdd60630ce4d0a9dc492ff3b85bc1496730387fb",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-7.png",
-      "target": "dist/resources/matched/ocr-district-7.png",
+      "target": "web/resources/matched/ocr-district-7.png",
       "bytes": 222277,
       "sha256": "81b16d11b1c44a10d38c96015d596e7ff7c3ff1465587a799062c7b1c94a812c",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-8.js",
-      "target": "dist/resources/matched/ocr-district-8.js",
+      "target": "web/resources/matched/ocr-district-8.js",
       "bytes": 167305,
       "sha256": "37bb03309e618d03c1d0c94b96688173e05a58bd15104b92aac15642bb212a75",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-8.pdf",
-      "target": "dist/resources/matched/ocr-district-8.pdf",
+      "target": "web/resources/matched/ocr-district-8.pdf",
       "bytes": 125389,
       "sha256": "87ca3903959b792c2838d54ddf43a2cb0626157a80662ed09b6e623ad944fa21",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-8.png",
-      "target": "dist/resources/matched/ocr-district-8.png",
+      "target": "web/resources/matched/ocr-district-8.png",
       "bytes": 192761,
       "sha256": "c19cc7aa9d3dc979a6a9ea0e033c7c6d02bb061de2acc534853bb852ea089445",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-9.js",
-      "target": "dist/resources/matched/ocr-district-9.js",
+      "target": "web/resources/matched/ocr-district-9.js",
       "bytes": 155369,
       "sha256": "0d6e8b4086117e5fbf44837d228d72c05114f81f425b40d5f39353ff8673a557",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-9.pdf",
-      "target": "dist/resources/matched/ocr-district-9.pdf",
+      "target": "web/resources/matched/ocr-district-9.pdf",
       "bytes": 116438,
       "sha256": "21561926a5cdc21b1a210991745dca37653df91efc30f21ef6f8e38de43e9bf0",
       "modified": false
     },
     {
       "name": "resources/matched/ocr-district-9.png",
-      "target": "dist/resources/matched/ocr-district-9.png",
+      "target": "web/resources/matched/ocr-district-9.png",
       "bytes": 136913,
       "sha256": "c8bc8a177ea3a7485f49cc8e908a972105cf15d64a39eb2d3dd6e9f313768531",
       "modified": false
@@ -676,7 +676,7 @@
     },
     {
       "name": "styles.css",
-      "target": "dist/styles.css",
+      "target": "web/styles.css",
       "bytes": 87712,
       "sha256": "7f66254f95e6fa100d2225326d6c4f2f8553300337570551a5f863fb1873f6f4",
       "modified": false

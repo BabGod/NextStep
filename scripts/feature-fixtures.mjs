@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-const require=createRequire(import.meta.url),F=require('../dist/device-formats.js');
+const require=createRequire(import.meta.url),F=require('../web/device-formats.js');
 
 export async function checkFeatures(){
  const local=new Map(),nodes=new Map(),downloads=[],timers=[];let network=0,denyStorage=false;
@@ -12,10 +12,10 @@ export async function checkFeatures(){
  const win={matchMedia:()=>({addEventListener(){}}),addEventListener(){}};
  const localStorage={getItem:k=>local.get(k)||null,setItem(k,v){if(denyStorage)throw Error('Quota exceeded');local.set(k,v)}};
  const context=vm.createContext({window:win,document:doc,localStorage,location:{protocol:'https:',href:'https://fixture.invalid/',hash:'',pathname:'/',search:''},history:{state:null,replaceState(s){this.state=s},pushState(s){this.state=s}},navigator:{},URL,Blob,File,TextEncoder,TextDecoder,Uint8Array,Intl,Date,Math,console,AbortController,atob,btoa,setTimeout(fn){timers.push(fn);return timers.length},clearTimeout(){},setInterval(){},scrollTo(){},fetch(){network++;throw Error('Unexpected network request')},CSS:{escape:s=>s}});
- const html=fs.readFileSync('dist/index.html','utf8');
+ const html=fs.readFileSync('web/index.html','utf8');
  const scripts=[...html.matchAll(/<script\b[^>]*src="([^"]+)"/g)].map(m=>m[1]);
  for(const name of scripts){
-  let source=fs.readFileSync('dist/'+name,'utf8');
+  let source=fs.readFileSync('web/'+name,'utf8');
   if(name==='app.js'){
    assert(source.includes('save();restoreLocation();render();'),'Known fixture entry point');
    source=source.replace('save();restoreLocation();render();',`window.fixture={roles,profile,fresh,save,saveMessageDraft,toggleSavedResource,onboardingSteps,onboarding,page,sidebar,refreshNews,normalizeNews,download,downloadUrl,shareContacts,uploadDocument,restoreLocation,contactExportData,matchedDocuments,downloadMatchedDocument,getState:()=>state,setActive:id=>state.active=id,setView:v=>view=v,getView:()=>view};`);

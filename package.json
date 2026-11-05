@@ -6,6 +6,8 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "start": "node scripts/serve.mjs",
+    "build": "node scripts/build-access-gate.mjs",
+    "check:access": "node scripts/verify-access-gate.mjs",
     "check": "node scripts/verify-delivery.mjs source && node scripts/verify-delivery.mjs web"
   }
 }

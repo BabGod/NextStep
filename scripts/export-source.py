@@ -7,7 +7,7 @@ dest = root / 'exports'
 dest.mkdir(exist_ok=True)
 tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=root).decode().split('\0')
 tracked = [name for name in tracked if name]
-assert tracked and 'dist/index.html' in tracked and 'AGENTS.md' in tracked
+assert tracked and 'web/index.html' in tracked and 'AGENTS.md' in tracked
 files = {}
 with zipfile.ZipFile(dest / 'NextStep-source.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
     for name in tracked:

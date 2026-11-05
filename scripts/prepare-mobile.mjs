@@ -1,7 +1,7 @@
 // One-time, idempotency-checked migration from the recovered source.
 // Retained as an audit record; do not re-run on the already modified app.
 import fs from 'node:fs';
-const filename='dist/app.js';let text=fs.readFileSync(filename,'utf8');
+const filename='web/app.js';let text=fs.readFileSync(filename,'utf8');
 function replace(before,after){if(!text.includes(before))throw Error('Missing expected source: '+before.slice(0,80));text=text.replace(before,after);}
 replace('What works in this PC demo','What works in this web demo');
 replace('Future iOS and Android apps can build on this flow.','This web version can be opened on phones and computers.');
@@ -31,6 +31,6 @@ function download(name,data,type='text/plain;charset=utf-8'){
 }`);
 replace("if(navigator.canShare?.({files:[file]})&&navigator.share){","let canShareFiles=false;try{canShareFiles=!!navigator.canShare?.({files:[file]})&&!!navigator.share}catch{}\n if(canShareFiles){");
 fs.writeFileSync(filename,text);
-const html=fs.readFileSync('dist/index.html','utf8');
+const html=fs.readFileSync('web/index.html','utf8');
 if(!html.includes('<script defer src="packet-asset.js"></script>'))throw Error('Packet script was already removed');
-fs.writeFileSync('dist/index.html',html.replace('<script defer src="packet-asset.js"></script>',''));
+fs.writeFileSync('web/index.html',html.replace('<script defer src="packet-asset.js"></script>',''));
