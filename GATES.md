@@ -25,7 +25,7 @@ GitHub follow-up: migrate the complete source and Git history to BabGod's privat
 - [x] G5: The complete app and unlazy export archives contain the verified source with setup and storage limitations documented.
   CHECK: node scripts/verify-delivery.mjs exports
   EXPECT: NEXTSTEP_EXPORTS_VERIFIED
-  EVIDENCE: automatic-evidence=v1; definition-sha256=35bd041f0895d78115118ac03046b020c5c3899b716390ef572142b8ae5b9ccf; exit=0; EXPECT=matched; output-sha256=d1cf5ec2a95234ddb71099d302a5959b027695c993d7a280995b154a9a931113; output-bytes=62; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=35bd041f0895d78115118ac03046b020c5c3899b716390ef572142b8ae5b9ccf; exit=0; EXPECT=matched; output-sha256=7dada7398bc41fce51ab0bfb0791f3d0a46277f3e9c8e39ef1a9a3cc583cb032; output-bytes=62; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
 - [ ] G6: Braeden can open NextStep in preferred iPhone Chrome and continue this PC project from the iPhone ChatGPT Codex connection.
   EVIDENCE: pending; Braeden reports pairing should now be connected but the app link returned 404, then the direct sign-in link opened ordinary web ChatGPT. Authenticated service requests verify hosted assets; anonymous requests return a sign-in page and the sign-in route supplies the correct NextStep callback. The landing-page logo links to ordinary ChatGPT while its Continue with ChatGPT button starts Site login; whether this explains the phone behavior is unconfirmed. Actual phone app access and a phone-origin coding turn remain unconfirmed.
@@ -38,17 +38,17 @@ GitHub follow-up: migrate the complete source and Git history to BabGod's privat
 - [x] G8: Initial page script bytes are reduced from the recovered baseline while reference PDFs remain byte-identical and directly downloadable.
   CHECK: node scripts/verify-delivery.mjs performance
   EXPECT: NEXTSTEP_STARTUP_VERIFIED
-  EVIDENCE: automatic-evidence=v1; definition-sha256=b6c078f58564682b1b776af0d2a084615ac65fa7bd08919aa28e038ff83b082f; exit=0; EXPECT=matched; output-sha256=202902ff06a11920be1cfc74751185ff3697407b33a2db99c7363deda0070274; output-bytes=231; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=b6c078f58564682b1b776af0d2a084615ac65fa7bd08919aa28e038ff83b082f; exit=0; EXPECT=matched; output-sha256=9115693ad4b1e3f42e60fc32e8b0e36bc8c585c51d5b5df930347d84d77be7e6; output-bytes=231; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
-- [ ] G9: GitHub holds the complete NextStep history in a private BabGod/NextStep repository, and the local primary remote and branch point to that verified repository.
+- [x] G9: GitHub holds the complete NextStep history in a private BabGod/NextStep repository, and the local primary remote and branch point to that verified repository.
   CHECK: node scripts/verify-github.mjs
   EXPECT: NEXTSTEP_GITHUB_VERIFIED
-  EVIDENCE: pending; GitHub connector confirms BabGod. PC Git authentication is awaiting device authorization before repository creation and push.
+  EVIDENCE: automatic-evidence=v1; definition-sha256=6250f2e5fba3443de5cda441c0b2296eea606c681a865466b0056d2ae23d946c; exit=0; EXPECT=matched; output-sha256=66742a7e9b9059496ce9db67ed51274d1c5b4648e8aab0d549e5de6beb294a5f; output-bytes=198; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
-- [ ] G10: The access-code server fails closed and protects every app asset; valid sessions, rejection, expiry, rotation, logout and PDF ranges pass isolated tests without exposing credentials in the bundle.
+- [x] G10: The access-code server fails closed and protects every app asset; valid sessions, rejection, expiry, rotation, logout and PDF ranges pass isolated tests without exposing credentials in the bundle.
   CHECK: node scripts/verify-access-gate.mjs
   EXPECT: NEXTSTEP_ACCESS_GATE_VERIFIED
-  EVIDENCE: pending implementation.
+  EVIDENCE: automatic-evidence=v1; definition-sha256=308ffa0ad928be45c592811c640a2745459e9e8f2f58c62668c13a0e706a58eb; exit=0; EXPECT=matched; output-sha256=e99648875395442ffdf3af1a75b91a622ca523be71b531d4e5b06b97fb60ca60; output-bytes=525; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
 - [ ] G11: The deployed URL opens the code entry page without ChatGPT sign-in and requires a valid code/session for every app asset, including direct file requests.
   EVIDENCE: pending deployment and fresh anonymous, incorrect-code and valid-code HTTP checks; physical iPhone checks remain separate in G6.
