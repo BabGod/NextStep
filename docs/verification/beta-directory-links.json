@@ -1,0 +1,11 @@
+{
+  "reviewed": "2026-11-05",
+  "publisherIndex": "https://coloradochildrep.org/attorneys/attorneys-help-center/",
+  "replacements": {
+    "https://coloradochildrep.org/wp-content/uploads/2026/07/03-OCR-FY27-Appointment-List.pdf": "https://coloradochildrep.org/wp-content/uploads/2026/10/03-OCR-FY27-Appointment-List.pdf",
+    "https://coloradochildrep.org/wp-content/uploads/2026/07/13-OCR-FY27-Appointment-List.pdf": "https://coloradochildrep.org/wp-content/uploads/2026/10/13-OCR-FY27-Appointment-List.pdf",
+    "https://coloradochildrep.org/wp-content/uploads/2026/07/16-OCR-FY27-Appointment-List.pdf": "https://coloradochildrep.org/wp-content/uploads/2026/10/16-OCR-FY27-Appointment-List.pdf",
+    "https://coloradochildrep.org/wp-content/uploads/2026/07/19-OCR-FY27-Appointment-List-1.pdf": "https://coloradochildrep.org/wp-content/uploads/2026/10/19-OCR-FY27-Appointment-List.pdf"
+  },
+  "bundledCopies": "Existing PDFs and contact extraction remain the explicitly dated September 26, 2026 snapshot. Four publisher source URLs moved to October paths; current PDFs returned 200. Source document opens current publisher edition. No old PDF bytes or stored profile selections were changed."
+}

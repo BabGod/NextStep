@@ -2,7 +2,7 @@
 window.DYS_NEWS = {
   "version": 1,
   "policyVersion": 3,
-  "reviewedThrough": "2026-10-14T23:34:04.345Z",
+  "reviewedThrough": "2026-11-05T10:00:00.000Z",
   "checkedAt": null,
   "reviewPolicy": {
     "version": 3,
@@ -14,8 +14,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-02T22:49:58.000Z",
         "sourceId": "denverpost",
         "category": "Oversight",
-        "summary": "The Denver Post reports that DYS director Alex Stojsavljevic announced his resignation, with his departure set for October 23. Deputy director Natalie Chrastil is expected to lead temporarily. The change comes amid staffing problems, leadership concerns and federal scrutiny of facility conditions.",
-        "reviewedAt": "2026-10-14T22:46:24.759Z"
+        "summary": "In its October 2 report, The Denver Post described DYS director Alex Stojsavljevic’s resignation, with October 23 named as his departure date. The article said deputy director Natalie Chrastil would serve temporarily. It placed the leadership change in the context of staffing concerns and federal scrutiny of facility conditions.",
+        "reviewedAt": "2026-11-05T10:00:00.000Z"
       },
       {
         "url": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
@@ -24,8 +24,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-07T17:54:20.000Z",
         "sourceId": "denvergazette",
         "category": "Oversight",
-        "summary": "Michelle Barnes is leaving CDHS, the department that oversees DYS. The Denver Gazette reports that Minna Castillo will lead temporarily. Its coverage describes broader scrutiny of youth detention conditions and delayed releases, without identifying individual youth.",
-        "reviewedAt": "2026-10-14T22:46:24.759Z"
+        "summary": "The Denver Gazette reported on October 7 that Michelle Barnes was leaving CDHS, which oversees DYS, and that Minna Castillo would lead temporarily. The report placed the transition in the context of scrutiny of detention conditions and delayed releases. It covers agency leadership rather than an individual youth’s case.",
+        "reviewedAt": "2026-11-05T10:00:00.000Z"
       },
       {
         "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
@@ -34,8 +34,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-28T19:10:13.000Z",
         "sourceId": "cpo",
         "category": "Policy & participation",
-        "summary": "Colorado participation opportunity: the Child Protection Ombudsman is holding a community meeting in Grand Junction on October 15, 2–4:30 p.m. Meet the oversight team, learn about its services and hear from local organizations serving children and families. The notice lists the Grand Junction Convention Center; this is an in-person event.",
-        "reviewedAt": "2026-10-14T23:20:47.033Z"
+        "summary": "This community meeting took place October 15, 2026, in Grand Junction. The Child Protection Ombudsman’s notice described an introduction to its oversight services and presentations from local organizations serving children and families. The event page records that meeting; it is not an invitation to an upcoming event.",
+        "reviewedAt": "2026-11-05T10:00:00.000Z"
       },
       {
         "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
@@ -54,8 +54,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-25T12:00:00.000Z",
         "sourceId": "ojjdp-reentry",
         "category": "Policy & participation",
-        "summary": "National funding opportunity: OJJDP opened grants of up to $750,000 for eligible agencies and nonprofits providing youth services before and after release. Colorado providers can check the eligibility requirements. This funds organizations, not individual family payments. Application stages close November 2 and November 9; the notice also gives registration requirements.",
-        "reviewedAt": "2026-10-14T23:20:47.033Z"
+        "summary": "The November 2 Grants.gov deadline for this youth reentry grant has passed. Only organizations that submitted that first stage on time can continue to the November 9 JustGrants deadline. The program supports eligible agencies and nonprofits providing services before and after release; it is not a payment to individuals or families. Check the agency notice for final submission requirements.",
+        "reviewedAt": "2026-11-05T10:00:00.000Z"
       },
       {
         "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
@@ -74,8 +74,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-01T00:00:00.000Z",
         "sourceId": "ciyj",
         "category": "Policy & participation",
-        "summary": "National reentry opportunity: CIYJ is accepting applications through October 31 for up to $500 toward essentials after release. Applicants need a participating PbS site, staff support and an expected November–December 2026 release. Current Colorado site participation is unconfirmed—ask facility staff to check eligibility before preparing an application.",
-        "reviewedAt": "2026-10-14T23:20:47.033Z"
+        "summary": "The 2026 Reentry Award application window closed October 31. CIYJ offered up to $500 for essentials after release, with a participating PbS site, staff support and an expected November–December release required. Colorado site participation was not confirmed. This notice records that round; ask facility staff about future opportunities.",
+        "reviewedAt": "2026-11-05T10:00:00.000Z"
       },
       {
         "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
@@ -119,10 +119,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-07T17:54:20.000Z",
       "sourceId": "denvergazette",
       "sourceName": "The Denver Gazette",
-      "summary": "Michelle Barnes is leaving CDHS, the department that oversees DYS. The Denver Gazette reports that Minna Castillo will lead temporarily. Its coverage describes broader scrutiny of youth detention conditions and delayed releases, without identifying individual youth.",
+      "summary": "The Denver Gazette reported on October 7 that Michelle Barnes was leaving CDHS, which oversees DYS, and that Minna Castillo would lead temporarily. The report placed the transition in the context of scrutiny of detention conditions and delayed releases. It covers agency leadership rather than an individual youth’s case.",
       "category": "Oversight",
       "reviewedHash": "85f243b12383d33a369a8576c96cc08cea121a595c4f4d65de7b7a8205c1fa5f",
-      "reviewedAt": "2026-10-14T22:46:24.759Z"
+      "reviewedAt": "2026-11-05T10:00:00.000Z"
     },
     {
       "id": "f237114e83c132070c7e",
@@ -131,10 +131,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-02T22:49:58.000Z",
       "sourceId": "denverpost",
       "sourceName": "The Denver Post",
-      "summary": "The Denver Post reports that DYS director Alex Stojsavljevic announced his resignation, with his departure set for October 23. Deputy director Natalie Chrastil is expected to lead temporarily. The change comes amid staffing problems, leadership concerns and federal scrutiny of facility conditions.",
+      "summary": "In its October 2 report, The Denver Post described DYS director Alex Stojsavljevic’s resignation, with October 23 named as his departure date. The article said deputy director Natalie Chrastil would serve temporarily. It placed the leadership change in the context of staffing concerns and federal scrutiny of facility conditions.",
       "category": "Oversight",
       "reviewedHash": "bac711dc3804b44e403abccf75c7cd8baee425e557cad841585ca5d53f36c845",
-      "reviewedAt": "2026-10-14T22:46:24.759Z"
+      "reviewedAt": "2026-11-05T10:00:00.000Z"
     },
     {
       "id": "79443994329f654ed82d",
@@ -155,10 +155,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "sourceId": "ciyj",
       "sourceName": "Center for Improving Youth Justice",
-      "summary": "National reentry opportunity: CIYJ is accepting applications through October 31 for up to $500 toward essentials after release. Applicants need a participating PbS site, staff support and an expected November–December 2026 release. Current Colorado site participation is unconfirmed—ask facility staff to check eligibility before preparing an application.",
+      "summary": "The 2026 Reentry Award application window closed October 31. CIYJ offered up to $500 for essentials after release, with a participating PbS site, staff support and an expected November–December release required. Colorado site participation was not confirmed. This notice records that round; ask facility staff about future opportunities.",
       "category": "Policy & participation",
       "reviewedHash": "a708596caa47dfe6fb7e6cb6d7e1c96cde0a0a6c7959f25fab8bc1879bc2ca39",
-      "reviewedAt": "2026-10-14T23:20:47.033Z"
+      "reviewedAt": "2026-11-05T10:00:00.000Z"
     },
     {
       "id": "0471b83290efca08e4b4",
@@ -167,10 +167,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-28T19:10:13.000Z",
       "sourceId": "cpo",
       "sourceName": "Colorado Child Protection Ombudsman",
-      "summary": "Colorado participation opportunity: the Child Protection Ombudsman is holding a community meeting in Grand Junction on October 15, 2–4:30 p.m. Meet the oversight team, learn about its services and hear from local organizations serving children and families. The notice lists the Grand Junction Convention Center; this is an in-person event.",
+      "summary": "This community meeting took place October 15, 2026, in Grand Junction. The Child Protection Ombudsman’s notice described an introduction to its oversight services and presentations from local organizations serving children and families. The event page records that meeting; it is not an invitation to an upcoming event.",
       "category": "Policy & participation",
       "reviewedHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
-      "reviewedAt": "2026-10-14T23:20:47.033Z"
+      "reviewedAt": "2026-11-05T10:00:00.000Z"
     },
     {
       "id": "9c368053debe4100b3a2",
@@ -179,10 +179,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-25T12:00:00.000Z",
       "sourceId": "ojjdp-reentry",
       "sourceName": "OJJDP · Youth reentry funding",
-      "summary": "National funding opportunity: OJJDP opened grants of up to $750,000 for eligible agencies and nonprofits providing youth services before and after release. Colorado providers can check the eligibility requirements. This funds organizations, not individual family payments. Application stages close November 2 and November 9; the notice also gives registration requirements.",
+      "summary": "The November 2 Grants.gov deadline for this youth reentry grant has passed. Only organizations that submitted that first stage on time can continue to the November 9 JustGrants deadline. The program supports eligible agencies and nonprofits providing services before and after release; it is not a payment to individuals or families. Check the agency notice for final submission requirements.",
       "category": "Policy & participation",
       "reviewedHash": "4b7af32688e6f46de7043490fc36e468ea1712472403940fcb0af4689e97ed58",
-      "reviewedAt": "2026-10-14T23:20:47.033Z"
+      "reviewedAt": "2026-11-05T10:00:00.000Z"
     },
     {
       "id": "c458f1347b9647c866e3",
@@ -242,13 +242,6 @@ window.DYS_NEWS = {
       "id": "denvergazette",
       "name": "The Denver Gazette",
       "url": "https://www.denvergazette.com/tag/colorado-dept-of-human-services/",
-      "status": "cached",
-      "lastSuccessAt": null
-    },
-    {
-      "id": "dcj-bulletins",
-      "name": "DCJ · Public board updates",
-      "url": "https://content.govdelivery.com/accounts/CODCJ/bulletins/42a84fd",
       "status": "cached",
       "lastSuccessAt": null
     },

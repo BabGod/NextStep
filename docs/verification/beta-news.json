@@ -1,0 +1,508 @@
+{
+  "checkedAt": "2026-11-05T10:11:15.183Z",
+  "clientDate": "2026-11-05",
+  "sourceHashes": {
+    "web/news-data.js": "7c5dccb6d183b5f1e81146ce554a2a70ae1b6a4414063da8247176caed23d71e",
+    "web/news-presentation.js": "f82655c3c2284a5eaf64f3a88e7356eb8c762246ba6b5115caf9d1453d6398c1"
+  },
+  "counts": {
+    "posts": 9,
+    "approvals": 9,
+    "sourceEntries": 12,
+    "presentationCards": 9,
+    "uniqueUrls": 14
+  },
+  "links": [
+    {
+      "url": "https://cdhs.colorado.gov/about-cdhs/news/cdhs-press-releases",
+      "locations": [
+        "sources[0]:cdhs"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.769Z",
+      "status": 403,
+      "finalUrl": "https://cdhs.colorado.gov/about-cdhs/news/cdhs-press-releases",
+      "contentType": "text/html",
+      "classification": "automated-access-denied",
+      "title": "ERROR: The request could not be satisfied",
+      "responseBytes": 919,
+      "elapsedMs": 119,
+      "evidence": "HTTP response status; a denied request does not establish a dead link."
+    },
+    {
+      "url": "https://coloradochildrep.org/feed/",
+      "locations": [
+        "sources[1]:ocr"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.794Z",
+      "status": 200,
+      "finalUrl": "https://coloradochildrep.org/feed/",
+      "contentType": "application/rss+xml; charset=UTF-8",
+      "classification": "reachable",
+      "title": "Colorado Office of the Child&#039;s Representative",
+      "responseBytes": 43481,
+      "elapsedMs": 93,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
+      "locations": [
+        "items[5]:0471b83290efca08e4b4",
+        "reviewPolicy.articles[2]",
+        "sources[5]:cpo",
+        "presentation:0471b83290efca08e4b4"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.795Z",
+      "status": 200,
+      "finalUrl": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "title": "CPO Annual Out-of-Town Community Meeting - Child Protection Ombudsman of Colorado",
+      "responseBytes": 156316,
+      "elapsedMs": 129,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
+      "locations": [
+        "items[8]:1f3bbf6e132bf7ac8215",
+        "reviewPolicy.articles[3]",
+        "sources[6]:cms-reentry",
+        "presentation:1f3bbf6e132bf7ac8215"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.924Z",
+      "status": 200,
+      "finalUrl": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
+      "contentType": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "title": "CMS Approves Three New Reentry Section 1115 Demonstrations and Releases Reentry Frequently Asked Questions",
+      "responseBytes": 35635,
+      "elapsedMs": 100,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://dcj.colorado.gov/taxonomy/term/100014",
+      "locations": [
+        "sources[2]:dcj"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.925Z",
+      "status": 403,
+      "finalUrl": "https://dcj.colorado.gov/taxonomy/term/100014",
+      "contentType": "text/html",
+      "classification": "automated-access-denied",
+      "title": "ERROR: The request could not be satisfied",
+      "responseBytes": 919,
+      "elapsedMs": 111,
+      "evidence": "HTTP response status; a denied request does not establish a dead link."
+    },
+    {
+      "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
+      "locations": [
+        "items[3]:79443994329f654ed82d",
+        "reviewPolicy.articles[5]",
+        "sources[8]:dra",
+        "presentation:79443994329f654ed82d"
+      ],
+      "checkedAt": "2026-11-05T09:59:35.925Z",
+      "status": 200,
+      "finalUrl": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "title": "Kings County Probation Department Agrees to Reform Juvenile Detention Center Following Disability Rights Investigation and Lawsuit - Disability Rights Advocates",
+      "responseBytes": 134918,
+      "elapsedMs": 717,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
+      "locations": [
+        "items[0]:aecb17d78eb10dc1ca1f",
+        "reviewPolicy.articles[8]",
+        "sources[11]:ncyl-colorado",
+        "presentation:aecb17d78eb10dc1ca1f"
+      ],
+      "checkedAt": "2026-11-05T09:59:36.643Z",
+      "status": 403,
+      "finalUrl": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "automated-access-denied",
+      "title": "Just a moment...",
+      "responseBytes": 5798,
+      "elapsedMs": 102,
+      "evidence": "HTTP response status; a denied request does not establish a dead link."
+    },
+    {
+      "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
+      "locations": [
+        "items[6]:9c368053debe4100b3a2",
+        "reviewPolicy.articles[4]",
+        "sources[7]:ojjdp-reentry",
+        "presentation:9c368053debe4100b3a2"
+      ],
+      "checkedAt": "2026-11-05T09:59:36.643Z",
+      "status": 200,
+      "finalUrl": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program | Office of Juvenile Justice and Delinquency Prevention",
+      "responseBytes": 50954,
+      "elapsedMs": 214,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://users.pbstandards.org/news/article/840",
+      "locations": [
+        "items[4]:580c162e4b366bd914f3",
+        "reviewPolicy.articles[6]",
+        "sources[9]:ciyj",
+        "presentation:580c162e4b366bd914f3"
+      ],
+      "checkedAt": "2026-11-05T09:59:36.644Z",
+      "status": 200,
+      "finalUrl": "https://users.pbstandards.org/news/article/840",
+      "contentType": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "title": "News - Now Accepting Applications for the 2026 Reentry Award (PbS)",
+      "responseBytes": 7653,
+      "elapsedMs": 460,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
+      "locations": [
+        "items[1]:aa638c0190cd04b0bddf",
+        "reviewPolicy.articles[1]",
+        "presentation:aa638c0190cd04b0bddf"
+      ],
+      "checkedAt": "2026-11-05T09:59:37.104Z",
+      "status": 200,
+      "finalUrl": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "title": "Michelle Barnes to leave Colorado Dept. of Human Services",
+      "responseBytes": 214182,
+      "elapsedMs": 187,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://www.denvergazette.com/tag/colorado-dept-of-human-services/",
+      "locations": [
+        "sources[4]:denvergazette"
+      ],
+      "checkedAt": "2026-11-05T09:59:37.105Z",
+      "status": 200,
+      "finalUrl": "https://www.denvergazette.com/tag/colorado-dept-of-human-services/",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "reachable",
+      "title": "Colorado Dept. of Human Services Archives - Denver Gazette",
+      "responseBytes": 178869,
+      "elapsedMs": 146,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://www.denverpost.com/?s=youth+services",
+      "locations": [
+        "sources[3]:denverpost"
+      ],
+      "checkedAt": "2026-11-05T09:59:37.105Z",
+      "status": 200,
+      "finalUrl": "https://www.denverpost.com/?s=youth+services",
+      "contentType": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "title": "Search Results for &#8220;youth services&#8221; &#8211; The Denver Post",
+      "responseBytes": 129610,
+      "elapsedMs": 694,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/",
+      "locations": [
+        "items[2]:f237114e83c132070c7e",
+        "reviewPolicy.articles[0]",
+        "presentation:f237114e83c132070c7e"
+      ],
+      "checkedAt": "2026-11-05T09:59:37.799Z",
+      "status": 200,
+      "finalUrl": "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/",
+      "contentType": "text/html; charset=utf-8",
+      "classification": "reachable",
+      "title": "Colorado Division of Youth Services director resigns from job",
+      "responseBytes": 191525,
+      "elapsedMs": 28,
+      "evidence": "HTTP response received; classification also checks page title for access challenges."
+    },
+    {
+      "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
+      "locations": [
+        "items[7]:c458f1347b9647c866e3",
+        "reviewPolicy.articles[7]",
+        "sources[10]:jurist",
+        "presentation:c458f1347b9647c866e3"
+      ],
+      "checkedAt": "2026-11-05T09:59:37.799Z",
+      "status": 403,
+      "finalUrl": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
+      "contentType": "text/html; charset=UTF-8",
+      "classification": "automated-access-denied",
+      "title": "Just a moment...",
+      "responseBytes": 5904,
+      "elapsedMs": 115,
+      "evidence": "HTTP response status; a denied request does not establish a dead link."
+    }
+  ],
+  "articles": [
+    {
+      "id": "aecb17d78eb10dc1ca1f",
+      "url": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
+      "title": "NCYL’s Dana Flores honored with ‘Game Changer’ Award",
+      "publishedAt": "2026-10-08T16:00:01.078Z",
+      "reviewedAt": "2026-10-14T23:34:04.345Z",
+      "approvalHash": "d1012c7b6a1298bdf6ca6a61e331301d1d1b834a2e9e0017a27d5f42f2a82cb3",
+      "presentationTitle": "Colorado youth-justice advocates honored",
+      "review": {
+        "scope": "Organizational advocacy award; no individual youth case.",
+        "evidence": "Official NCYL Medium article read using web research on November 5; title, award, organization and Colorado advocacy scope match.",
+        "supportingSources": [
+          "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e"
+        ]
+      }
+    },
+    {
+      "id": "aa638c0190cd04b0bddf",
+      "url": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
+      "title": "Michelle Barnes resigns from Colorado human services agency",
+      "publishedAt": "2026-10-07T17:54:20.000Z",
+      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "approvalHash": "85f243b12383d33a369a8576c96cc08cea121a595c4f4d65de7b7a8205c1fa5f",
+      "presentationTitle": "Michelle Barnes resigns from CDHS",
+      "review": {
+        "scope": "Agency leadership and systemic oversight.",
+        "evidence": "Publisher article read November 5. October 7 publication, Barnes resignation and planned interim leadership match. Frame as dated reporting rather than a guarantee of the current officeholder.",
+        "supportingSources": [
+          "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/"
+        ]
+      }
+    },
+    {
+      "id": "f237114e83c132070c7e",
+      "url": "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/",
+      "title": "Colorado Division of Youth Services director resigns after just a year on the job",
+      "publishedAt": "2026-10-02T22:49:58.000Z",
+      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "approvalHash": "bac711dc3804b44e403abccf75c7cd8baee425e557cad841585ca5d53f36c845",
+      "presentationTitle": "Colorado DYS director announces resignation",
+      "review": {
+        "scope": "Agency leadership and systemic oversight.",
+        "evidence": "Publisher article retrieved directly November 5 (HTTP 200) after the web reader could not open it. It names the planned October 23 departure and Natalie Chrastil interim appointment. Use dated historical framing; the stored fingerprint remains the original approval hash.",
+        "supportingSources": [
+          "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/"
+        ]
+      }
+    },
+    {
+      "id": "79443994329f654ed82d",
+      "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
+      "title": "Kings County Probation Department Agrees to Reform Juvenile Detention Center Following Disability Rights Investigation and Lawsuit",
+      "publishedAt": "2026-10-01T15:53:31.000Z",
+      "reviewedAt": "2026-10-14T23:20:47.033Z",
+      "approvalHash": "4e6ae570e5df2b43abdf513a8e3d2eb53a17c5ee608d1718c076c36276661e24",
+      "presentationTitle": "Kings County agrees to detention reforms",
+      "review": {
+        "scope": "Institutional disability-rights settlement in California; Colorado distinction retained.",
+        "evidence": "Publisher release read November 5. Reform settlement, pending education-office claims and organizational focus match.",
+        "supportingSources": [
+          "https://dralegal.org/press/kings-county-juvenile-center-settlement/"
+        ]
+      }
+    },
+    {
+      "id": "580c162e4b366bd914f3",
+      "url": "https://users.pbstandards.org/news/article/840",
+      "title": "Now Accepting Applications for the 2026 Reentry Award",
+      "publishedAt": "2026-10-01T00:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "approvalHash": "a708596caa47dfe6fb7e6cb6d7e1c96cde0a0a6c7959f25fab8bc1879bc2ca39",
+      "presentationTitle": "2026 Reentry Award deadline has passed",
+      "review": {
+        "scope": "Dated national reentry award, not guaranteed Colorado eligibility.",
+        "evidence": "Publisher article retrieved directly November 5 (HTTP 200) confirms October 1–31, 2026. The linked official application was read and confirms a participating PbS site, staff recommendation and expected November–December release. The deadline has passed; retain as a past opportunity, not an open application round.",
+        "supportingSources": [
+          "https://users.pbstandards.org/news/article/840",
+          "https://improvingyouthjustice.org/reentry-award-upload/",
+          "https://improvingyouthjustice.org/wp-content/uploads/2026/10/2026ReentryAwardApplication.pdf"
+        ]
+      }
+    },
+    {
+      "id": "0471b83290efca08e4b4",
+      "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
+      "title": "CPO Annual Out-of-Town Community Meeting",
+      "publishedAt": "2026-09-28T19:10:13.000Z",
+      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "approvalHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
+      "presentationTitle": "CPO’s October community meeting",
+      "review": {
+        "scope": "Past community event in Grand Junction.",
+        "evidence": "Publisher event page read November 5 explicitly marks the October 15, 2026 meeting as past. Retain as past-event information, not an invitation to attend.",
+        "supportingSources": [
+          "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/"
+        ]
+      }
+    },
+    {
+      "id": "9c368053debe4100b3a2",
+      "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
+      "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
+      "publishedAt": "2026-09-25T12:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "approvalHash": "4b7af32688e6f46de7043490fc36e468ea1712472403940fcb0af4689e97ed58",
+      "presentationTitle": "Youth reentry grants: first deadline passed",
+      "review": {
+        "scope": "Funding for organizations; no direct family payment.",
+        "evidence": "Current OJJDP page read November 5 explicitly says the November 2 first-stage deadline passed. Only applicants who submitted at Grants.gov may continue to November 9 JustGrants stage. Do not invite fresh applications after the first deadline.",
+        "supportingSources": [
+          "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751"
+        ]
+      }
+    },
+    {
+      "id": "c458f1347b9647c866e3",
+      "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
+      "title": "US Juvenile Justice Reform Should Start With Who Decides a Child’s Future",
+      "publishedAt": "2026-09-24T23:23:45.000Z",
+      "reviewedAt": "2026-10-14T23:25:55.379Z",
+      "approvalHash": "13a7e3d94bc507036c1da99595223ea23302e90c7371a16b6eaf81ddca8465e7",
+      "presentationTitle": "Who decides a young person’s future?",
+      "review": {
+        "scope": "Structural policy commentary; not a new law or individual youth case.",
+        "evidence": "Publisher commentary read November 5. Ten-state comparison including Colorado and recommendations for clear decision rules match.",
+        "supportingSources": [
+          "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/"
+        ]
+      }
+    },
+    {
+      "id": "1f3bbf6e132bf7ac8215",
+      "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
+      "title": "CMS Approves Three New Reentry Section 1115 Demonstrations and Releases Reentry Frequently Asked Questions",
+      "publishedAt": "2026-09-23T18:59:00.000Z",
+      "reviewedAt": "2026-10-14T23:20:47.033Z",
+      "approvalHash": "28fdea699e6e519efac2f29519911ec751cf53d4274a20d4122bf814364c40f0",
+      "presentationTitle": "New Medicaid guidance for reentry",
+      "review": {
+        "scope": "National health-policy bulletin with careful Colorado implementation distinction.",
+        "evidence": "CMS bulletin read November 5 confirms September 23 release and FAQs. CMS approved-states page separately lists Colorado, corroborating that part of the summary.",
+        "supportingSources": [
+          "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
+          "https://www.medicaid.gov/medicaid/section-1115-demonstrations/reentry-section-1115-demonstrations"
+        ]
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "ciyj-deadline",
+      "summary": "October 31 application deadline passed; show closed/past framing on card and summary.",
+      "status": "resolved-in-source"
+    },
+    {
+      "id": "cpo-past-event",
+      "summary": "October 15 event is past; card and summary must not invite attendance.",
+      "status": "resolved-in-source"
+    },
+    {
+      "id": "ojjdp-first-stage",
+      "summary": "November 2 first-stage deadline passed; November 9 continuation requires a timely first-stage submission.",
+      "status": "resolved-in-source"
+    },
+    {
+      "id": "dys-departure-tense",
+      "summary": "Do not frame the reported October 23 departure as a future current event.",
+      "status": "resolved-in-source"
+    },
+    {
+      "id": "targeted-source",
+      "summary": "Removed the targeted SOMB bulletin from the news source list; broad third-party guides are outside this news audit.",
+      "status": "resolved-in-source"
+    }
+  ],
+  "limitations": [
+    "HTTP reachability is not a mobile rendering or subscription-access certificate.",
+    "Publisher pages can change; no authenticated paywall or sign-in flow was exercised.",
+    "Historical article approval hashes were checked for internal consistency, not recomputed from unavailable publisher bodies.",
+    "No new articles or live collector edition was introduced."
+  ],
+  "reviewedSources": [
+    {
+      "id": "cdhs",
+      "url": "https://cdhs.colorado.gov/about-cdhs/news/cdhs-press-releases",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "ocr",
+      "url": "https://coloradochildrep.org/feed/",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "dcj",
+      "url": "https://dcj.colorado.gov/taxonomy/term/100014",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "denverpost",
+      "url": "https://www.denverpost.com/?s=youth+services",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "denvergazette",
+      "url": "https://www.denvergazette.com/tag/colorado-dept-of-human-services/",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "cpo",
+      "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "cms-reentry",
+      "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "ojjdp-reentry",
+      "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "dra",
+      "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "ciyj",
+      "url": "https://users.pbstandards.org/news/article/840",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "jurist",
+      "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
+      "status": "cached",
+      "lastSuccessAt": null
+    },
+    {
+      "id": "ncyl-colorado",
+      "url": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
+      "status": "cached",
+      "lastSuccessAt": null
+    }
+  ]
+}

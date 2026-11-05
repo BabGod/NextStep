@@ -1,3 +1,13 @@
+# First beta release candidate — November 5, 2026
+
+Braeden approved the preview and requested publication to main and the shared app. The beta audit accounts for 21 resources, 7 GAL topics, 25 reference PDFs, 139 directory contacts, 12 facilities, 9 news posts and 132 URL targets. Four moved OCR directory URLs were corrected; bundled directories remain labeled September 26 saved copies. Five news findings were resolved, including expired deadlines and removal of a targeted source. Empty-profile People now offers Add profile. All original PDF bytes and browser storage identities are preserved.
+
+Current automated network evidence: 126 reachable URLs, four reviewed external exceptions (two Friends for Youth TLS failures, Medium and JURIST access challenges), plus two service/development templates. Phone rendering and native file/calendar handoffs remain unverified because Browser Use cannot verify its saved permissions. See GATES-BETA.md and docs/verification/beta-*.json. Rollback is recorded in docs/releases/beta-1-rollback.json. Publication results will be recorded after deployment.
+
+Next authorized task: after first beta publication, revise all app summaries into natural, direct language. The previous 40–75 word target is superseded by Braeden's explicit instruction against padding and redundant language labels. This copy revision is not yet implemented.
+
+---
+
 # Home-first startup and Second Chance preview - November 5, 2026
 
 The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now opens fresh visitors on Home / A place to begin. The profile selector says (not added) until setup is explicitly started or existing answers are recognized. Add profile uses the crimson primary treatment and opens the questionnaire. The first action reuses the initial profile ID, preserving browsing saves, contact/date data and document ownership. Adding another profile still creates a separate profile. Failed storage writes roll back the attempted start.
@@ -32,7 +42,7 @@ The shared production Site remains version 4; GitHub main remains 2b586b6d6eb205
 
 # Fuller resource summaries preview - November 5, 2026
 
-The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now has fuller descriptions under its crimson resource headings. All 45 linked items across 20 resources and 12 document entries across seven GAL reference topics have original briefs of 39–59 words. The OCR youth library and feedback entries explain their distinct purposes. Generated descriptions for all 12 selectable facilities and case-district directories are fuller, and five FAQ answers are expanded. Browsing tiles remain compact.
+The private preview at https://nextstep-design-preview.blbabcock03.chatgpt.site now has fuller descriptions under its crimson resource headings. All 45 linked items across 20 resources and 12 document entries across seven GAL reference topics have original briefs of 39â€“59 words. The OCR youth library and feedback entries explain their distinct purposes. Generated descriptions for all 12 selectable facilities and case-district directories are fuller, and five FAQ answers are expanded. Browsing tiles remain compact.
 
 Summaries appear in tan panels using the same paper color as the surrounding app, with dark text and natural height. Open link/Open PDF actions sit below the text. Resource overview and next-step paragraphs use the same treatment. Contacts remain above the reading content; citations remain at the bottom. No URLs, contact data, legal excerpts or PDF bytes were changed. AGENTS.md and docs/RESOURCE-EDITORIAL.md establish the continuing standard: substantive headings, digestible explanations of content/use, primary-source checking, meaningful audience distinctions and no filler or invented details.
 
@@ -42,7 +52,7 @@ Preview version 4: appgprj_6aec2ca75c948191981feed54955dd5e~appgver_0083185105f8
 
 The source checks cover all 20 rendered resource pages across the four routes, all seven GAL topics, the 57 linked summaries, all 12 facility-description variants, escaped markup and a negative control rejecting thin captions. A data-integrity digest preserves contacts, URLs, legal excerpts and other catalog fields. Existing document persistence/failure, content exclusions, contact/calendar and source-preservation checks pass. The generated preview Worker passes 247 assertions and is 9,566,637 gzip bytes. No dependency or service was added.
 
-GATES-RESOURCE-SUMMARIES.md: four met, one unmet, zero abandoned. Actual phone reading comfort, panel appearance and Braeden’s preference remain pending; Browser Use still cannot verify its saved permissions, so no rendered phone QA was performed. Preview review is required before promotion. The prior iPhone document/calendar interaction limits also remain unresolved.
+GATES-RESOURCE-SUMMARIES.md: four met, one unmet, zero abandoned. Actual phone reading comfort, panel appearance and Braedenâ€™s preference remain pending; Browser Use still cannot verify its saved permissions, so no rendered phone QA was performed. Preview review is required before promotion. The prior iPhone document/calendar interaction limits also remain unresolved.
 
 The shared production Site remains version 4; its version number is separate from preview version 4. GitHub main is unchanged at 2b586b6d6eb205e3ca48572720befcc6128fd0aa. Source work remains on codex/warm-design-preview. No main push or production deployment was performed. Earlier records below are historical.
 
@@ -98,7 +108,7 @@ The record below describes the previous production delivery; its historical gate
 
 ---
 
-# Delivery status — November 4, 2026
+# Delivery status â€” November 4, 2026
 
 NextStep opens on Braeden's iPhone in Chrome. He confirmed "Yes, NextStep opens" after the four-digit PIN deployment. The requested PIN has no attempt limit or lockout. Its configured value is kept out of source and documented in the private conversation.
 

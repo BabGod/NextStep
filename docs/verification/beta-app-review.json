@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-11-05T10:11:16.030Z",
+  "reviewer": "Independent beta app review leaf",
+  "reviewedFiles": {
+    "web/app.js": "04356fbd835e17e68e4d9c81f7691e3ef0b5babee5d595f0b3965d3cbf4b2412",
+    "web/document-library.js": "260bbf251745ceb0ef0ec3ce1e67ff6c2190bd8953dc2deaf6b3f8184860ee68",
+    "web/device-formats.js": "1e513b9250cbc350c601ed0325081a790f8fea203751f66ccff3bd5b7f4afb1d",
+    "web/resource-details.js": "b1ba7f42b77c09beaa43f8f692b4b4ec063d430a6195372427e06cb5d25d37f6",
+    "web/gal-resources.js": "c61b1ecca465bd371a785a83153d6fd209e42ef053a24c908cd025d496240f66",
+    "web/matched-document-data.js": "3208914a3c362929cb54f84e1a3fd94d8034ed46e110dc6f1051e7cc5b755426",
+    "web/news-data.js": "7c5dccb6d183b5f1e81146ce554a2a70ae1b6a4414063da8247176caed23d71e",
+    "web/news-presentation.js": "f82655c3c2284a5eaf64f3a88e7356eb8c762246ba6b5115caf9d1453d6398c1",
+    "web/warm.css": "be2e480d3acf217ca76e4a17980ac794f8dff000724b0a76657c371749174977",
+    "web/compact-tiles.css": "79450e9a8a749720f8a142c0582380b88bf19c92f12ac1de1758deeaf003f090"
+  },
+  "checks": [
+    {
+      "name": "rendered-navigation-and-reference-coverage",
+      "passed": true,
+      "screens": 493,
+      "renderedLinks": 2305,
+      "distinctLinkTargets": 509,
+      "resources": 21,
+      "galTopics": 7,
+      "referenceDocuments": 25,
+      "newsPosts": 9,
+      "galDirectoryContacts": 139,
+      "facilities": 12
+    },
+    {
+      "name": "new-visitor-people-entry",
+      "passed": true,
+      "emptyProfileEntry": true,
+      "existingProfileEdit": true
+    },
+    {
+      "name": "profile-removal-transaction-isolation",
+      "passed": true,
+      "twoConfirmations": true,
+      "quotaRollback": true,
+      "otherProfileFilesPreserved": true,
+      "lastProfileReturnsHome": true
+    },
+    {
+      "name": "scripts/verify-home-start.mjs",
+      "passed": true,
+      "outputSha256": "546e2069206cb01705f510fa13f33d4b654e3b556598b2286748ace9de530012",
+      "outputBytes": 273
+    },
+    {
+      "name": "scripts/verify-home-nav.mjs",
+      "passed": true,
+      "outputSha256": "e348af3bb6f6ad9da532a24083e615976085d4032df735de71a30e053ca14d55",
+      "outputBytes": 250
+    },
+    {
+      "name": "scripts/verify-documents.mjs catalog",
+      "passed": true,
+      "outputSha256": "00b839669241f933f91b82f7f840f8155a7f8d241c9525f2aef71ff5dde44b10",
+      "outputBytes": 35
+    },
+    {
+      "name": "scripts/verify-documents.mjs storage",
+      "passed": true,
+      "outputSha256": "5c5402e1ed3cf2af19a5e75d0d2cfbf53f27b9c708a438e53625e3bd58e0eea9",
+      "outputBytes": 35
+    },
+    {
+      "name": "scripts/verify-contact-calendar.mjs",
+      "passed": true,
+      "outputSha256": "f35a430a7e166e7a29910b2ce8be51fb4b44c9524fe942b522f19993599343af",
+      "outputBytes": 35
+    },
+    {
+      "name": "scripts/verify-preview-refinement.mjs",
+      "passed": true,
+      "outputSha256": "df91aa7f6194e59f0f7f0122b282fd84109ee859dd949041befa9838edb29819",
+      "outputBytes": 229
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "No browser rendering or native iPhone interaction claim: saved Browser Use permissions cannot be verified.",
+    "Calendar/Contacts handoffs are generated copies, not live synchronization or invitations.",
+    "Remote publisher reachability and editorial truth are audited in sibling/root link reports, not established by these DOM-template and data-flow fixtures.",
+    "Synthetic fixtures use isolated in-memory state and a transactional database simulation; no real profiles or files are accessed."
+  ]
+}

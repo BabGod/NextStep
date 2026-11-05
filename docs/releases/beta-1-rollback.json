@@ -1,0 +1,11 @@
+{
+  "recorded": "2026-11-05",
+  "projectId": "appgprj_6aebbc6003688191ad31432a57cb5f24",
+  "version": 4,
+  "versionId": "appgprj_6aebbc6003688191ad31432a57cb5f24~appgver_f04a8560522881918ce94b00afaa0e52",
+  "deploymentId": "appgdep_6aebccd47c90819187d35e29475a0bc5",
+  "source": "bec483d467bb8d16c17c857e3802e1eed85000b7",
+  "githubMainBeforeRelease": "2b586b6d6eb205e3ca48572720befcc6128fd0aa",
+  "url": "https://nextstep-braeden-demo.blbabcock03.chatgpt.site",
+  "protection": "Existing four-digit PIN and Worker assets; never roll back to unprotected versions 1 or 2."
+}

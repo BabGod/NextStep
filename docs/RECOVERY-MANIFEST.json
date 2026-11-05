@@ -43,7 +43,8 @@
       "target": "web/data.js",
       "bytes": 61358,
       "sha256": "60fc94dac2a93c0e6f67e025c963e4ba9e3de870135e69eb5fac56a37e611aff",
-      "modified": false
+      "modified": true,
+      "modificationNote": "November 5 beta audit: current publisher directory source links, saved-copy labels or verified LEAP joining status; original hash retained."
     },
     {
       "name": "device-formats.js",
@@ -65,7 +66,8 @@
       "target": "web/gal-contact-data.js",
       "bytes": 53293,
       "sha256": "779e9708612875f5bdf12caf1939efec706442e7ede5d1558001b8f44b66d3fe",
-      "modified": false
+      "modified": true,
+      "modificationNote": "November 5 beta audit: current publisher directory source links, saved-copy labels or verified LEAP joining status; original hash retained."
     },
     {
       "name": "gal-resources.js",
@@ -94,7 +96,8 @@
       "target": "web/leap-data.js",
       "bytes": 1630,
       "sha256": "9d35ae23f7d67798ec81d75a02a78a59f45da62ed4d30de2f70473e6e56aefa0",
-      "modified": false
+      "modified": true,
+      "modificationNote": "November 5 beta audit: current publisher directory source links, saved-copy labels or verified LEAP joining status; original hash retained."
     },
     {
       "name": "matched-document-data.js",

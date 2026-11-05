@@ -12,14 +12,14 @@ window.NEWS_PRESENTATION = {
     "title": "Michelle Barnes resigns from CDHS",
     "format": "Reporting",
     "area": "Colorado",
-    "preview": "Michelle Barnes is leaving the agency that oversees DYS. The change comes amid scrutiny of detention conditions and delayed releases."
+    "preview": "The October 7 report covered Barnes’s departure and planned interim leadership at the agency that oversees DYS."
   },
   "f237114e83c132070c7e": {
     "url": "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/",
     "title": "Colorado DYS director announces resignation",
     "format": "Reporting",
     "area": "Colorado",
-    "preview": "DYS director Alex Stojsavljevic plans to leave October 23. The change comes amid staffing concerns and federal scrutiny."
+    "preview": "The October 2 report announced a planned October 23 departure and interim leadership, amid staffing concerns and federal scrutiny."
   },
   "79443994329f654ed82d": {
     "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
@@ -30,24 +30,24 @@ window.NEWS_PRESENTATION = {
   },
   "580c162e4b366bd914f3": {
     "url": "https://users.pbstandards.org/news/article/840",
-    "title": "Applications open for the 2026 Reentry Award",
-    "format": "Opportunity",
+    "title": "2026 Reentry Award deadline has passed",
+    "format": "Past opportunity",
     "area": "National · eligibility applies",
-    "preview": "A national award offers up to $500 for reentry essentials. Applications close October 31; Colorado site eligibility is unconfirmed."
+    "preview": "The October 31 application window has closed. This notice describes the 2026 round and its eligibility requirements."
   },
   "0471b83290efca08e4b4": {
     "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
-    "title": "Meet Colorado’s Child Protection Ombudsman",
-    "format": "Community event",
+    "title": "CPO’s October community meeting",
+    "format": "Past community event",
     "area": "Grand Junction, Colorado",
-    "preview": "Meet the oversight team in Grand Junction on October 15. The in-person event runs from 2 to 4:30 in the afternoon."
+    "preview": "The October 15 meeting in Grand Junction has passed. The notice explains the oversight team’s community outreach."
   },
   "9c368053debe4100b3a2": {
     "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
-    "title": "New funding for youth reentry programs",
-    "format": "Funding notice",
+    "title": "Youth reentry grants: first deadline passed",
+    "format": "Funding deadline update",
     "area": "National · organizations",
-    "preview": "Federal grants support youth reentry services. Eligible agencies and nonprofits can apply; this is not a payment to families."
+    "preview": "The first application stage closed November 2. Eligible organizations that submitted on time have until November 9 for JustGrants."
   },
   "c458f1347b9647c866e3": {
     "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",

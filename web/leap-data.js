@@ -1,10 +1,10 @@
 'use strict';
 window.LEAP_DATA = {
-  checked: 'October 15, 2026',
+  checked: 'November 5, 2026',
   sourceUrl: 'https://coloradochildrep.org/about/leap/',
   applicationUrl: 'https://coloradochildrep.org/about/leap/',
-  applicationStatus: 'Applications currently closed',
-  applicationNote: 'You can still visit OCR’s LEAP page for joining information and contact OCR about the next opportunity.',
+  applicationStatus: 'Contact OCR about joining',
+  applicationNote: 'OCR asks people interested in joining LEAP to email info@coloradochildrep.org. Ask about the next opportunity and how to take part.',
   summary: 'LEAP is OCR’s Lived Experts Action Panel. Young adults draw on their experiences with child welfare and juvenile justice to help improve how attorneys, courts and public systems serve youth.',
   activities: [
     {title:'Share lived expertise', text:'Help GALs, Counsel for Youth and other professionals understand young people’s experiences.'},

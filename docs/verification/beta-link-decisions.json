@@ -1,0 +1,21 @@
+{
+  "reviewed": "2026-11-05",
+  "urls": {
+    "https://friendsforyouth.com/programs/": {
+      "disposition": "Retain publisher link with phone/email fallback and a visible access note. Do not bypass browser certificate warnings.",
+      "evidence": "Both primary pages were readable through web research November 5, confirming the mentoring programs and 303-756-9285 / info@friendsforyouth.com. Repeated direct Node checks, including www alternatives, failed certificate validation or timed out. Direct browser access is not certified."
+    },
+    "https://friendsforyouth.com/contact/": {
+      "disposition": "Retain publisher link with phone/email fallback and a visible access note. Do not bypass browser certificate warnings.",
+      "evidence": "Both primary pages were readable through web research November 5, confirming the mentoring programs and 303-756-9285 / info@friendsforyouth.com. Repeated direct Node checks, including www alternatives, failed certificate validation or timed out. Direct browser access is not certified."
+    },
+    "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e": {
+      "disposition": "Retain original publisher article; automated-access restriction is recorded and no subscription/login availability is promised.",
+      "evidence": "Independent news reviewer read the publisher article through web research. Direct HTTP returns 403 challenge. See beta-news.json per-article primary-source review."
+    },
+    "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/": {
+      "disposition": "Retain original publisher article; automated-access restriction is recorded and no subscription/login availability is promised.",
+      "evidence": "Independent news reviewer read the publisher article through web research. Direct HTTP returns 403 challenge. See beta-news.json per-article primary-source review."
+    }
+  }
+}
