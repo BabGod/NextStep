@@ -5,8 +5,10 @@ import {checkFeatures} from './feature-fixtures.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const review=JSON.parse(fs.readFileSync('docs/verification/resource-summary-review.json','utf8'));
 const words=text=>text.trim().split(/\s+/).length;
-function requireBrief(text){assert.equal(typeof text,'string');assert(words(text)>=35&&words(text)<=95,'Brief should explain the destination without becoming an essay');assert((text.match(/[.!?](?:\s|$)/g)||[]).length>=2,'A caption is not a summary');}
+function requireBrief(text){assert.equal(typeof text,'string');assert(text.trim(),'Missing summary');assert(!/^(?:Open|Read|Use) (?:the |this )?(?:document|link|page)(?: here)?\.?$/i.test(text.trim()),'Link actions are not summaries');assert(!/^Use this (?:English|Spanish)\b/i.test(text),'Do not repeat document language labels');}
 assert.throws(()=>requireBrief('Open the document here.'),'Thin-caption positive control');
+assert.throws(()=>requireBrief('Use this English authorization to request records.'),'Redundant-language positive control');
+requireBrief('Authorizes DYS to release education records to the person or organization you name.');
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 let resources=0,links=0,topics=0,documents=0,facilities=0;
 await checkFeatures({inspect:async({app,win})=>{
@@ -35,7 +37,7 @@ await checkFeatures({inspect:async({app,win})=>{
  for(const t of win.GAL_RESOURCES){app.setDetail(t.id);const html=app.galTopicPage();for(const item of t.documents)assert(html.includes(escape(item.desc)));topics++;documents+=t.documents.length;}
  for(const f of win.DYS_DATA.facilities){const item=app.facilityResource(f);requireBrief(item.desc);assert.equal(item.url,f.url);assert.equal(item.contactKey,'facility:'+f.id);if(f.linkNote)assert(item.desc.includes(f.linkNote));facilities++;}
  const hostile=app.detailLink({title:'<img src=x>',url:'https://example.invalid/',kind:'Guide',desc:'<script>alert(1)</script>'});assert(!hostile.includes('<script>')&&!hostile.includes('<img'));assert(hostile.includes('&lt;script&gt;'));
- const normalize=value=>JSON.parse(JSON.stringify(value,(key,val)=>key==='desc'||key==='faq'?undefined:val));
+ const normalize=value=>JSON.parse(JSON.stringify(value,(key,val)=>['desc','faq','summary','start','takeaways'].includes(key)?undefined:val));
  assert.deepEqual(Object.keys(win.RESOURCE_DETAILS).sort(),[...review.preservedResourceIds,...review.addedResourceIds].sort(),'Baseline plus explicitly reviewed additions');
  const baseline=Object.fromEntries(Object.entries(win.RESOURCE_DETAILS).filter(([id])=>review.preservedResourceIds.includes(id)));
  assert.equal(sha(JSON.stringify(normalize({resources:baseline,gal:win.GAL_RESOURCES}))),review.preservedDataSha256,'Existing contact information, URLs, legal excerpts and other data preserved');

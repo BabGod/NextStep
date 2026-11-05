@@ -1,0 +1,331 @@
+{
+  "baseline": "0816312388e78d2d69d87f6b659fa968fe194919",
+  "editorialNote": "Reviewed all seven GAL introductions, twelve document descriptions, twenty-eight takeaways, nine news summaries and nine previews in four passes. Replaced generic instructions and repeated labels with concrete explanations; retained clear, useful wording. Kept legal quotes, eligibility limits, distinctions between case types, unconfirmed hotline status, historical reporting and expired application/event dates. News summaries match their approval records; the edition timestamp changes so existing caches reload the revised summaries. No new legal or news claims were introduced.",
+  "items": [
+    {
+      "key": "gal/gal-role/summary",
+      "sha256": "61e72e44d0f0fa736a6f0d34f944a44a0c12b2f7e2487901390e469afaa71c41",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-role/documents/0",
+      "sha256": "36f70a8c57b900748a090ead194cb2d3b2d0c557d83deaaf4a28aa4b9ac59e03",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-role/documents/1",
+      "sha256": "6aa50b5bf8381fe56b776c2f593701af151656bf86bb06aabdc5864b7668afb8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-role/takeaways/0",
+      "sha256": "b1be765cdc5a24743e3fa6f5211c35252da82db9a4cd486bcb6aeee70d11f34c",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-role/takeaways/1",
+      "sha256": "802fedc75426dd48fbcf01bb3d59e3fc9e5a9e4091b2528c070905a40265bbfa",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-role/takeaways/2",
+      "sha256": "d869d0ee48b5e262411435ad219c722927e9ceb8aee46e149c2c6437e5757d95",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-role/takeaways/3",
+      "sha256": "3f5f32958fdf7cc8b8afcbff905322f0b460d98441d9ef593bbfdf80a7749a31",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-communication/summary",
+      "sha256": "3ce62d51f8363b127d80aa0dc64c2082222cbe4baa9314cd5775adb86d16dee4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-communication/documents/0",
+      "sha256": "36f70a8c57b900748a090ead194cb2d3b2d0c557d83deaaf4a28aa4b9ac59e03",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-communication/takeaways/0",
+      "sha256": "5ffe036b18b888850fa0e8f3575531bddf3a0aca10496388aadb0e6c2a719969",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-communication/takeaways/1",
+      "sha256": "6d3c299f73c82a8c994e90e71cd227ad2bdb45288d6b21f6f5c5bf2d69626ec5",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-communication/takeaways/2",
+      "sha256": "46deabd0b321f9b4913f5f2b1b989bf00a8dafcf88978658cc05979d7d6c78af",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-communication/takeaways/3",
+      "sha256": "5f367380b5702978458b40bafb2fac3ca256143a83409e3de65a494818e3eac8",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/detention-hearings/summary",
+      "sha256": "dc66e343ffcc6ccaae4a3fc6e95f9c3ff9439c5766de384836aef2c1f4a33534",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/detention-hearings/documents/0",
+      "sha256": "6aa50b5bf8381fe56b776c2f593701af151656bf86bb06aabdc5864b7668afb8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/detention-hearings/takeaways/0",
+      "sha256": "c739387373dd2b7e16567c049c1cd43140d60b06ad58b97b92d1dfebd578866a",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/detention-hearings/takeaways/1",
+      "sha256": "24766840d6b81468be36f5c26165f8ee2e26a4220160b4357c572da4e2ee3891",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/detention-hearings/takeaways/2",
+      "sha256": "9c2ebecaf90a4a28e30cd16dadd377936de249de40e546448f61ab826c859afa",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/detention-hearings/takeaways/3",
+      "sha256": "98e3958a9e9ca8e4431c763d736221f51ae1bdcc0f43083f0e9a2b9ef996a80a",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/juvenile-records/summary",
+      "sha256": "b01c96bfc02b8b7d54e25f93d423335b327d45b7e374e4796d53c8e6de10d81c",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-records/documents/0",
+      "sha256": "6aa50b5bf8381fe56b776c2f593701af151656bf86bb06aabdc5864b7668afb8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-records/takeaways/0",
+      "sha256": "bd79f08db4f2176e0d1a07edbaaa784be006d58f81ee01db4f8723f9f2724bdc",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/juvenile-records/takeaways/1",
+      "sha256": "0a7bf90b02f883f163a8eca1edce1f5885a1d13dab8b56ef819ce774eceab8c5",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/juvenile-records/takeaways/2",
+      "sha256": "4bcac69c1893efde7a73e174137e28277c753885e84676d6faced7dac95cbde6",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/juvenile-records/takeaways/3",
+      "sha256": "51c57fb658359c2a370efb562a3282d1aa00f704dd282d82e487c760fa671406",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/summary",
+      "sha256": "4412e6c672befd5b647f1043a32b2f6dd4cff751ca147f06e2a749067bdf722d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/documents/0",
+      "sha256": "cfdbb3ae4c9b60c86da499482df5a360cb997552423f2f491e13476e382a9b3d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/documents/1",
+      "sha256": "aab7e4420a29a100f36234472c9222d97e1a9d86b37101ac74464bb2b090b49a",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/documents/2",
+      "sha256": "6aa50b5bf8381fe56b776c2f593701af151656bf86bb06aabdc5864b7668afb8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/takeaways/0",
+      "sha256": "67d7f294eef807c1c58bcd262af14ade453ad3cb92211e57f5a5458362fca220",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/juvenile-expungement/takeaways/1",
+      "sha256": "cb4fbaf5e11b1867a8be53a2d649016d95124cc6fe8a6ab410a0f90c87427de1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/takeaways/2",
+      "sha256": "2affc264154510854345b57b30bc5172cb25842b84fc6a5ef1faea54326ece5e",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/juvenile-expungement/takeaways/3",
+      "sha256": "b5bb82ee06dede3a85cc44b7bdc33c6af3427e75aa616602d272a1b537797b4d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/education-return/summary",
+      "sha256": "01210c3b5903496e974b6d280526f99b24d1fdd42bf80f8f0c9b06b4a04ef663",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/education-return/documents/0",
+      "sha256": "4bb2af14737ece8630b86860e8402baf934b062bf6cd580fde436c7b3687b298",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/education-return/documents/1",
+      "sha256": "031901e0d60ab4ca7886dcb8bf3bbfcfd426ee587359308a4f7d746d8515a660",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/education-return/takeaways/0",
+      "sha256": "3a16a2bc7f2ae979cce4c2c4ccdb5e5fdc40ba6c7097c8219ab0fbe74faa12e1",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/education-return/takeaways/1",
+      "sha256": "fc603babf83cdcc37170f4e00bd508053e93d215373c86501b5339e276cd08e4",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/education-return/takeaways/2",
+      "sha256": "0cd99354d390398adfb487b3bdc6bfe746bc3806cd768ea599113daf4d3684eb",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/education-return/takeaways/3",
+      "sha256": "dc7bb58e234213a7983110fca038c0ca71f713c1d9e3e8d380b3affdbce87167",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-after-release/summary",
+      "sha256": "214dd868c463d32f9b8f263d688c179549250a050e872e131bcfe1ef7ba42428",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-after-release/documents/0",
+      "sha256": "6aa50b5bf8381fe56b776c2f593701af151656bf86bb06aabdc5864b7668afb8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-after-release/documents/1",
+      "sha256": "36f70a8c57b900748a090ead194cb2d3b2d0c557d83deaaf4a28aa4b9ac59e03",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal/gal-after-release/takeaways/0",
+      "sha256": "db05c2d690bbd3b5e45eb54cfe573b92ab23184d954130845368d45cbb780be1",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-after-release/takeaways/1",
+      "sha256": "e79f70c1855ce844b65d431cd489b09f0544beeb64d4359c66f3676205e53488",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-after-release/takeaways/2",
+      "sha256": "25ae9c7e42726063a147dcbac3123332b3bd020c48285bb8940fc1802f1d7349",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal/gal-after-release/takeaways/3",
+      "sha256": "58ad29f4e59500497ffc3735b5954f60ab048c3be22f6d46ce782cab8607b4e8",
+      "disposition": "retained"
+    },
+    {
+      "key": "news/aecb17d78eb10dc1ca1f/summary",
+      "sha256": "217328227cc07c81a4798f3be9f166e3b87b4eea561b0ea709762c25715fcaaf",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/aa638c0190cd04b0bddf/summary",
+      "sha256": "38646691de4f9b122cc47f06a9bb8104fec6e6be4607cf1ba5f385fdc229301d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/f237114e83c132070c7e/summary",
+      "sha256": "684e8e9e386742f11185585bc7952da2a479052403a3432734c62eda7dd433d9",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/79443994329f654ed82d/summary",
+      "sha256": "72552384b258d782e6b615ae14d22dad4d8124447f7205a94ef9631a93188516",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/580c162e4b366bd914f3/summary",
+      "sha256": "7c8ab49784cac31f46c089fcee13b370652e0a585aa3cdd77022355f66c68cda",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/0471b83290efca08e4b4/summary",
+      "sha256": "e12a9b0c8a3ee089a9adcdfbc7d9c781cb58ee786d6508bcb0a3487a3b72683e",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/9c368053debe4100b3a2/summary",
+      "sha256": "91fcfc2dcdf3578494bdb5537b6187e3bbcd96fb1d62a3de5b86485a7bddc1b8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/c458f1347b9647c866e3/summary",
+      "sha256": "e695084d92e5ed52a4c96d866a9de800e117e320af3add74e564844b07327b91",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/1f3bbf6e132bf7ac8215/summary",
+      "sha256": "1a4950fcf1d5881703dd8559d38d53212be98ff29b5ff3cb1aef06fdfcbcf798",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/aecb17d78eb10dc1ca1f/preview",
+      "sha256": "0cbf65a90773629117eb1b11004e7250ef4acd4667863750a28603feb1b9b254",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/aa638c0190cd04b0bddf/preview",
+      "sha256": "43448eead05f5939460247f3ca3655bc612a8e96f8d069dc0f6f65a0d815467e",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/f237114e83c132070c7e/preview",
+      "sha256": "bf694e5e0e430a01ff2dd713105fe6709aed06a44be5afd2c8a7956b52c3c7ed",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/79443994329f654ed82d/preview",
+      "sha256": "fc45d256b60aa426b87f151362236801b42c598b30d18f276138a3283eff088a",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/580c162e4b366bd914f3/preview",
+      "sha256": "77ac49bcc0503f425c6c044688312ec91d46990f7af38fd5ffbaf63a1c5ce830",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/0471b83290efca08e4b4/preview",
+      "sha256": "78057f80f537306b53b5462a6c41009baf1768de7b7748e960f958ee907a566f",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/9c368053debe4100b3a2/preview",
+      "sha256": "3a1ef6264b524509f704c5c3f44bc80c9a4d3f9dde55bb00521765d953d0d7cf",
+      "disposition": "retained"
+    },
+    {
+      "key": "news/c458f1347b9647c866e3/preview",
+      "sha256": "5c20582a8dee571f282012b08d45e99817ac1f03c62422b1ad7a11d4e1efb495",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "news/1f3bbf6e132bf7ac8215/preview",
+      "sha256": "48fb181403f3202f6fb96f9fc379bdf3be413fbea6ae4f6805199c6cf45c1c1d",
+      "disposition": "retained"
+    }
+  ]
+}

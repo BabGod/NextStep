@@ -1,0 +1,581 @@
+{
+  "baseline": "0816312388e78d2d69d87f6b659fa968fe194919",
+  "editorialNote": "Reviewed every overview paragraph, next step, FAQ answer and linked description across all 21 resources in four passes: complete revision; audience and source-limit review; factual/structural comparison with the published beta; final language polish. Retained entries were read individually and already give useful, clear information. Revisions remove generic instructions, padding and repeated language labels without a word minimum. Equivalent translated documents have consistent descriptions; their titles identify the language. Eligibility, case distinctions, editions and availability limits remain. This is an editorial review of the previously verified material in resource-summary-review.json and second-chance-review.json, not new source research or a claim of browser/phone testing. Parent review cuts to 211, CPO, handbook, directory and fee descriptions are included.",
+  "items": [
+    {
+      "key": "211/summary/0",
+      "sha256": "2696ad466761affb4189b9aa4860ba12f36f7855e48173df9484f15212b37562",
+      "disposition": "retained"
+    },
+    {
+      "key": "211/summary/1",
+      "sha256": "fcca8d159c66acb44438fc944e26072b2cb2a41296761d1fd54a5d295c0cfb99",
+      "disposition": "retained"
+    },
+    {
+      "key": "211/start",
+      "sha256": "e51a918fbdf19862227b5d66783449d08cbaf2d550ddecc6473d0d7a3fbaa569",
+      "disposition": "retained"
+    },
+    {
+      "key": "211/links/0",
+      "sha256": "7965353c66566ee751f7a067d45e8f48ee5d87c5ea87fc23094c66426ed70843",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "211/links/1",
+      "sha256": "a2297d6c6c25583744e1c514b42696e546295fbf9835cfe8f3a66de2b8c20250",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "second-chance/summary/0",
+      "sha256": "b8982e1c738d841267be4d43644b88f6d608ad9b503aa9cfea06eaf446581230",
+      "disposition": "retained"
+    },
+    {
+      "key": "second-chance/summary/1",
+      "sha256": "04924cd976427450fc99a88a5c599590e4152ed575a387ab02c9b0d5acdd1fd7",
+      "disposition": "retained"
+    },
+    {
+      "key": "second-chance/start",
+      "sha256": "7612b78ca6f99efff6e743d76912e10ddbfe4bb187c7eb906979927a87170a7c",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "second-chance/links/0",
+      "sha256": "147a2e612ba21fe195b1ef0a713b3225b8df53ce12cb97b4d9aafddeea587191",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "second-chance/links/1",
+      "sha256": "275e7ffe05e54cfd7e3fa71f425ffcea6e3e8861cb4457b8733ed7eb7d4499e3",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/summary/0",
+      "sha256": "f15c613ca30e933bf20569e59cd48239d111a327b2dc12c1c7c59a6c8e6cb866",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/summary/1",
+      "sha256": "62603a821b0084ef236e70f21e0f68e6bb55aa3f99d59d36b6600ea6a2095280",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/start",
+      "sha256": "6608d0e6e469066558aa38ce07d04f7ab065a0f8450f468cda4ed4be10244945",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/links/0",
+      "sha256": "262d099bd40f1ec52a6fa2905052524df0062c968e42e6afc31d5f642b83c6e1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/faq/0",
+      "sha256": "2f258fbfc79a23813d5bc4243aa22cb5aa35b3ee377389fae6d1a19dce5a1b8d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/faq/1",
+      "sha256": "97ff36c2d5dfa287d5aafe03236240442f26615cf2a499684e86613794662573",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/faq/2",
+      "sha256": "bed0485d096c776ef43ebe1ca590acaab364edbbafa00224e685f3a4d31e39cd",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/faq/3",
+      "sha256": "7b380a18a179f083e2a6a15fa770af64786f32e798ac76e5365df52ed065a463",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-faq/faq/4",
+      "sha256": "a18b3b1ce267a163ce51d9dee060db32b48d91a49bb5f72ba116b07f1e9b8751",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "royal-rise/summary/0",
+      "sha256": "0f4fe209a901a13e0184215db8f77d0759959792ea33045782fb5acdfbdcc72f",
+      "disposition": "retained"
+    },
+    {
+      "key": "royal-rise/summary/1",
+      "sha256": "dab60bc372976c0526c49ec563ca4a8ab786dcabd09b018003b8b867f25d0df5",
+      "disposition": "retained"
+    },
+    {
+      "key": "royal-rise/start",
+      "sha256": "a74082e9ed0dde308821765e22cd0140b48bf2ed1a4063f619b102c1053a2eec",
+      "disposition": "retained"
+    },
+    {
+      "key": "royal-rise/links/0",
+      "sha256": "e05cce96487efe21d09e4fb2cf1de46874fb4e79cdcca5d0cc614cdac93c586d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "halo-youth/summary/0",
+      "sha256": "0d7efaa098af7f20df9d26b916ad6572843ff2b6a869fa355a39de81dff465be",
+      "disposition": "retained"
+    },
+    {
+      "key": "halo-youth/summary/1",
+      "sha256": "82832f642d45ff789309bab8c3af4e85c4425f4146a5c972c99e9dcb77950199",
+      "disposition": "retained"
+    },
+    {
+      "key": "halo-youth/start",
+      "sha256": "2c96dba48d748e01505ac4d06f9311f032c9f1dd2cb1ddf26bb5d5f02d863303",
+      "disposition": "retained"
+    },
+    {
+      "key": "halo-youth/links/0",
+      "sha256": "63916dcd1f3b092d93dc52a7b6b503cb50b11c461f2562f352be3560122d2d08",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "yfc-denver/summary/0",
+      "sha256": "a340b99e18a4500c11cce9b8ad0a663cdaeb9b20d0ffe863585718a2a28c6b8f",
+      "disposition": "retained"
+    },
+    {
+      "key": "yfc-denver/summary/1",
+      "sha256": "bc2be452578191cb51fd21d432f37ac280933ff82abfdf63d21bc48c6f3f0614",
+      "disposition": "retained"
+    },
+    {
+      "key": "yfc-denver/start",
+      "sha256": "fcb3ef97b9810a542d378832ed03627f9130bb048f3f98c3a06f7128e1aedde8",
+      "disposition": "retained"
+    },
+    {
+      "key": "yfc-denver/links/0",
+      "sha256": "61f4b1e5a267eb8d11e1d13a67d8ed7f2fe468a406b8f22bce6dcf12b91a4b5d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "yfc-denver/links/1",
+      "sha256": "3962b9a7aa8fa6f579f1b6c0e1e8aaa160ae194f2d9ea51e6e9e3e6ebec60430",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "friends-youth/summary/0",
+      "sha256": "a5ea4946eb7f865f578eebf7c392db9a37913643ae393429cd41b13542fdbb90",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "friends-youth/summary/1",
+      "sha256": "20610bb47784cc77781590d2b1337b79046931e13915598bcaa83d08e6b634c8",
+      "disposition": "retained"
+    },
+    {
+      "key": "friends-youth/start",
+      "sha256": "eeaaf4656af22706a35fe904f877a29692fa8af0bf1d4d388c52a91791401217",
+      "disposition": "retained"
+    },
+    {
+      "key": "friends-youth/links/0",
+      "sha256": "a8cf06f9d699e4d62e5ca8284ac039bb42841722767dc6c43cc118860242bb64",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "friends-youth/links/1",
+      "sha256": "5d7c5b99717f7e802c7a20d6d5b78fc87b3fc20c3285fe1465359a191c1393dd",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-family/summary/0",
+      "sha256": "030c82d64c44b39b51dfa280d669ab26c3da3c89c507b296f513c7bab5cf4416",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-family/summary/1",
+      "sha256": "7695f06dc43e0f23c6b315955407e2fbc9eacc63db87b16026d334d2437d695b",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-family/start",
+      "sha256": "efc5e0861c60d267b3e3ae77846ebb6bd9bb785256dcd77131a634de7fd7044b",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-family/links/0",
+      "sha256": "474eac4b79e39edd8c9ec3016e44a239dbf98ece4b7b2eb07db3d12c7dab370b",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-family/links/1",
+      "sha256": "5db73a44c17a9eb5230a9b8a30bf9f20947cd768851a3bcff0675752cff8fb67",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-centers/summary/0",
+      "sha256": "d8a0fed15824b671210b3c32b6e36ed23bc66253515bc5dc609cc0d50ee121e7",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-centers/summary/1",
+      "sha256": "1e01438f1d5e215c73e88cf9b930e6944f31f47a5ba36558297d56086ad076e8",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-centers/start",
+      "sha256": "1fcfbc8bd5fca7997a20cf15a2f9dc565a937bf75e6aeb25051e6de5219551bb",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-centers/links/0",
+      "sha256": "37500e70f5ff78c018c523400ebcfa9b51bc2e93e2963c91e902fb9c1796377b",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal-lists/summary/0",
+      "sha256": "5bfc644bc36661829984d72f93e34051d3820164691350d93d57d4007ac78bf1",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal-lists/summary/1",
+      "sha256": "cf559a70a8b2b69927e080eb0d76e7c6a604a93d293230488bad9b0fb6da4133",
+      "disposition": "retained"
+    },
+    {
+      "key": "gal-lists/start",
+      "sha256": "d83df91bbc1b930b66bd21a6cc7da05feea8a1b0a05c4b19e65e9189b345a014",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "gal-lists/links/0",
+      "sha256": "7c9a78857160b964154b0246a8430245da658bd7773beba71f7297c6c643082b",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/summary/0",
+      "sha256": "13fd796b42b71022f952c54bf439d4c53f80bdbef3147c31a7ebdfd27a5004a2",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/summary/1",
+      "sha256": "8eb7c6e6d3658b5da45a58724f69d95dde1fd2cc9525d6bde4f5850ff9d5a693",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/start",
+      "sha256": "d839ed008c72c4c3d6f8da750360fc0c0d86d4ad9b2427918a4292d3466408ca",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/0",
+      "sha256": "5de09484a8392e3dbc89ab4e104d0accb041ddc306e99824cd009dd05cd7fe93",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/1",
+      "sha256": "5de09484a8392e3dbc89ab4e104d0accb041ddc306e99824cd009dd05cd7fe93",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/2",
+      "sha256": "6dc67c0d22bc564261f5f2a13f494360612721218b352469ab7262d5fc36d9b1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/3",
+      "sha256": "6dc67c0d22bc564261f5f2a13f494360612721218b352469ab7262d5fc36d9b1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/4",
+      "sha256": "eae131cca827121450ca47d6b5a4d73b29f73e6f19a88e74768570dfb6a93fcb",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-records/links/5",
+      "sha256": "df464bc9f68dcd9179d10e34619a9b3ae10df75f38b457ef59fda6bf8d96e12f",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "court-records/summary/0",
+      "sha256": "c01e4ca522a9d9c4f602b45a39f9a5a30a1d4a45e1d77b2ae8d97a5a0900a434",
+      "disposition": "retained"
+    },
+    {
+      "key": "court-records/summary/1",
+      "sha256": "b67aa965e4a0677b29c64405b2000c3173ce40ce1f2cecbde0cc8b229619285a",
+      "disposition": "retained"
+    },
+    {
+      "key": "court-records/start",
+      "sha256": "f0cd0e9ea120bafa53d933d6c4b0f21fdd498f77a6572ad9212b8940dc4514cc",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "court-records/links/0",
+      "sha256": "a8011c54e89f832aec7e541dc60df29b62009af2c9d827a0c2ee173686778389",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "cpo/summary/0",
+      "sha256": "73c61c18b8bdcbd54e721c77c4fc90e618bbaffc73cc4b9a34fe2c4cdbe1f260",
+      "disposition": "retained"
+    },
+    {
+      "key": "cpo/summary/1",
+      "sha256": "f519c807ea4097eb563644965a7a7998780f36c66742ac43d7de6a449f178e3d",
+      "disposition": "retained"
+    },
+    {
+      "key": "cpo/start",
+      "sha256": "cd606c77e76383db5d1baa1ca832aad5e8ddd7a4317d2d6272a1d1c3aafd3c44",
+      "disposition": "retained"
+    },
+    {
+      "key": "cpo/links/0",
+      "sha256": "ce4fbdb5411394ea355b2af473de654eec0174523cc307ae8d2c0c8b595a08e4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "cpo/links/1",
+      "sha256": "ab83adb6174700ee091409409c1dd720e0ac0ea4930c61d1d46ab66071ab7556",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "cpo/links/2",
+      "sha256": "9fc65b8a2e8e461af8e3c49912341568657d7c64fd5de8c6c6f34ee1ae84503a",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "adjudication-packet/summary/0",
+      "sha256": "5e6d1355c2c84ec01af9b99c8b49b9795e13597d9c0e4f69d9451f86eb4ada35",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "adjudication-packet/summary/1",
+      "sha256": "e413542397e62fa3ec82688d6c32f6b0f520506168f4116db7c5293ad9c2dae2",
+      "disposition": "retained"
+    },
+    {
+      "key": "adjudication-packet/start",
+      "sha256": "005fe12d1c3cfed1af6d05e281fd21ab0f04735ff89e2ccb88b32d564f8558d0",
+      "disposition": "retained"
+    },
+    {
+      "key": "adjudication-packet/links/0",
+      "sha256": "8973be901bd93c3b591018ce145e0d97fae631d449eae7b562fd1e1c36d999b3",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "checklist/summary/0",
+      "sha256": "2ac7c0f0b1b5aa04d36abdd278e97ad96a632793bd850c65285c6c1909711f97",
+      "disposition": "retained"
+    },
+    {
+      "key": "checklist/summary/1",
+      "sha256": "926842f1c70fa6640188158c917c3b5da7f15274f847f7fd89c48eec9128a205",
+      "disposition": "retained"
+    },
+    {
+      "key": "checklist/start",
+      "sha256": "9ba2214d325c4d95f557eb64158a4c72a1792b5f65843de0a32c00375806afae",
+      "disposition": "retained"
+    },
+    {
+      "key": "checklist/links/0",
+      "sha256": "9f0ecc0c6b0bc1cb082f9f4756af79b2dc69b8b83b3763b00de821c88a8cf5f4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "checklist/links/1",
+      "sha256": "8b19f4a0b37bc267f8bffa24f5976e1e40e7761c47c9b2860758afcc322a3ca4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "ocr-youth/summary/0",
+      "sha256": "2f7833987f480148d3c6b2b111ade3b13f2f80e7c7ab06957b98a7e267d7ce86",
+      "disposition": "retained"
+    },
+    {
+      "key": "ocr-youth/summary/1",
+      "sha256": "24af2a8652eae79176a691881473f965f633057df927171041692be9262e7497",
+      "disposition": "retained"
+    },
+    {
+      "key": "ocr-youth/start",
+      "sha256": "050153e6adb6a121a8cf484f24b2d10f4b5711cc717279081a5b197a37db9a3d",
+      "disposition": "retained"
+    },
+    {
+      "key": "ocr-youth/links/0",
+      "sha256": "c9c0a0ee4feac7b43367a64804b043f220c7c1d0e7ad42af51e0db977ff1bd8e",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "ocr-youth/links/1",
+      "sha256": "8fc08fe6bf1d1a84e01a7b011c91dcc621cc8d43ed0de2ade731af499fc2fe4d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "ocr-youth/links/2",
+      "sha256": "7fc212862c11fe84fc753e5f85087ff843381e97338a462911b0774434e1583d",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/summary/0",
+      "sha256": "bbc969dc6572343f5a886e8b7c5c713f425844c4f45a82cb0104483b7c9d60d1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/summary/1",
+      "sha256": "b06c796f14c0d612dd7ec2caf53291eb27f1aa0acdde731cc5bb0b807099647d",
+      "disposition": "retained"
+    },
+    {
+      "key": "coverage/start",
+      "sha256": "25ed9c4d3df8ae9a737df86a6eab3b8449108d862b05fda92e030327e79f5e81",
+      "disposition": "retained"
+    },
+    {
+      "key": "coverage/links/0",
+      "sha256": "94516b344249572d0467eee7aea8a200b86ac31bb7b65e8c7e77a22b6a09ad57",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/links/1",
+      "sha256": "94516b344249572d0467eee7aea8a200b86ac31bb7b65e8c7e77a22b6a09ad57",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/links/2",
+      "sha256": "e953f248992e4524cf9b40e3210202436fcf28e24f641fc1a4e0788e9fb8a9fa",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/links/3",
+      "sha256": "95d3c8fd6bedc6b6a2e5450707e2c42371b94004fbb7e6891960fe4dd93c5a6a",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "coverage/links/4",
+      "sha256": "c125fc612d9378d337805141eec42bd30c8498b845b75f8ee62055377fd57bd4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "work/summary/0",
+      "sha256": "207a8568aaec0565f6464ac0a187d6b5cc849a86b8b0c66f6c0f64d1b4ee451b",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "work/summary/1",
+      "sha256": "68b03768aa902d2236fd036def6f4434b26872f6a18fe2743657c0307741ca2e",
+      "disposition": "retained"
+    },
+    {
+      "key": "work/start",
+      "sha256": "09bbe6fd60c24493724dcb73c12f47e48b10752f6bfa88df1ab76b6167112f00",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "work/links/0",
+      "sha256": "ed2c7977cba78a1fda1754ac6259ffbe41286aa484d5c6000e74bf8ea03480b4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "work/links/1",
+      "sha256": "cbec2a08dd7dbfd9ed3e1cc580930a08da1afadcbae6734d695ab7d818caaea8",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "work/links/2",
+      "sha256": "456989d0ce08df50cec6e8330f42ef2c0e0a1f6b4b5ac35256ed0146246248b1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-education/summary/0",
+      "sha256": "c8e11fd2d65ba86eafbe6c557a8fddfa9ece95b211f1a0fb715fe32d21763135",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-education/summary/1",
+      "sha256": "6fe2887c4d5156f3a7303951b6655d04fc7b42b26f15a7c85ac670697884a44b",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-education/start",
+      "sha256": "718a503a23d030b15f839352b77c2b24115e219f7b7865850efce215c7abbfc5",
+      "disposition": "retained"
+    },
+    {
+      "key": "dys-education/links/0",
+      "sha256": "faa41d2452b8190ede40c0c7a5969c1cf66ce4b57feba7873de79cf928675698",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-education/links/1",
+      "sha256": "6dc67c0d22bc564261f5f2a13f494360612721218b352469ab7262d5fc36d9b1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-education/links/2",
+      "sha256": "6dc67c0d22bc564261f5f2a13f494360612721218b352469ab7262d5fc36d9b1",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "dys-education/links/3",
+      "sha256": "9636a0a07f551a46292b151ab8c24b8d7a2bc49e23703ab48451594af4f591d4",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "urban-peak/summary/0",
+      "sha256": "b13eba544caeba0493472c46f57364b978f1482229544fe2c89f9e89e293b66b",
+      "disposition": "retained"
+    },
+    {
+      "key": "urban-peak/summary/1",
+      "sha256": "d0264f71b92ea63bc25460bb487c97e86b98042b0f68534cd5bcc7ff2b931460",
+      "disposition": "retained"
+    },
+    {
+      "key": "urban-peak/start",
+      "sha256": "3a85b53e49d58db0a09631a6105535fb0f17ec7eb51d26c2abc7dc0c4fa12dea",
+      "disposition": "retained"
+    },
+    {
+      "key": "urban-peak/links/0",
+      "sha256": "108d0ab81722d560f15450c6fd65da8e063adc3fb9b13a6e3b13fc370b237dbe",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "urban-peak/links/1",
+      "sha256": "963f4d4c6235ec876108cb44023b40f9f303726b3e9c186be557e496694a9e6e",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "requirements/summary/0",
+      "sha256": "c1acb2b4032ca91e74fed049d6ded74fb60229fd5c9751954d9f2ed86c339ddb",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "requirements/summary/1",
+      "sha256": "a13d8be83807f376a7dd2a17bcba46273b183c1565c1617f26e0477f8db87ec9",
+      "disposition": "retained"
+    },
+    {
+      "key": "requirements/start",
+      "sha256": "2bfa38649d62d798dcd581f13f504a0b4d87c90d4b0f756e662b2f480c400359",
+      "disposition": "retained"
+    },
+    {
+      "key": "requirements/links/0",
+      "sha256": "1720a807aead8c7019c84844177c8714625800ad65dbd38ec41e825c2b3dcb0a",
+      "disposition": "rewritten"
+    },
+    {
+      "key": "requirements/links/1",
+      "sha256": "c9c0a0ee4feac7b43367a64804b043f220c7c1d0e7ad42af51e0db977ff1bd8e",
+      "disposition": "rewritten"
+    }
+  ]
+}

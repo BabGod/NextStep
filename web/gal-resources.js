@@ -14,18 +14,18 @@
  const defenseContact={label:'Colorado State Public Defender — find your local office',phone:'303-764-1400',url:PD,linkLabel:'Local offices & juvenile application information'};
  const sectionUrl=(url,citation)=>{const pages={'19-1-111':81,'19-1-304':147,'19-1-306':159,'19-2.5-305':277,'19-3-203':531,'22-108-103':2046,'22-108-104':2048};const section=(citation.match(/§ ([0-9.]+-[0-9.]+-[0-9.]+)/)||[])[1];return url+'#page='+(url===CJD?(citation.includes('§ V.B.')?8:22):pages[section]);};
  const law=(citation,quote,url=CRS19,note='')=>({citation,quote,url:sectionUrl(url,citation),sourceTitle:url===CJD?'Colorado Supreme Court · Chief Justice Directive 04-06':url===CRS22?'Colorado Revised Statutes · Title 22':'Colorado Revised Statutes · Title 19',edition:url===CJD?'Role provisions effective January 9, 2023 · linked edition includes 2026 income eligibility guidelines':'2026 edition · General Assembly download',note});
- const title19={title:'Children’s Code · 2026',url:CRS19,kind:'Official statute PDF · online',desc:"The full Children’s Code contains the statutes behind this reference, including definitions, related provisions and exceptions. Search for the section number cited above and read the surrounding text. Bring questions about how it applies to your case to counsel.",pdf:true};
- const directive={title:'GAL duties · Chief Justice Directive 04-06',url:CJD,kind:'Court directive PDF · online',desc:"This court directive sets out responsibilities for attorneys appointed through OCR. Sections V.B and V.E provide the context for the GAL duties discussed in this reference, including communication and advocacy in delinquency cases. Use the complete directive to understand the quoted passage; other sections address different appointments and administrative requirements.",pdf:true};
+ const title19={title:'Children’s Code · 2026',url:CRS19,kind:'Official statute PDF · online',desc:"Colorado’s Children’s Code covers juvenile court proceedings, attorney appointments, access to records and expungement. The cited section numbers lead to the full rules, definitions and exceptions behind this page. Counsel can explain how those provisions apply to a particular case.",pdf:true};
+ const directive={title:'GAL duties · Chief Justice Directive 04-06',url:CJD,kind:'Court directive PDF · online',desc:"These rules cover attorneys appointed through OCR, including GALs in delinquency cases. Sections V.B and V.E explain their responsibilities for communication, investigation and advocacy. Other sections address different appointments and administrative requirements.",pdf:true};
  const reviewed='2026-10-13';
  window.GAL_RESOURCES=[
  {
   id:'gal-role',title:'GAL, defense attorney & Counsel for Youth',category:'Know the roles',
-  summary:'Understand which attorney handles the youth’s defense and which attorney advocates for the youth’s best interests.',
+  summary:'A GAL advocates for a young person’s best interests; defense counsel handles the charges and legal defense. Their roles are different, even when both work on the same case.',
   scope:'Colorado juvenile delinquency. The D&N comparison below applies only when there is a separate dependency and neglect case.',
   takeaways:[
    'A delinquency GAL investigates and advocates for the youth’s best interests. Defense counsel handles the criminal accusations, legal strategy and defense advice. The GAL does not replace defense counsel.',
-   'At a detention hearing for a youth detained under article 2.5, the court must appoint a GAL under § 19-2.5-305(2.5). Other delinquency GAL appointments can arise under § 19-1-111(2)(a), including a conflict with a parent or a specific best-interests finding.',
-   'Dependency and neglect is a different case type: generally, children under 12 have a GAL; youth 12 and older have client-directed Counsel for Youth (CFY). A separate GAL may also be appointed for diminished capacity. Those age rules do not convert a delinquency GAL into defense counsel.',
+   'The court must appoint a GAL at a detention hearing for a youth detained under article 2.5. Section 19-1-111(2)(a) also allows delinquency GAL appointments in other circumstances, including a conflict with a parent or a court finding that an appointment serves the youth’s best interests.',
+   'Dependency and neglect cases follow different rules. Generally, children under 12 have a GAL, while youth 12 and older have Counsel for Youth (CFY), who follows the youth’s direction. A separate GAL may also be appointed for diminished capacity. These age rules do not change the GAL’s role in a delinquency case or replace defense counsel.',
    'The youth’s GAL is not the parent’s attorney. Confirm each person’s role and current appointment for each case.'
   ],
   laws:[
@@ -39,12 +39,12 @@
  },
  {
   id:'gal-communication',title:'Talking with a GAL: voice & confidentiality',category:'Working together',
-  summary:'Know what to expect from contact with a GAL and ask how information will be used before discussing sensitive details.',
+  summary:'A GAL should listen to you and explain their role. Before sharing sensitive details, ask what they may need to tell others and how they will use that information.',
   scope:'GAL representation in juvenile delinquency and direct-file cases. Confidentiality differs from a youth’s relationship with defense counsel or client-directed CFY.',
   takeaways:[
    'The GAL should explain their role, listen to the youth and consider the youth’s views when assessing best interests.',
    'GAL confidentiality has limits: information may need to be shared to protect the youth’s best interests. Ask the GAL to explain these limits in language the youth understands.',
-   'CJD 04-06 calls for a timely meeting. Its commentary directs diligent efforts to meet a detained youth as soon as possible, no later than seven days after appointment or, for an existing appointment, detention begins. The commentary also addresses an existing meaningful relationship and professional judgment about an in-person meeting.',
+   'The court directive calls for a timely meeting. Its commentary tells GALs to make diligent efforts to meet a detained youth as soon as possible: within seven days of appointment, or of detention starting if already appointed. It also addresses an existing meaningful relationship and the GAL’s professional judgment about meeting in person.',
    'Discuss the accusations, plea decisions and defense strategy with defense counsel. A GAL’s best-interests interview serves a different purpose.'
   ],
   laws:[
@@ -57,11 +57,11 @@
  },
  {
   id:'detention-hearings',title:'Detention hearings & the youth’s attorneys',category:'During detention',
-  summary:'A reference for what a detention hearing decides and the separate roles of defense counsel and the GAL.',
+  summary:'A detention hearing decides whether a young person stays in detention and what conditions may apply to release. Defense counsel and the GAL have separate responsibilities at that hearing.',
   scope:'Detention under Colorado Children’s Code article 2.5. A detention hearing is not a sentencing or adjudication hearing.',
   takeaways:[
    'The detention hearing addresses whether detention should continue and any release conditions. It does not determine whether the youth committed the alleged act.',
-   'The statute requires counsel at the detention hearing for a youth detained for a delinquent act. If counsel has not been retained, it provides for the Public Defender or Alternate Defense Counsel in a conflict. Continued appointment has separate rules, including retained counsel or a court-accepted waiver under § 19-2.5-605.',
+   'A youth detained for a delinquent act must have counsel at the detention hearing. If an attorney has not been retained, the law provides for the Public Defender, or Alternate Defense Counsel when there is a conflict. Separate rules govern continued representation, including retained counsel or a court-accepted waiver under § 19-2.5-605.',
    'The statute generally sets a 48-hour hearing period excluding Saturdays, Sundays and legal holidays, with separate provisions for status-offense warrants and a reasonable extension for good cause. Ask defense counsel or the court to confirm the actual hearing date.',
    'A GAL must be appointed at the detention hearing under § 19-2.5-305(2.5). Confirm both the GAL and defense attorney before assuming one person performs both roles.'
   ],
@@ -75,13 +75,13 @@
  },
  {
   id:'juvenile-records',title:'Case records, access & privacy',category:'Records & next steps',
-  summary:'Find the right records holder and understand why access rules depend on the record and the person asking.',
+  summary:'Court records, DYS records and the defense file are held by different offices. Who can see them depends on the type of record and the person requesting it.',
   scope:'Colorado juvenile delinquency records under § 19-1-304. Court files, law-enforcement records, clinical records and the defense file can require different requests.',
   takeaways:[
    'Section 19-1-304 identifies people who can inspect juvenile court records, including the youth, certain caregivers, attorneys and the GAL. It also contains exceptions and different rules for other record types.',
    'Juvenile records are not all publicly available. Limited information about specified charges or adjudications can be public; the statute also protects particular identifying and sensitive information.',
    'For court documents, start with the court holding the case. For DYS-held records, use DYS’s records process. For discovery or the defense file, start with defense counsel.',
-   'Ask what identification, authorization or court order is needed. Saving a document in this demo does not request a record or change who is legally allowed to access it.'
+   'The office holding the record can tell you what identification, authorization or court order it needs. Saving a document in NextStep does not send a records request or give anyone permission to access other records.'
   ],
   laws:[
    law('C.R.S. § 19-1-304(1)(a), introductory language and (I)–(II)','Except as provided in subsection (1)(b.5) of this section, court records in juvenile delinquency proceedings or proceedings concerning a juvenile charged with the violation of any municipal ordinance except a traffic ordinance are open to inspection to the following persons without court order: (I) The juvenile named in said record; (II) The juvenile’s parent, guardian, legal custodian, or attorney;',CRS19,'Partial list. Subsections (III)–(XVII) identify additional people and agencies, including the GAL in (IV). Read (1)(b.5) and (1)(b.7) for public-access limits.'),
@@ -93,13 +93,13 @@
  },
  {
   id:'juvenile-expungement',title:'Understanding juvenile expungement',category:'Records & next steps',
-  summary:'A place to start a conversation about clearing eligible juvenile records, with official instructions and the governing law.',
+  summary:'Expungement can clear eligible juvenile records, but eligibility and timing depend on the case. Court instructions explain the process, and the statute sets out the rules and exceptions.',
   scope:'Colorado juvenile delinquency records. This page does not decide eligibility, select a filing date or cover every municipal, traffic or adult-court procedure.',
   takeaways:[
    'Eligibility and timing depend on the outcome, offense, prior history and other pending cases. Release or turning 18 does not by itself mean every record has been expunged.',
-   'Section 19-1-306(8) excludes specified records. Ask counsel to review the actual court record; an onboarding topic choice is not a legal finding.',
-   'The statute requires written advisements at certain stages and allows several people, including a court-appointed GAL, to initiate proceedings. Some processes are court-initiated; a petition is not always the first step.',
-   'Use the official Judicial Branch instructions with the current statute and confirm the order’s scope. The linked JDF 301 instructions are dated February 24, 2025; the statutory source here is the 2026 edition.'
+   'Section 19-1-306(8) excludes certain records from expungement. Counsel needs to review the actual court record to assess eligibility; answers saved in a NextStep profile cannot establish it.',
+   'At certain stages, the court must give written information about expungement rights and procedures. Several people, including a court-appointed GAL, can initiate proceedings. The court starts some processes itself, so filing a petition is not always the first step.',
+   'The linked JDF 301 instructions are dated February 24, 2025, and the statute is the 2026 edition. Check the court’s current materials before filing, and confirm which records an order would cover.'
   ],
   laws:[
    law('C.R.S. § 19-1-306(2)(a), first sentence','At the time of the adjudication, the court shall advise the adjudicated juvenile and any respondent parent or guardian, in writing, of the right to expunge and the time period and process for expunging the order.',CRS19,'An advisement is not an eligibility finding. Read the complete section, especially the exclusions in subsection (8).'),
@@ -107,18 +107,18 @@
   ],
   questions:['Has an expungement order already been entered for this case?','Which eligibility rules and exclusions apply to the actual adjudication?','Which agencies and case numbers need to be covered by an order?'],
   related:['court-records','adjudication-packet'],contacts:[defenseContact],
-  documents:[{title:'JDF 301 · Juvenile expungement instructions',url:'https://www.coloradojudicial.gov/sites/default/files/2025-02/JDF301.pdf',kind:'Court instructions PDF · February 24, 2025',desc:"JDF 301 explains the court process for asking to expunge a juvenile delinquency record, including eligibility considerations, forms and procedural steps. Use it to prepare questions and understand the paperwork before filing. The linked instructions are dated February 2025; check the court’s current materials and discuss case-specific questions with counsel.",pdf:true},{title:'Expungement instructions · official page',url:FORMS,kind:'Official webpage · online',desc:"The Judicial Branch’s publication page links the English and Spanish versions of its juvenile expungement instructions. Start here when you want the court’s available download or need the other language version. Reading the instructions is a first step toward understanding the process, not confirmation that a particular case qualifies."},title19],
+  documents:[{title:'JDF 301 · Juvenile expungement instructions',url:'https://www.coloradojudicial.gov/sites/default/files/2025-02/JDF301.pdf',kind:'Court instructions PDF · February 24, 2025',desc:"These court instructions walk through eligibility, forms and the steps for requesting juvenile expungement. They can help you understand the paperwork and prepare questions for counsel. This PDF is dated February 2025, so check the court’s current materials before filing.",pdf:true},{title:'Expungement instructions · official page',url:FORMS,kind:'Official webpage · online',desc:"The Judicial Branch keeps its current juvenile expungement instructions here. They explain the process and paperwork; whether a case qualifies depends on the court record and the law’s eligibility rules."},title19],
   sources:[['2026 Children’s Code · § 19-1-306',CRS19],['Judicial Branch instructions',FORMS],['Public Defender office finder',PD],['2026 statutory amendment table',RED]],reviewed
  },
  {
   id:'education-return',title:'Returning to school: enrollment & credits',category:'Education & transition',
-  summary:'Find the education contact, graduation planning rights and guidance for students involved in the justice system.',
+  summary:'Returning to school can mean sorting out enrollment, credits and a graduation plan. Colorado law provides protections for students involved in the justice system and requires schools to name a contact who can help.',
   scope:'Colorado justice-engaged students as defined in § 22-108-102(3), including students involved in detention, commitment, diversion, probation or community supervision.',
   takeaways:[
    'Local education providers must designate a point of contact and publish contact information for justice-engaged students and families. Start with that person for enrollment, credit transfer and education options.',
    'The law addresses prompt enrollment for eligible students, responses to inquiries, recognition of coursework and a documented graduation plan. Eligibility and applicable federal education timelines still matter.',
    'Bring available transcripts, completed coursework and any IEP or 504 information to the school planning conversation. Ask how work completed in a facility will count toward graduation.',
-   'CDE’s August 2026 guidance explains implementation for education staff, GALs, CFY and families. Its hotline webpage lists a start-up period through October 2026 and operation by November or earlier; this demo does not claim that a live hotline is already available.'
+   'CDE’s August 2026 guidance explains these school responsibilities for staff, attorneys and families. Its hotline page listed a start-up period through October and a planned opening by November or earlier. Live hotline availability has not been confirmed; the CDE contact below can answer education questions.'
   ],
   laws:[
    law('C.R.S. § 22-108-104(1)(b), first two sentences','Designate one person to serve as point of contact for justice-engaged students and their families or caregivers. The point-of-contact person shall respond to inquiries and connect with justice-engaged students and their families or caregivers within three business days after an inquiry, pursuant to the justice-engaged student’s bill of rights established in section 22-108-103.',CRS22,'This is part of the local education provider’s duties. The following sentence provides an option for certain small and rural districts.'),
@@ -126,7 +126,7 @@
   ],
   questions:['Who is the school or district’s justice-engaged student point of contact?','How will facility coursework and partial credits be evaluated?','Who will join the graduation-planning conversation?'],
   related:['dys-education'],contacts:[{label:'CDE justice-engaged education questions · Johann Liljengren',email:'liljengren_j@cde.state.co.us',url:CDE,linkLabel:'CDE guidance & contacts'}],
-  documents:[{title:'Justice-engaged youth education guidance',url:'https://ed.cde.state.co.us/fs/resource-manager/view/9c20ee40-28ff-4a93-87c0-233d49bcf419',kind:'CDE guidance PDF · August 2026',desc:"CDE’s guidance explains school reentry, credit transfer, attendance and supports for students with justice-system involvement. It includes discussion of special education, Section 504 and participation in school activities. Although written for education and youth-serving professionals, it can help families prepare questions for a school meeting and identify the relevant guidance.",pdf:true},{title:'Education law · 2026',url:CRS22,kind:'Official statute PDF · online',desc:"Title 22 contains Colorado’s education statutes. Article 108 is the part referenced here for support of justice-engaged students, including the provisions identified above. Use the cited section numbers to locate the full text and definitions, then discuss the youth’s circumstances and school plan with the education team or counsel.",pdf:true}],
+  documents:[{title:'Justice-engaged youth education guidance',url:'https://ed.cde.state.co.us/fs/resource-manager/view/9c20ee40-28ff-4a93-87c0-233d49bcf419',kind:'CDE guidance PDF · August 2026',desc:"CDE explains how schools should handle enrollment, credit transfer, attendance and school activities for students involved in the justice system. It also covers special education and Section 504 supports. Families can bring the relevant sections to a school meeting when discussing coursework, accommodations or a graduation plan.",pdf:true},{title:'Education law · 2026',url:CRS22,kind:'Official statute PDF · online',desc:"Article 108 of Colorado’s education law sets out rights and school responsibilities for justice-engaged students, including enrollment, coursework and graduation planning. The sections cited above identify the relevant pages within this full volume of education statutes. Definitions and exceptions matter when discussing a student’s school plan with staff or counsel.",pdf:true}],
   sources:[['2026 education statutes · article 108',CRS22],['CDE support for justice-engaged youth',CDE],['CDE hotline implementation status',CDE+'/justice-engaged-youth-hotline'],['2026 statutory amendment table',RED]],reviewed
  },
  {

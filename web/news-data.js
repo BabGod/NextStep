@@ -2,7 +2,7 @@
 window.DYS_NEWS = {
   "version": 1,
   "policyVersion": 3,
-  "reviewedThrough": "2026-11-05T10:00:00.000Z",
+  "reviewedThrough": "2026-11-05T10:22:44.648Z",
   "checkedAt": null,
   "reviewPolicy": {
     "version": 3,
@@ -14,8 +14,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-02T22:49:58.000Z",
         "sourceId": "denverpost",
         "category": "Oversight",
-        "summary": "In its October 2 report, The Denver Post described DYS director Alex Stojsavljevic’s resignation, with October 23 named as his departure date. The article said deputy director Natalie Chrastil would serve temporarily. It placed the leadership change in the context of staffing concerns and federal scrutiny of facility conditions.",
-        "reviewedAt": "2026-11-05T10:00:00.000Z"
+        "summary": "The Denver Post reported on October 2 that DYS director Alex Stojsavljevic would leave on October 23 and deputy director Natalie Chrastil would serve temporarily. The resignation came amid staffing concerns and federal scrutiny of facility conditions.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
@@ -24,8 +24,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-07T17:54:20.000Z",
         "sourceId": "denvergazette",
         "category": "Oversight",
-        "summary": "The Denver Gazette reported on October 7 that Michelle Barnes was leaving CDHS, which oversees DYS, and that Minna Castillo would lead temporarily. The report placed the transition in the context of scrutiny of detention conditions and delayed releases. It covers agency leadership rather than an individual youth’s case.",
-        "reviewedAt": "2026-11-05T10:00:00.000Z"
+        "summary": "Michelle Barnes was leaving CDHS, the department that oversees DYS, according to The Denver Gazette’s October 7 report. The article named Minna Castillo as the planned interim leader and described scrutiny of detention conditions and delayed releases.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
@@ -34,8 +34,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-28T19:10:13.000Z",
         "sourceId": "cpo",
         "category": "Policy & participation",
-        "summary": "This community meeting took place October 15, 2026, in Grand Junction. The Child Protection Ombudsman’s notice described an introduction to its oversight services and presentations from local organizations serving children and families. The event page records that meeting; it is not an invitation to an upcoming event.",
-        "reviewedAt": "2026-11-05T10:00:00.000Z"
+        "summary": "The October 15, 2026, community meeting in Grand Junction has passed. The Child Protection Ombudsman’s notice outlined its oversight services and presentations from local organizations serving children and families.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
@@ -44,8 +44,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-23T18:59:00.000Z",
         "sourceId": "cms-reentry",
         "category": "Juvenile justice",
-        "summary": "National health policy: CMS released new reentry FAQs about Medicaid services before release, including juvenile facilities, enrollment support and continuity of care. Colorado already has an approved reentry demonstration. The guidance helps families ask about release planning; available services and timing still depend on state and facility implementation.",
-        "reviewedAt": "2026-10-14T23:20:47.033Z"
+        "summary": "New CMS guidance explains Medicaid services before release, including care in juvenile facilities, enrollment support and continuity of care. Colorado has an approved reentry demonstration, but available services and timing depend on state and facility implementation. Families can ask about these services when planning for release.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
@@ -54,8 +54,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-25T12:00:00.000Z",
         "sourceId": "ojjdp-reentry",
         "category": "Policy & participation",
-        "summary": "The November 2 Grants.gov deadline for this youth reentry grant has passed. Only organizations that submitted that first stage on time can continue to the November 9 JustGrants deadline. The program supports eligible agencies and nonprofits providing services before and after release; it is not a payment to individuals or families. Check the agency notice for final submission requirements.",
-        "reviewedAt": "2026-11-05T10:00:00.000Z"
+        "summary": "This federal grant supports eligible agencies and nonprofits providing youth reentry services before and after release. It does not pay individuals or families directly. The November 2 Grants.gov deadline has passed; only organizations that completed that first stage on time can continue to the November 9 JustGrants deadline.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
@@ -64,8 +64,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-01T15:53:31.000Z",
         "sourceId": "dra",
         "category": "Oversight",
-        "summary": "California accountability example: disability-rights organizations announced a detention settlement requiring work on use of force, programming and alternatives to detention. Their special-education claims against the county education office remain unresolved. It offers Colorado families an example of institutional oversight and enforceable reform; it does not change Colorado law.",
-        "reviewedAt": "2026-10-14T23:20:47.033Z"
+        "summary": "A settlement in Kings County, California, requires changes to use of force, programming and alternatives to detention. Disability-rights organizations said their special-education claims against the county education office remained unresolved. The agreement concerns that county’s detention system and does not change Colorado law.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://users.pbstandards.org/news/article/840",
@@ -74,8 +74,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-01T00:00:00.000Z",
         "sourceId": "ciyj",
         "category": "Policy & participation",
-        "summary": "The 2026 Reentry Award application window closed October 31. CIYJ offered up to $500 for essentials after release, with a participating PbS site, staff support and an expected November–December release required. Colorado site participation was not confirmed. This notice records that round; ask facility staff about future opportunities.",
-        "reviewedAt": "2026-11-05T10:00:00.000Z"
+        "summary": "Applications for CIYJ’s 2026 Reentry Award closed October 31. The award offered up to $500 for essentials after release to youth at participating PbS facilities, with staff support and an expected November–December release required. Participation by Colorado facilities has not been confirmed. Facility staff can advise on future opportunities.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
@@ -84,8 +84,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-09-24T23:23:45.000Z",
         "sourceId": "jurist",
         "category": "Juvenile justice",
-        "summary": "Commentary: a legal researcher’s ten-state comparison, including Colorado, argues for clearer rules about who decides diversion, adult-court transfer and other major youth-justice decisions. It calls for understandable eligibility rules, written reasons and review routes. This is a reform argument families and advocates can discuss, not a new Colorado law.",
-        "reviewedAt": "2026-10-14T23:25:55.379Z"
+        "summary": "A legal researcher compares youth-justice decision making in ten states, including Colorado, and argues for clearer rules on diversion, transfers to adult court and other major decisions. The commentary calls for understandable eligibility rules, written reasons and ways to challenge decisions. These are proposals for reform, not changes to Colorado law.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       },
       {
         "url": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
@@ -94,8 +94,8 @@ window.DYS_NEWS = {
         "publishedAt": "2026-10-08T16:00:01.078Z",
         "sourceId": "ncyl-colorado",
         "category": "Policy & participation",
-        "summary": "Colorado advocacy update: NCYL reports that Dana Flores and the Colorado Youth Justice Collaborative received the 2026 Game Changer Award. The article describes their work bringing young people, families and community partners into policy discussions about youth incarceration, school discipline and community alternatives. It highlights ongoing reform work, rather than announcing a new law.",
-        "reviewedAt": "2026-10-14T23:34:04.345Z"
+        "summary": "Dana Flores and the Colorado Youth Justice Collaborative received the 2026 Game Changer Award for their youth-justice advocacy. NCYL describes how they bring young people, families and community partners into policy discussions about incarceration, school discipline and community alternatives.",
+        "reviewedAt": "2026-11-05T10:22:44.648Z"
       }
     ]
   },
@@ -107,10 +107,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-08T16:00:01.078Z",
       "sourceId": "ncyl-colorado",
       "sourceName": "National Center for Youth Law · Colorado advocacy",
-      "summary": "Colorado advocacy update: NCYL reports that Dana Flores and the Colorado Youth Justice Collaborative received the 2026 Game Changer Award. The article describes their work bringing young people, families and community partners into policy discussions about youth incarceration, school discipline and community alternatives. It highlights ongoing reform work, rather than announcing a new law.",
+      "summary": "Dana Flores and the Colorado Youth Justice Collaborative received the 2026 Game Changer Award for their youth-justice advocacy. NCYL describes how they bring young people, families and community partners into policy discussions about incarceration, school discipline and community alternatives.",
       "category": "Policy & participation",
       "reviewedHash": "d1012c7b6a1298bdf6ca6a61e331301d1d1b834a2e9e0017a27d5f42f2a82cb3",
-      "reviewedAt": "2026-10-14T23:34:04.345Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "aa638c0190cd04b0bddf",
@@ -119,10 +119,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-07T17:54:20.000Z",
       "sourceId": "denvergazette",
       "sourceName": "The Denver Gazette",
-      "summary": "The Denver Gazette reported on October 7 that Michelle Barnes was leaving CDHS, which oversees DYS, and that Minna Castillo would lead temporarily. The report placed the transition in the context of scrutiny of detention conditions and delayed releases. It covers agency leadership rather than an individual youth’s case.",
+      "summary": "Michelle Barnes was leaving CDHS, the department that oversees DYS, according to The Denver Gazette’s October 7 report. The article named Minna Castillo as the planned interim leader and described scrutiny of detention conditions and delayed releases.",
       "category": "Oversight",
       "reviewedHash": "85f243b12383d33a369a8576c96cc08cea121a595c4f4d65de7b7a8205c1fa5f",
-      "reviewedAt": "2026-11-05T10:00:00.000Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "f237114e83c132070c7e",
@@ -131,10 +131,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-02T22:49:58.000Z",
       "sourceId": "denverpost",
       "sourceName": "The Denver Post",
-      "summary": "In its October 2 report, The Denver Post described DYS director Alex Stojsavljevic’s resignation, with October 23 named as his departure date. The article said deputy director Natalie Chrastil would serve temporarily. It placed the leadership change in the context of staffing concerns and federal scrutiny of facility conditions.",
+      "summary": "The Denver Post reported on October 2 that DYS director Alex Stojsavljevic would leave on October 23 and deputy director Natalie Chrastil would serve temporarily. The resignation came amid staffing concerns and federal scrutiny of facility conditions.",
       "category": "Oversight",
       "reviewedHash": "bac711dc3804b44e403abccf75c7cd8baee425e557cad841585ca5d53f36c845",
-      "reviewedAt": "2026-11-05T10:00:00.000Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "79443994329f654ed82d",
@@ -143,10 +143,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-01T15:53:31.000Z",
       "sourceId": "dra",
       "sourceName": "Disability Rights Advocates",
-      "summary": "California accountability example: disability-rights organizations announced a detention settlement requiring work on use of force, programming and alternatives to detention. Their special-education claims against the county education office remain unresolved. It offers Colorado families an example of institutional oversight and enforceable reform; it does not change Colorado law.",
+      "summary": "A settlement in Kings County, California, requires changes to use of force, programming and alternatives to detention. Disability-rights organizations said their special-education claims against the county education office remained unresolved. The agreement concerns that county’s detention system and does not change Colorado law.",
       "category": "Oversight",
       "reviewedHash": "4e6ae570e5df2b43abdf513a8e3d2eb53a17c5ee608d1718c076c36276661e24",
-      "reviewedAt": "2026-10-14T23:20:47.033Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "580c162e4b366bd914f3",
@@ -155,10 +155,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "sourceId": "ciyj",
       "sourceName": "Center for Improving Youth Justice",
-      "summary": "The 2026 Reentry Award application window closed October 31. CIYJ offered up to $500 for essentials after release, with a participating PbS site, staff support and an expected November–December release required. Colorado site participation was not confirmed. This notice records that round; ask facility staff about future opportunities.",
+      "summary": "Applications for CIYJ’s 2026 Reentry Award closed October 31. The award offered up to $500 for essentials after release to youth at participating PbS facilities, with staff support and an expected November–December release required. Participation by Colorado facilities has not been confirmed. Facility staff can advise on future opportunities.",
       "category": "Policy & participation",
       "reviewedHash": "a708596caa47dfe6fb7e6cb6d7e1c96cde0a0a6c7959f25fab8bc1879bc2ca39",
-      "reviewedAt": "2026-11-05T10:00:00.000Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "0471b83290efca08e4b4",
@@ -167,10 +167,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-28T19:10:13.000Z",
       "sourceId": "cpo",
       "sourceName": "Colorado Child Protection Ombudsman",
-      "summary": "This community meeting took place October 15, 2026, in Grand Junction. The Child Protection Ombudsman’s notice described an introduction to its oversight services and presentations from local organizations serving children and families. The event page records that meeting; it is not an invitation to an upcoming event.",
+      "summary": "The October 15, 2026, community meeting in Grand Junction has passed. The Child Protection Ombudsman’s notice outlined its oversight services and presentations from local organizations serving children and families.",
       "category": "Policy & participation",
       "reviewedHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
-      "reviewedAt": "2026-11-05T10:00:00.000Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "9c368053debe4100b3a2",
@@ -179,10 +179,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-25T12:00:00.000Z",
       "sourceId": "ojjdp-reentry",
       "sourceName": "OJJDP · Youth reentry funding",
-      "summary": "The November 2 Grants.gov deadline for this youth reentry grant has passed. Only organizations that submitted that first stage on time can continue to the November 9 JustGrants deadline. The program supports eligible agencies and nonprofits providing services before and after release; it is not a payment to individuals or families. Check the agency notice for final submission requirements.",
+      "summary": "This federal grant supports eligible agencies and nonprofits providing youth reentry services before and after release. It does not pay individuals or families directly. The November 2 Grants.gov deadline has passed; only organizations that completed that first stage on time can continue to the November 9 JustGrants deadline.",
       "category": "Policy & participation",
       "reviewedHash": "4b7af32688e6f46de7043490fc36e468ea1712472403940fcb0af4689e97ed58",
-      "reviewedAt": "2026-11-05T10:00:00.000Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "c458f1347b9647c866e3",
@@ -191,10 +191,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-24T23:23:45.000Z",
       "sourceId": "jurist",
       "sourceName": "JURIST · Commentary",
-      "summary": "Commentary: a legal researcher’s ten-state comparison, including Colorado, argues for clearer rules about who decides diversion, adult-court transfer and other major youth-justice decisions. It calls for understandable eligibility rules, written reasons and review routes. This is a reform argument families and advocates can discuss, not a new Colorado law.",
+      "summary": "A legal researcher compares youth-justice decision making in ten states, including Colorado, and argues for clearer rules on diversion, transfers to adult court and other major decisions. The commentary calls for understandable eligibility rules, written reasons and ways to challenge decisions. These are proposals for reform, not changes to Colorado law.",
       "category": "Juvenile justice",
       "reviewedHash": "13a7e3d94bc507036c1da99595223ea23302e90c7371a16b6eaf81ddca8465e7",
-      "reviewedAt": "2026-10-14T23:25:55.379Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     },
     {
       "id": "1f3bbf6e132bf7ac8215",
@@ -203,10 +203,10 @@ window.DYS_NEWS = {
       "publishedAt": "2026-09-23T18:59:00.000Z",
       "sourceId": "cms-reentry",
       "sourceName": "CMS · Reentry policy",
-      "summary": "National health policy: CMS released new reentry FAQs about Medicaid services before release, including juvenile facilities, enrollment support and continuity of care. Colorado already has an approved reentry demonstration. The guidance helps families ask about release planning; available services and timing still depend on state and facility implementation.",
+      "summary": "New CMS guidance explains Medicaid services before release, including care in juvenile facilities, enrollment support and continuity of care. Colorado has an approved reentry demonstration, but available services and timing depend on state and facility implementation. Families can ask about these services when planning for release.",
       "category": "Juvenile justice",
       "reviewedHash": "28fdea699e6e519efac2f29519911ec751cf53d4274a20d4122bf814364c40f0",
-      "reviewedAt": "2026-10-14T23:20:47.033Z"
+      "reviewedAt": "2026-11-05T10:22:44.648Z"
     }
   ],
   "sources": [

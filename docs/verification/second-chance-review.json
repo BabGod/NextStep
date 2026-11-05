@@ -25,5 +25,7 @@
     "The linked application-preview PDF is labeled 2024-2025 and its contents were unavailable, so it was not included."
   ],
   "interpretation": "Commitment/release requirement is not established by detention alone. No automatic eligibility determination is made from profile answers.",
-  "resourceSha256": "943a0a8d45b60d4e3216227c012c8b1d09d9436cfa857da2800c9bb1e780acb2"
+  "resourceSha256": "bf0c74243aa3c038f601501c80769f0faee799a2a427171787a1a426879236fe",
+  "priorResourceSha256": "943a0a8d45b60d4e3216227c012c8b1d09d9436cfa857da2800c9bb1e780acb2",
+  "copyReview": "Plain-language revision; eligibility facts, primary sources and application-availability limitations unchanged from the published beta."
 }

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-05T10:13:58.491Z",
+  "files": 96,
+  "deduplicated": 25,
+  "workerBytes": 13883588,
+  "gzipBytes": 9567874,
+  "protectedFiles": 96,
+  "assertions": 247,
+  "scenarios": [
+    "missing secrets",
+    "anonymous access",
+    "wrong code",
+    "origin rejection",
+    "body bounds",
+    "duplicate form fields",
+    "correct code",
+    "cookie flags",
+    "duplicate/tampered/expired sessions",
+    "secret rotation",
+    "origin binding",
+    "logout",
+    "method restrictions",
+    "path traversal",
+    "PDF ranges",
+    "unlimited PIN retries",
+    "mobile form referrer policy",
+    "generated bundle exact bytes",
+    "HEAD requests"
+  ]
+}

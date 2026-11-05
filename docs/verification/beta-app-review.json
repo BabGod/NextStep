@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-11-05T10:11:16.030Z",
+  "checkedAt": "2026-11-05T10:28:12.613Z",
   "reviewer": "Independent beta app review leaf",
   "reviewedFiles": {
-    "web/app.js": "04356fbd835e17e68e4d9c81f7691e3ef0b5babee5d595f0b3965d3cbf4b2412",
+    "web/app.js": "01b7fa7f53d6f1b22059b4bc3da010818027b406388fe496585c4c76ead8de2d",
     "web/document-library.js": "260bbf251745ceb0ef0ec3ce1e67ff6c2190bd8953dc2deaf6b3f8184860ee68",
     "web/device-formats.js": "1e513b9250cbc350c601ed0325081a790f8fea203751f66ccff3bd5b7f4afb1d",
-    "web/resource-details.js": "b1ba7f42b77c09beaa43f8f692b4b4ec063d430a6195372427e06cb5d25d37f6",
-    "web/gal-resources.js": "c61b1ecca465bd371a785a83153d6fd209e42ef053a24c908cd025d496240f66",
+    "web/resource-details.js": "f6fcedab148746f079eea09fde45bd558d260070d946e4814454ad4d20a9fb52",
+    "web/gal-resources.js": "ded929c3b0adc18b7c9be7024b4fc395dbf4626a5327a7daf2e17ba28ff4e392",
     "web/matched-document-data.js": "3208914a3c362929cb54f84e1a3fd94d8034ed46e110dc6f1051e7cc5b755426",
-    "web/news-data.js": "7c5dccb6d183b5f1e81146ce554a2a70ae1b6a4414063da8247176caed23d71e",
-    "web/news-presentation.js": "f82655c3c2284a5eaf64f3a88e7356eb8c762246ba6b5115caf9d1453d6398c1",
+    "web/news-data.js": "473280e15d853eace9e16f53fa74a01ea3d53c9c77ac673c6b1c41f97dd2098d",
+    "web/news-presentation.js": "df07f46a8d2128a7842b90e212dd7b3beed1b60041f978bbed003c5932a4b241",
     "web/warm.css": "be2e480d3acf217ca76e4a17980ac794f8dff000724b0a76657c371749174977",
     "web/compact-tiles.css": "79450e9a8a749720f8a142c0582380b88bf19c92f12ac1de1758deeaf003f090"
   },

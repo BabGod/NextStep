@@ -1,0 +1,114 @@
+{
+  "reviewed": "2026-11-05",
+  "baseline": "0816312388e78d2d69d87f6b659fa968fe194919",
+  "reviewedAreas": [
+    "All 21 resource card descriptions and family route override",
+    "All four route descriptions",
+    "Generated summaries for 12 facilities and selected district lists",
+    "Documents library introductions",
+    "LEAP introduction, activities, joining note and sole approved member summary"
+  ],
+  "retained": "Clear short route descriptions, 211, family, faith-based mentoring, dated adjudication guide, scholarship eligibility card, document storage explanation and approved member description retained. Contact data and interface logic preserved.",
+  "rewrites": [
+    {
+      "before": "A guide for parents during detention: visits, calls, mail, personal items and who to contact. Read DYS’s statewide FAQ and find your facility’s local information.",
+      "after": "Answers about visits, calls, mail and personal items during detention, alongside contacts for your youth’s facility."
+    },
+    {
+      "before": "Royal Rise offers mentoring during detention and after release. Ask about support at your youth’s facility and how to make a referral.",
+      "after": "Mentoring that can begin during detention and continue after release, with referral information for families."
+    },
+    {
+      "before": "Explore pre-release mentoring and ongoing peer support. Ask about your youth’s facility, service area and current openings.",
+      "after": "Mentoring before release and peer support afterward. HALO can confirm whether it serves your youth’s facility and has openings."
+    },
+    {
+      "before": "Explore one-to-one mentoring and the Family Advocates and Mentoring (FAM) program. Ask staff about referrals, service area and whether support can begin during your youth’s detention.",
+      "after": "One-to-one mentoring and support for families through the FAM program. Staff can explain referrals and whether support is available during detention."
+    },
+    {
+      "before": "Use LEAP’s Transition to Adulthood Checklist to organize practical steps for life after a facility.",
+      "after": "A checklist for planning housing, school, work, health care and everyday life after release."
+    },
+    {
+      "before": "Connect with Family Advisory Councils and parent-led family support groups, including for families of detained youth. Find contacts and family guides in one place.",
+      "after": "Family Advisory Councils, parent-led support groups and guides for staying involved during detention."
+    },
+    {
+      "before": "Open the official center directory for current facility contacts and visiting information.",
+      "after": "Facility contacts and visiting information for DYS centers across Colorado."
+    },
+    {
+      "before": "Learn about a GAL’s role and find youth resources from the Office of the Child’s Representative.",
+      "after": "Guides to working with a GAL, understanding your case and preparing for adulthood."
+    },
+    {
+      "before": "Use the official district lists for public contact details. A list does not confirm who is assigned to a case.",
+      "after": "Public attorney contact details by judicial district. Confirm the GAL assigned to your case with the court or case team."
+    },
+    {
+      "before": "Find coverage questions, member information and directions for finding a provider or applying.",
+      "after": "Help with health coverage, applying for benefits and finding a provider who accepts Health First Colorado."
+    },
+    {
+      "before": "Explore youth training and employment resources, then ask a local workforce center about next steps.",
+      "after": "Job training and employment support for young people, with connections to local workforce centers."
+    },
+    {
+      "before": "Find DYS education information and use it to start a conversation about school after release.",
+      "after": "DYS schooling and transition support to help plan your return to education after release."
+    },
+    {
+      "before": "Explore housing and other youth services. Ask the provider about age requirements and current availability.",
+      "after": "Housing and other support for young people in Denver. Urban Peak can explain age requirements and available services."
+    },
+    {
+      "before": "See the official DYS records request process. DYS and court records are held by different offices.",
+      "after": "Forms and contacts for requesting DYS records. Court documents must be requested separately."
+    },
+    {
+      "before": "Review the official court record request form and the court’s instructions about access and any fees.",
+      "after": "A form for requesting court documents, with information about access and possible fees."
+    },
+    {
+      "before": "Find information about raising a concern involving DYS services and how the ombudsman can help.",
+      "after": "An independent office that helps youth and families raise concerns about DYS services."
+    },
+    {
+      "before": "Start with your GAL, attorney or support team to find information about the requirements you selected.",
+      "after": "Help understanding court, supervision and other requirements, with your GAL, attorney or support team."
+    },
+    {
+      "before": "+'Use this official DYS page as the starting point for contacting '+f.name+'. It helps you find the right facility or campus contact before asking about visits, calls, mail and local arrangements. Confirm the current procedures with staff before making plans for a visit.'",
+      "after": "+'Contact information for '+f.name+', including the facility or campus office that can explain visits, calls and mail. Staff can confirm current schedules and visiting arrangements.'"
+    },
+    {
+      "before": "The DYS directory helps you locate the official page for the center where your youth is staying. Use that page to find the correct contact route before asking about visits, calls or local procedures. If you are unsure of the placement, confirm it with the youth’s case team first.",
+      "after": "Contact details for DYS centers across Colorado, including where to ask about visits, calls and local procedures. If you are unsure where your youth is staying, their case team can confirm the placement."
+    },
+    {
+      "before": "'This OCR list provides public attorney contact information for District '+n+', matched to a case county in your profile. Use it to look up an attorney or confirm a public contact route. The list shows appointment eligibility; confirm the youth’s actual GAL appointment with the court or case team.'",
+      "after": "'Public contact details for attorneys eligible for appointments in District '+n+', based on a case county in your profile. Being listed does not mean an attorney is assigned to your case; the court or case team can confirm the appointment.'"
+    },
+    {
+      "before": "OCR asks people interested in joining LEAP to email info@coloradochildrep.org. Ask about the next opportunity and how to take part.",
+      "after": "Interested in joining? Email info@coloradochildrep.org to ask about the next opportunity."
+    },
+    {
+      "before": "LEAP is OCR’s Lived Experts Action Panel. Young adults draw on their experiences with child welfare and juvenile justice to help improve how attorneys, courts and public systems serve youth.",
+      "after": "LEAP brings young adults with experience in child welfare and juvenile justice into conversations about how those systems should change. Members help OCR, attorneys and courts understand what young people need."
+    },
+    {
+      "before": "Help GALs, Counsel for Youth and other professionals understand young people’s experiences.",
+      "after": "Talk with GALs, Counsel for Youth and other professionals about what helped, what hurt and what could be better."
+    },
+    {
+      "before": "Offer feedback and contribute to advocacy about laws, policies and attorney practice.",
+      "after": "Give feedback on laws, policies and the way attorneys work with youth."
+    },
+    {
+      "before": "Learn with peers and adults, grow networks, and develop practical skills.",
+      "after": "Meet people with shared experiences and learn practical skills together."
+    }
+  ]
+}

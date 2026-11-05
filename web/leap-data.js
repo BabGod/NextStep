@@ -4,12 +4,12 @@ window.LEAP_DATA = {
   sourceUrl: 'https://coloradochildrep.org/about/leap/',
   applicationUrl: 'https://coloradochildrep.org/about/leap/',
   applicationStatus: 'Contact OCR about joining',
-  applicationNote: 'OCR asks people interested in joining LEAP to email info@coloradochildrep.org. Ask about the next opportunity and how to take part.',
-  summary: 'LEAP is OCR’s Lived Experts Action Panel. Young adults draw on their experiences with child welfare and juvenile justice to help improve how attorneys, courts and public systems serve youth.',
+  applicationNote: 'Interested in joining? Email info@coloradochildrep.org to ask about the next opportunity.',
+  summary: 'LEAP brings young adults with experience in child welfare and juvenile justice into conversations about how those systems should change. Members help OCR, attorneys and courts understand what young people need.',
   activities: [
-    {title:'Share lived expertise', text:'Help GALs, Counsel for Youth and other professionals understand young people’s experiences.'},
-    {title:'Shape change', text:'Offer feedback and contribute to advocacy about laws, policies and attorney practice.'},
-    {title:'Build connections', text:'Learn with peers and adults, grow networks, and develop practical skills.'}
+    {title:'Share lived expertise', text:'Talk with GALs, Counsel for Youth and other professionals about what helped, what hurt and what could be better.'},
+    {title:'Shape change', text:'Give feedback on laws, policies and the way attorneys work with youth.'},
+    {title:'Build connections', text:'Meet people with shared experiences and learn practical skills together.'}
   ],
   contacts: {
     ocr: {label:'OCR · LEAP inquiries', email:'info@coloradochildrep.org', phone:'303-860-1517', url:'https://coloradochildrep.org/about/leap/', linkLabel:'Official LEAP page', sourceUrl:'https://coloradochildrep.org/about/leap/', sourceTitle:'OCR · Lived Experts Action Panel', context:'OCR public contact for LEAP questions and requests to connect with a member.'}

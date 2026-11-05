@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-05T10:11:15.125Z",
-  "fingerprint": "625d92415d076fed42688d14069cc5c538896c4eb57ded1a35a7d8548707292a",
+  "checkedAt": "2026-11-05T10:27:11.578Z",
+  "fingerprint": "401a00d631e47caad3ce33eea0ea1a7820d095e19504306ead62f3df3e136cad",
   "entities": {
     "resources": [
       "211",
@@ -2573,8 +2573,8 @@
   "assets": [
     {
       "file": "app.js",
-      "bytes": 146608,
-      "sha256": "04356fbd835e17e68e4d9c81f7691e3ef0b5babee5d595f0b3965d3cbf4b2412"
+      "bytes": 146160,
+      "sha256": "01b7fa7f53d6f1b22059b4bc3da010818027b406388fe496585c4c76ead8de2d"
     },
     {
       "file": "assets/ocr-logo-white.png",
@@ -2628,8 +2628,8 @@
     },
     {
       "file": "gal-resources.js",
-      "bytes": 24072,
-      "sha256": "c61b1ecca465bd371a785a83153d6fd209e42ef053a24c908cd025d496240f66"
+      "bytes": 24415,
+      "sha256": "ded929c3b0adc18b7c9be7024b4fc395dbf4626a5327a7daf2e17ba28ff4e392"
     },
     {
       "file": "illustrations.js",
@@ -2643,8 +2643,8 @@
     },
     {
       "file": "leap-data.js",
-      "bytes": 1652,
-      "sha256": "65119736f7620dc1954d38fb3fefc76e6c8c93b567b34fa5a2747cd878cfdfb7"
+      "bytes": 1630,
+      "sha256": "b6727e79295986d0f7f807827bc73b82b3c91bfd17080a637d498e43d8781267"
     },
     {
       "file": "manifest.webmanifest",
@@ -2658,13 +2658,13 @@
     },
     {
       "file": "news-data.js",
-      "bytes": 18882,
-      "sha256": "7c5dccb6d183b5f1e81146ce554a2a70ae1b6a4414063da8247176caed23d71e"
+      "bytes": 17902,
+      "sha256": "473280e15d853eace9e16f53fa74a01ea3d53c9c77ac673c6b1c41f97dd2098d"
     },
     {
       "file": "news-presentation.js",
-      "bytes": 3644,
-      "sha256": "f82655c3c2284a5eaf64f3a88e7356eb8c762246ba6b5115caf9d1453d6398c1"
+      "bytes": 3748,
+      "sha256": "df07f46a8d2128a7842b90e212dd7b3beed1b60041f978bbed003c5932a4b241"
     },
     {
       "file": "packet-asset.js",
@@ -2673,8 +2673,8 @@
     },
     {
       "file": "resource-details.js",
-      "bytes": 53004,
-      "sha256": "b1ba7f42b77c09beaa43f8f692b4b4ec063d430a6195372427e06cb5d25d37f6"
+      "bytes": 50892,
+      "sha256": "f6fcedab148746f079eea09fde45bd558d260070d946e4814454ad4d20a9fb52"
     },
     {
       "file": "resources/Consequences-of-Adjudication-2019-Edition.pdf",

@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-05T10:11:15.183Z",
+  "checkedAt": "2026-11-05T10:27:11.399Z",
   "clientDate": "2026-11-05",
   "sourceHashes": {
-    "web/news-data.js": "7c5dccb6d183b5f1e81146ce554a2a70ae1b6a4414063da8247176caed23d71e",
-    "web/news-presentation.js": "f82655c3c2284a5eaf64f3a88e7356eb8c762246ba6b5115caf9d1453d6398c1"
+    "web/news-data.js": "473280e15d853eace9e16f53fa74a01ea3d53c9c77ac673c6b1c41f97dd2098d",
+    "web/news-presentation.js": "df07f46a8d2128a7842b90e212dd7b3beed1b60041f978bbed003c5932a4b241"
   },
   "counts": {
     "posts": 9,
@@ -255,7 +255,7 @@
       "url": "https://medium.com/ncyl-news/ncyls-dana-flores-honored-with-game-changer-award-8277ff164f0e",
       "title": "NCYL’s Dana Flores honored with ‘Game Changer’ Award",
       "publishedAt": "2026-10-08T16:00:01.078Z",
-      "reviewedAt": "2026-10-14T23:34:04.345Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "d1012c7b6a1298bdf6ca6a61e331301d1d1b834a2e9e0017a27d5f42f2a82cb3",
       "presentationTitle": "Colorado youth-justice advocates honored",
       "review": {
@@ -271,7 +271,7 @@
       "url": "https://www.denvergazette.com/2026/10/07/michelle-barnes-resigns-from-the-state-dept-of-human-services/",
       "title": "Michelle Barnes resigns from Colorado human services agency",
       "publishedAt": "2026-10-07T17:54:20.000Z",
-      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "85f243b12383d33a369a8576c96cc08cea121a595c4f4d65de7b7a8205c1fa5f",
       "presentationTitle": "Michelle Barnes resigns from CDHS",
       "review": {
@@ -287,7 +287,7 @@
       "url": "https://www.denverpost.com/2026/10/02/colorado-division-youth-services-director-resigns/",
       "title": "Colorado Division of Youth Services director resigns after just a year on the job",
       "publishedAt": "2026-10-02T22:49:58.000Z",
-      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "bac711dc3804b44e403abccf75c7cd8baee425e557cad841585ca5d53f36c845",
       "presentationTitle": "Colorado DYS director announces resignation",
       "review": {
@@ -303,7 +303,7 @@
       "url": "https://dralegal.org/press/kings-county-juvenile-center-settlement/",
       "title": "Kings County Probation Department Agrees to Reform Juvenile Detention Center Following Disability Rights Investigation and Lawsuit",
       "publishedAt": "2026-10-01T15:53:31.000Z",
-      "reviewedAt": "2026-10-14T23:20:47.033Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "4e6ae570e5df2b43abdf513a8e3d2eb53a17c5ee608d1718c076c36276661e24",
       "presentationTitle": "Kings County agrees to detention reforms",
       "review": {
@@ -319,7 +319,7 @@
       "url": "https://users.pbstandards.org/news/article/840",
       "title": "Now Accepting Applications for the 2026 Reentry Award",
       "publishedAt": "2026-10-01T00:00:00.000Z",
-      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "a708596caa47dfe6fb7e6cb6d7e1c96cde0a0a6c7959f25fab8bc1879bc2ca39",
       "presentationTitle": "2026 Reentry Award deadline has passed",
       "review": {
@@ -337,7 +337,7 @@
       "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
       "title": "CPO Annual Out-of-Town Community Meeting",
       "publishedAt": "2026-09-28T19:10:13.000Z",
-      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
       "presentationTitle": "CPO’s October community meeting",
       "review": {
@@ -353,7 +353,7 @@
       "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
       "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
       "publishedAt": "2026-09-25T12:00:00.000Z",
-      "reviewedAt": "2026-11-05T10:00:00.000Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "4b7af32688e6f46de7043490fc36e468ea1712472403940fcb0af4689e97ed58",
       "presentationTitle": "Youth reentry grants: first deadline passed",
       "review": {
@@ -369,7 +369,7 @@
       "url": "https://www.jurist.org/commentary/2026/09/us-juvenile-justice-reform-should-start-with-who-decides-a-childs-future/",
       "title": "US Juvenile Justice Reform Should Start With Who Decides a Child’s Future",
       "publishedAt": "2026-09-24T23:23:45.000Z",
-      "reviewedAt": "2026-10-14T23:25:55.379Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "13a7e3d94bc507036c1da99595223ea23302e90c7371a16b6eaf81ddca8465e7",
       "presentationTitle": "Who decides a young person’s future?",
       "review": {
@@ -385,7 +385,7 @@
       "url": "https://content.govdelivery.com/accounts/USCMSMEDICAID/bulletins/42c2db8",
       "title": "CMS Approves Three New Reentry Section 1115 Demonstrations and Releases Reentry Frequently Asked Questions",
       "publishedAt": "2026-09-23T18:59:00.000Z",
-      "reviewedAt": "2026-10-14T23:20:47.033Z",
+      "reviewedAt": "2026-11-05T10:22:44.648Z",
       "approvalHash": "28fdea699e6e519efac2f29519911ec751cf53d4274a20d4122bf814364c40f0",
       "presentationTitle": "New Medicaid guidance for reentry",
       "review": {
