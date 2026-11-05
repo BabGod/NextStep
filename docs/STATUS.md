@@ -135,3 +135,6 @@ Remaining: full interactive browser/phone coverage of onboarding, LEAP, Resource
 Profiles, uploaded files, drafts and dates remain browser-local. They do not sync across devices. No live messaging, secure production document vault, agency integrations, calendar sync or offline support was added. Hosted News uses the reviewed bundled edition. The PIN opens the prototype and does not establish individual identities or separate authenticated profiles.
 
 Gate status: ten met, one unmet (G3 full browser interactions), zero abandoned. See GATES.md. Portable source and skill exports are under exports/. Operational secrets, cookies, runtime reports and personal browser data are excluded from Git.
+
+Release packaging follow-up: rebuild the protected Worker after source whitespace normalization; exact deployed-byte verification remains required. The first saved version retained its original archive, so the corrected build needs a new source version.
+
