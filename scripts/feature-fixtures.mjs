@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),F=require('../web/device-formats.js');
 
-export async function checkFeatures({inspect}={}){
+export async function checkFeatures({inspect,startup=false}={}){
  const local=new Map(),nodes=new Map(),downloads=[],timers=[];let network=0,denyStorage=false;
  const node=id=>{if(!nodes.has(id))nodes.set(id,{value:'',files:[],textContent:'',innerHTML:'',disabled:false,classList:{add(){},remove(){}},querySelectorAll(){return []},focus(){},addEventListener(){},reset(){},reportValidity(){return true},showModal(){this.open=true},close(){this.open=false},setAttribute(){},scrollIntoView(){}});return nodes.get(id)};
  const doc={getElementById:node,querySelector:()=>null,querySelectorAll:()=>[],hidden:false,body:{appendChild(a){a.attached=true}},createElement(tag){return {tag,click(){assert(this.attached,'Downloads attach their anchor before click');downloads.push({href:this.href,name:this.download})},remove(){this.attached=false}}}};
@@ -19,7 +19,7 @@ export async function checkFeatures({inspect}={}){
   let source=fs.readFileSync('web/'+name,'utf8');
   if(name==='app.js'){
    assert(source.includes('save();restoreLocation();render();'),'Known fixture entry point');
-   source=source.replace('save();restoreLocation();render();',`window.fixture={dashboard,homeProfiles,bind,navigate,switchProfile,addProfile,openDetail,detailLink,summaryPanel,facilityResource,galTopicPage,resourcePage,resourceCatalog,resetDocumentDatabase:()=>dbPromise=undefined,referenceDocument,matchedDocumentsSection,documentsPage,matchedDocumentPage,loadReferenceCopies,loadDocuments,referenceStore,referenceUrls,resetDocumentLinks,setDetail:id=>detailId=id,calendarContacts,calendarContactFields,bindCalendar,calendarDialog,eventCard,shareCalendar,peoplePage,galPersonCard,extras,roles,profile,fresh,save,saveMessageDraft,toggleSavedResource,onboardingSteps,onboarding,page,sidebar,refreshNews,normalizeNews,download,downloadUrl,shareContacts,uploadDocument,restoreLocation,contactExportData,matchedDocuments,downloadMatchedDocument,getState:()=>state,setActive:id=>state.active=id,setView:v=>view=v,getView:()=>view};`);
+   source=source.replace('save();restoreLocation();render();',`window.fixture={profileAdded,profilePage,render,advance,labelName,dashboard,homeProfiles,bind,navigate,switchProfile,addProfile,openDetail,detailLink,summaryPanel,facilityResource,galTopicPage,resourcePage,resourceCatalog,resetDocumentDatabase:()=>dbPromise=undefined,referenceDocument,matchedDocumentsSection,documentsPage,matchedDocumentPage,loadReferenceCopies,loadDocuments,referenceStore,referenceUrls,resetDocumentLinks,setDetail:id=>detailId=id,calendarContacts,calendarContactFields,bindCalendar,calendarDialog,eventCard,shareCalendar,peoplePage,galPersonCard,extras,roles,profile,fresh,save,saveMessageDraft,toggleSavedResource,onboardingSteps,onboarding,page,sidebar,refreshNews,normalizeNews,download,downloadUrl,shareContacts,uploadDocument,restoreLocation,contactExportData,matchedDocuments,downloadMatchedDocument,getState:()=>state,setActive:id=>state.active=id,setView:v=>view=v,getView:()=>view};`+(startup?'save();restoreLocation();render();':''));
   }
   if(name==='app.js')fixtureSource=source;
   new vm.Script(source,{filename:name}).runInContext(context);

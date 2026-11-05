@@ -32,6 +32,7 @@ R('ocr-youth','OCR youth resources','OCR · youth resources','Learn about a GAL�
 R('gal-lists','Find GAL contact information','OCR · appointment lists','Use the official district lists for public contact details. A list does not confirm who is assigned to a case.','https://coloradochildrep.org/attorneys/attorneys-help-center/',['mentor','records'],'all','people',1),
 R('coverage','Health coverage & care','Health First Colorado','Find coverage questions, member information and directions for finding a provider or applying.','https://www.healthfirstcolorado.gov/frequently-asked-questions/',['health','counseling','appointments'],'all','heart',1),
 R('work','Take a step toward work','Colorado · Labor & Employment','Explore youth training and employment resources, then ask a local workforce center about next steps.','https://cdle.colorado.gov/jobs-training/youth/training-for-youth',['work','school'],'youth','work',1),
+R('second-chance','Colorado Second Chance Scholarship','Colorado · COSI / Higher Education','Education funding for eligible Colorado residents released from DYS commitment within five years. Up to $5,000 per year; confirm current application dates with COSI.','https://highered.colorado.gov/colorado-second-chance-scholarship-program',['school','scholarship','college','money'],'all','school',1),
 R('dys-education','Plan your education transition','Colorado · DYS education','Find DYS education information and use it to start a conversation about school after release.','https://cdhs.colorado.gov/our-services/youth-services/division-of-youth-services-education',['school'],'all','school',1),
 R('urban-peak','Youth support in Denver','Urban Peak','Explore housing and other youth services. Ask the provider about age requirements and current availability.','https://www.urbanpeak.org/',['housing','essentials','school','work'],'youth','home',0,{counties:['Denver','Adams','Arapahoe','Jefferson','Broomfield','Douglas']}),
 R('dys-records','Ask DYS for records','Colorado · DYS','See the official DYS records request process. DYS and court records are held by different offices.','https://cdhs.colorado.gov/our-services/youth-services/dys-records-requests',['records','documents'],'all','folder'),
@@ -40,7 +41,7 @@ R('cpo','Help with a DYS concern','Colorado Child Protection Ombudsman','Find in
 R('requirements','Find help explaining requirements','OCR · contacts & resources','Start with your GAL, attorney or support team to find information about the requirements you selected.','https://coloradochildrep.org/youth/for-youth/',['ajo','restrictions','other'],'all','people')
 ];
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-const fresh=()=>({id:uid(),nickname:'',role:'',caseCounties:[],caseLabels:[],facilities:[],facilityStatus:{},otherFacility:'',gals:[],galStatus:{},otherGal:'',serviceCounties:[],familyCounties:[],age:'',timing:'',supervision:[],priorities:[],barriers:[],language:'',interests:'',extras:[],saved:[],contacts:[],events:[],messages:[],step:0,ready:false});
+const fresh=()=>({id:uid(),nickname:'',role:'',caseCounties:[],caseLabels:[],facilities:[],facilityStatus:{},otherFacility:'',gals:[],galStatus:{},otherGal:'',serviceCounties:[],familyCounties:[],age:'',timing:'',supervision:[],priorities:[],barriers:[],language:'',interests:'',extras:[],saved:[],contacts:[],events:[],messages:[],step:0,ready:false,started:false});
 let state;
 try{state=JSON.parse(localStorage.getItem(STORE)||'null')}catch{}
 if(!state||state.version!==1||!Array.isArray(state.profiles)||!state.profiles.length){const p=fresh();state={version:1,active:p.id,profiles:[p]};}
@@ -55,7 +56,7 @@ for(const p of state.profiles)for(const c of p.contacts){
  for(const key of ['url','sourceUrl'])if(LEGACY_RESOURCE_LINKS[c[key]])c[key]=LEGACY_RESOURCE_LINKS[c[key]];
  if(c.key?.startsWith('facility:')){const f=D.facilities.find(f=>c.key==='facility:'+f.id);if(f){c.url=f.url;c.sourceUrl=f.url;c.linkLabel=f.linkLabel||'Facility contacts & visiting information';if(f.linkNote)c.context=f.linkNote;}}
 }
-let view=profile().ready?'home':'onboarding',filter='all',search='',editing=false;
+let view='home',filter='all',search='',editing=false;
 let galSearch='',galFilter='all';
 const galTopics=()=>window.GAL_RESOURCES||[];
 function profile(){return state.profiles.find(p=>p.id===state.active)||state.profiles[0]}
@@ -76,7 +77,12 @@ function toggleSavedResource(id){
 function toast(s){const t=document.getElementById('toast');t.textContent=s;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),4000)}
 function names(ids,collection=D.counties){return ids.map(id=>collection.find(c=>c.id===id)?.name||id)}
 function districtIds(){return [...new Set(profile().caseCounties.map(id=>D.counties.find(c=>c.id===id)?.district).filter(Boolean))]}
-function labelName(p){return p.nickname||(roles.find(r=>r.id===p.role)?.short||'My resource profile')}
+function profileAdded(p=profile()){
+ // Recognize legacy answers without altering or discarding their stored data.
+ const fields=['nickname','role','caseCounties','caseLabels','facilities','facilityStatus','otherFacility','gals','galStatus','otherGal','serviceCounties','familyCounties','age','timing','supervision','priorities','barriers','language','interests','extras'];
+ return !!(p.started||p.ready||p.step>0||fields.some(k=>Array.isArray(p[k])?p[k].length:p[k]&&typeof p[k]==='object'?Object.keys(p[k]).length:p[k]));
+}
+function labelName(p){return profileAdded(p)?p.nickname||(roles.find(r=>r.id===p.role)?.short||'My resource profile'):'(not added)'}
 function navigate(v){view=v;search='';filter='all';editing=false;detailId=null;detailReturn=null;history.replaceState({view:v,profileId:profile().id},'',plainUrl());render();scrollTo(0,0);document.querySelector('h1')?.focus({preventScroll:true})}
 
 function render(){
@@ -94,18 +100,23 @@ function sidebar(){
  return '<aside class="sidebar"><div class="brand"><img class="ocr-wordmark" src="assets/ocr-logo-white.png" alt="Colorado Office of the Child’s Representative"><div class="brand-title">NextStep<small>Youth & family resources</small></div></div><nav class="nav" aria-label="Main navigation"><div class="nav-main">'+[['home','home','Home'],['explore','compass','Resources'],['gal-resources','book','GAL Resources'],['people','people','People'],['calendar','calendar','Calendar']].map(item).join('')+'</div></nav></aside>';
 }
 function homeProfiles(){
- return '<section class="home-profiles" aria-label="Resource profiles"><label for="profile-switch">Current profile<select id="profile-switch" aria-label="Switch profile">'+state.profiles.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===state.active?'selected':'')+'>'+esc(labelName(p))+'</option>').join('')+'</select></label><button class="button secondary" id="add-profile">'+icon('user')+'Add profile</button><small>Each profile keeps its own selections and files on this device.</small></section>';
+ return '<section class="home-profiles" aria-label="Resource profiles"><label for="profile-switch">Current profile<select id="profile-switch" aria-label="Switch profile">'+state.profiles.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===state.active?'selected':'')+'>'+esc(labelName(p))+'</option>').join('')+'</select></label><button class="button" id="add-profile">'+icon('user')+'Add profile</button><small>Each profile keeps its own selections and files on this device.</small></section>';
 }
 function switchProfile(id){
  if(!state.profiles.some(p=>p.id===id))return false;
  const previous=state.active;state.active=id;
  if(!save()){state.active=previous;const select=document.getElementById('profile-switch');if(select)select.value=previous;return false;}
- navigate(profile().ready?'home':'onboarding');return true;
+ navigate('home');return true;
 }
 function addProfile(){
- const previous=state.active,p=fresh();state.profiles.push(p);state.active=p.id;
- if(!save()){state.profiles=state.profiles.filter(x=>x.id!==p.id);state.active=previous;return false;}
+ const previous=state.active,create=profileAdded(),p=create?fresh():profile(),started=p.started;
+ p.started=true;if(create)state.profiles.push(p);state.active=p.id;
+ if(!save()){if(create)state.profiles=state.profiles.filter(x=>x.id!==p.id);else if(started===undefined)delete p.started;else p.started=started;state.active=previous;return false;}
  navigate('onboarding');return true;
+}
+function profilePage(){
+ if(!profileAdded())return '<div class="intro"><div><h1>My profile</h1><p>(not added)</p></div></div><section class="panel"><h2>Make it yours when you’re ready.</h2><p>Add a profile to choose the resources that fit you. You can keep exploring first.</p><button class="button" id="add-profile">'+icon('user')+'Add profile</button></section>';
+ return '<div class="intro"><div><div class="eyebrow">Personal, at your pace</div><h1>My profile</h1><p>Edit any answer. Each youth or caregiver profile keeps its own resources, notes and documents.</p></div><div class="profile-actions">'+(!profile().ready?'<button class="button" id="continue-profile">Continue profile</button>':'')+'<button class="button secondary" id="export-profile">Export profile</button><button class="button secondary profile-remove" id="remove-profile">Remove profile</button></div></div>'+review()+profileRemovalDialog();
 }
 const steps=['Starting point','Case counties','DYS facilities','Your GAL','Extra topics','Your community','Age & timing','Your priorities','Making it work','Your profile'];
 function onboardingSteps(p=profile()){return steps.map((_,i)=>i).filter(i=>p.role!=='care-detention'||(i!==4&&i!==8))}
@@ -173,7 +184,7 @@ function page(){
  if(view==='matched-document')return matchedDocumentPage();
  if(view==='home')return dashboard();
  if(view==='explore'||view==='saved')return explore();
- if(view==='profile')return '<div class="intro"><div><div class="eyebrow">Personal, at your pace</div><h1>My profile</h1><p>Edit any answer. Each youth or caregiver profile keeps its own resources, notes and documents.</p></div><div class="profile-actions"><button class="button secondary" id="export-profile">Export profile</button><button class="button secondary profile-remove" id="remove-profile">Remove profile</button></div></div>'+review()+profileRemovalDialog();
+ if(view==='profile')return profilePage();
  if(view==='documents')return documentsPage();
  if(view==='people')return peoplePage();
  if(view==='records')return recordsPage();
@@ -270,9 +281,7 @@ function openDetail(kind,id){
 function openResource(id){openDetail('resource',id)}
 function openGal(id){openDetail('gal',id)}
 function restoreLocation(){
- // Resume a legacy unfinished profile at its next supported onboarding step.
- // A stale history entry must not keep the user on a removed question or summary.
- if(!profile().ready&&!onboardingSteps().includes(profile().step)){detailId=null;detailReturn=null;view='onboarding';history.replaceState(null,'',plainUrl());return;}
+ // Opening the app does not opt a visitor into the questionnaire.
  const h=history.state,match=location.hash.match(/^#(resource|document|gal|news)\/([a-z0-9-]+)$/),same=h?.profileId===profile().id;
  if(same){newsQuery=h.newsQuery||'';newsCategory=h.newsCategory||'all';newsSource=h.newsSource||'all';newsLimit=Math.max(12,Number(h.newsLimit)||12);}
  if(match&&((match[1]==='news')||(match[1]==='resource'&&resourceCatalog().some(r=>r.id===match[2])&&window.RESOURCE_DETAILS[match[2]])||(match[1]==='document'&&referenceDocument(match[2]))||(match[1]==='gal'&&galTopics().some(t=>t.id===match[2])))){
@@ -280,7 +289,7 @@ function restoreLocation(){
   if(same){search=h.search||'';filter=h.filter||'all';galSearch=h.galSearch||'';galFilter=h.galFilter||'all';}
  }else{
   detailId=null;detailReturn=null;
-  view=same&&['home','explore','saved','profile','documents','people','calendar','gal-resources','records','sources','news','leap'].includes(h.view)?h.view:profile().ready?'home':'onboarding';
+  view=same&&['home','explore','saved','profile','documents','people','calendar','gal-resources','records','sources','news','leap'].includes(h.view)?h.view:'home';
   search=same?h.search||'':'';filter=same?h.filter||'all':'all';galSearch=same?h.galSearch||'':'';galFilter=same?h.galFilter||'all':'all';
   if(match)history.replaceState(null,'',plainUrl());
  }
@@ -430,10 +439,10 @@ function dashboard(){
   ['saved','bookmark','Saved resources',p.saved.length?p.saved.length+' saved for this profile':'Keep useful resources close'],
   ['records','file','Get my records','Find request forms and instructions'],
   ...(p.role==='care-detention'?[['resource:dys-faq','question','DYS questions','Family contact and everyday life']]:[]),
-  ['profile','user','My profile','Review your choices and preferences']
+  ['profile','user','My profile',profileAdded()&&!p.ready?'Continue setting up your profile':'Review your choices and preferences']
  ];
  const tiles=shortcuts.map(([target,art,title,description])=>'<button class="home-shortcut" '+(target.startsWith('resource:')?'data-open-resource="'+target.slice(9)+'"':'data-nav="'+target+'"')+'>'+icon(art)+'<span><strong>'+title+'</strong><small>'+description+'</small></span></button>').join('');
- return '<section class="hero home-hero"><div><div class="eyebrow">NextStep</div><h1>'+(p.nickname?'Here for '+esc(p.nickname)+'.':'A place to begin.')+'</h1><p>Your guides, connections and next steps, together.</p></div>'+illustration('home')+'</section>'+homeProfiles()+'<section class="home-hub" aria-labelledby="home-hub-title"><div class="section-line"><h2 id="home-hub-title">Where would you like to go?</h2></div><div class="home-shortcut-grid">'+tiles+'</div></section><section class="dashboard-recommendations"><div class="section-line"><h2>Selected for you</h2><button class="quiet" data-nav="explore">All resources</button></div><div class="resource-grid">'+top.map(r=>resourceCard(r,true)).join('')+'</div><div class="priority-note"><span class="priority-summary">'+(selectedPriorities(p).length?selectedPriorities(p).slice(0,3).map(id=>'<span data-priority="'+id+'">'+esc(topics.find(t=>t[0]===id)?.[1])+'</span>').join(''):'<span data-priority="">A statewide starting point</span>')+'</span><button class="quiet" data-edit="7">Edit priorities</button></div></section>';
+ return '<section class="hero home-hero"><div><div class="eyebrow">NextStep</div><h1>'+(p.nickname?'Here for '+esc(p.nickname)+'.':'A place to begin.')+'</h1><p>Your guides, connections and next steps, together.</p></div>'+illustration('home')+'</section>'+homeProfiles()+'<section class="home-hub" aria-labelledby="home-hub-title"><div class="section-line"><h2 id="home-hub-title">Where would you like to go?</h2></div><div class="home-shortcut-grid">'+tiles+'</div></section><section class="dashboard-recommendations"><div class="section-line"><h2>Selected for you</h2><button class="quiet" data-nav="explore">All resources</button></div><div class="resource-grid">'+top.map(r=>resourceCard(r,true)).join('')+'</div><div class="priority-note"><span class="priority-summary">'+(selectedPriorities(p).length?selectedPriorities(p).slice(0,3).map(id=>'<span data-priority="'+id+'">'+esc(topics.find(t=>t[0]===id)?.[1])+'</span>').join(''):'<span data-priority="">A statewide starting point</span>')+'</span>'+(profileAdded()?'<button class="quiet" data-edit="7">Edit priorities</button>':'')+'</div></section>';
 }
 
 function explore(){const saved=view==='saved',parent=profile().role==='care-detention';if(!resourceFilters().some(([id])=>id===filter))filter='all';return '<div class="intro"><div><div class="eyebrow">'+(saved?'Keep what matters':'Find your kind of support')+'</div><h1>'+(saved?'Saved resources':'Explore resources')+'</h1><p>'+(saved?'Your own short list, ready when you need it.':parent?'Family involvement, advocacy, youth mentoring and case records for parents and guardians of detained youth.':'Browse every resource or narrow it to what would help today.')+'</p></div>'+(!saved?'<button class="button secondary" data-nav="saved">'+icon('bookmark')+'Saved resources</button>':'')+'</div>'+(!saved&&parent?'<div class="library-shortcut"><span>'+icon('folder')+' Your matched handbooks and GAL directories are in Documents.</span><button class="quiet" data-nav="documents">Open library</button></div>':'')+'<label class="field search"><span>Search resources</span><input id="resource-search" type="search" value="'+esc(search)+'" placeholder="'+(parent?'FAQs, groups, mentors, records…':'Housing, school, records…')+'"></label><div class="filter-row">'+resourceFilters().map(([id,l])=>'<button class="filter '+(filter===id?'active':'')+'" data-filter="'+id+'">'+l+'</button>').join('')+'</div><div id="resource-results">'+resourceResults()+'</div>'}
@@ -581,6 +590,7 @@ function bind(){
  const switcher=document.getElementById('profile-switch'),addProfileButton=document.getElementById('add-profile');
  if(switcher)switcher.onchange=e=>switchProfile(e.target.value);
  if(addProfileButton)addProfileButton.onclick=addProfile;
+ const resume=document.getElementById('continue-profile');if(resume)resume.onclick=()=>{if(profileAdded()&&!profile().ready)navigate('onboarding')};
  document.querySelectorAll('[data-role]').forEach(el=>el.onclick=()=>{profile().role=el.dataset.role;save();render()});
  document.querySelectorAll('[data-field]').forEach(el=>el.oninput=()=>{if(el.type==='number'&&el.value!==''&&(!Number.isInteger(Number(el.value))||Number(el.value)<0||Number(el.value)>99)){el.setCustomValidity('Use a whole age from 0 to 99, or leave blank.');return;}el.setCustomValidity('');profile()[el.dataset.field]=el.value;save()});
  document.querySelectorAll('[data-status]').forEach(el=>el.onchange=()=>{profile()[el.dataset.status][el.dataset.id]=el.value;save()});
@@ -589,7 +599,7 @@ function bind(){
  document.querySelectorAll('[data-remove]').forEach(el=>el.onclick=()=>toggle(el.dataset.remove,el.dataset.id));
  document.querySelectorAll('[data-search-list]').forEach(el=>el.oninput=()=>filterList(el.dataset.searchList,el.value));
  const all=document.getElementById('all-gals');if(all)all.onchange=()=>filterList('gals',document.querySelector('[data-search-list="gals"]').value);
- document.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>{const target=+el.dataset.edit;if(!onboardingSteps().includes(target))return;window.returnView=view==='onboarding'?'onboarding':view;profile().step=target;view='onboarding';editing=true;save();render()});
+ document.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>{if(!profileAdded())return navigate('home');const target=+el.dataset.edit;if(!onboardingSteps().includes(target))return;window.returnView=view==='onboarding'?'onboarding':view;profile().step=target;view='onboarding';editing=true;save();render()});
  const skip=document.getElementById('skip'),next=document.getElementById('next'),back=document.getElementById('back');
  if(skip)skip.onclick=advance;if(next)next.onclick=advance;
  if(back)back.onclick=()=>{if(editing){view=window.returnView||'profile';if(view==='onboarding')profile().step=9;editing=false;render()}else if(profile().step>0){const ids=onboardingSteps();profile().step=ids[Math.max(0,ids.indexOf(profile().step)-1)];save();render()}else navigate('home')};
@@ -624,7 +634,7 @@ function bindProfileRemoval(){
    document.getElementById('confirm-profile-remove').textContent='Removing…';
    try{
     await removeProfileData(targetId);
-    calendarUndo=null;window.returnView=null;dialog.close();navigate(profile().ready?'profile':'onboarding');toast('Profile removed from this device.');
+    calendarUndo=null;window.returnView=null;dialog.close();navigate('home');toast('Profile removed from this device.');
    }catch(e){
     const error=document.getElementById('profile-remove-error');
     error.hidden=false;error.textContent='Removal could not be completed. Close and reopen the demo to check this profile before trying again.';

@@ -36,7 +36,9 @@ await checkFeatures({inspect:async({app,win})=>{
  for(const f of win.DYS_DATA.facilities){const item=app.facilityResource(f);requireBrief(item.desc);assert.equal(item.url,f.url);assert.equal(item.contactKey,'facility:'+f.id);if(f.linkNote)assert(item.desc.includes(f.linkNote));facilities++;}
  const hostile=app.detailLink({title:'<img src=x>',url:'https://example.invalid/',kind:'Guide',desc:'<script>alert(1)</script>'});assert(!hostile.includes('<script>')&&!hostile.includes('<img'));assert(hostile.includes('&lt;script&gt;'));
  const normalize=value=>JSON.parse(JSON.stringify(value,(key,val)=>key==='desc'||key==='faq'?undefined:val));
- assert.equal(sha(JSON.stringify(normalize({resources:win.RESOURCE_DETAILS,gal:win.GAL_RESOURCES}))),review.preservedDataSha256,'Contact information, URLs, legal excerpts and other data preserved');
+ assert.deepEqual(Object.keys(win.RESOURCE_DETAILS).sort(),[...review.preservedResourceIds,...review.addedResourceIds].sort(),'Baseline plus explicitly reviewed additions');
+ const baseline=Object.fromEntries(Object.entries(win.RESOURCE_DETAILS).filter(([id])=>review.preservedResourceIds.includes(id)));
+ assert.equal(sha(JSON.stringify(normalize({resources:baseline,gal:win.GAL_RESOURCES}))),review.preservedDataSha256,'Existing contact information, URLs, legal excerpts and other data preserved');
  app.setView('home');
 }});
 const css=fs.readFileSync('web/warm.css','utf8');assert(css.includes('.resource-summary{background:var(--paper)'));assert(css.includes('.resource-detail .detail-document{display:block}'));

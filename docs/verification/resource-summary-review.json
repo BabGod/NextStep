@@ -655,6 +655,55 @@
         "https://www.coloradojudicial.gov/sites/default/files/2026-03/CJD%2004-06%20Effective%20January%202023.%20Attachment%20A%20amended%20March%202026%20WEB%20A11Y.pdf"
       ],
       "scopeNote": "Linked primary page or document read November 5, 2026; summary describes content and use without promising an outcome."
+    },
+    {
+      "key": "second-chance:0",
+      "title": "Second Chance eligibility, schools and support",
+      "url": "https://highered.colorado.gov/colorado-second-chance-scholarship-program",
+      "summarySha256": "e25638aa46354a4d86f35a888a87eb102653afee52639bc55c57758aa6e84ac0",
+      "wordCount": 41,
+      "supportingSources": [
+        "https://highered.colorado.gov/colorado-second-chance-scholarship-program",
+        "https://highered.colorado.gov/colorado-second-chance-scholarship-program"
+      ],
+      "scopeNote": "Reviewed November 5, 2026. State eligibility and school guidance were readable. Portal redirects to sign-in; no application was submitted or authenticated form inspected. The state deadline table is dated 2025, so current openings and deadlines must be confirmed."
+    },
+    {
+      "key": "second-chance:1",
+      "title": "COSI application portal",
+      "url": "https://cosi.smapply.io/acc/sr/",
+      "summarySha256": "86ed89d47340590d7b0dd7662efa79893d6a5fe70078ca3c22607061cd7c97bd",
+      "wordCount": 46,
+      "supportingSources": [
+        "https://highered.colorado.gov/colorado-second-chance-scholarship-program",
+        "https://cosi.smapply.io/acc/sr/"
+      ],
+      "scopeNote": "Reviewed November 5, 2026. State eligibility and school guidance were readable. Portal redirects to sign-in; no application was submitted or authenticated form inspected. The state deadline table is dated 2025, so current openings and deadlines must be confirmed."
     }
+  ],
+  "preservedResourceIds": [
+    "211",
+    "dys-faq",
+    "royal-rise",
+    "halo-youth",
+    "yfc-denver",
+    "friends-youth",
+    "dys-family",
+    "dys-centers",
+    "gal-lists",
+    "dys-records",
+    "court-records",
+    "cpo",
+    "adjudication-packet",
+    "checklist",
+    "ocr-youth",
+    "coverage",
+    "work",
+    "dys-education",
+    "urban-peak",
+    "requirements"
+  ],
+  "addedResourceIds": [
+    "second-chance"
   ]
 }

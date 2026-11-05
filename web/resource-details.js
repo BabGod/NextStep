@@ -2,6 +2,66 @@
 // Original summaries reviewed September 26, 2026; additions carry their own reviewed date.
 // The DYS directory URL was repaired October 13, 2026. Source links stay with each snapshot.
 window.RESOURCE_DETAILS={
+ "second-chance":{
+  "reviewed": "2026-11-05",
+  "facts": [
+    [
+      "For",
+      "Formerly committed youth"
+    ],
+    [
+      "Award",
+      "Up to $5,000 per year, for up to four years"
+    ],
+    [
+      "Timing",
+      "Confirm current dates with COSI"
+    ]
+  ],
+  "summary": [
+    "Second Chance helps eligible Colorado residents pay for college or certificate study after DYS commitment. Requirements include verified release within five years, financial need, and enrollment, acceptance or plans to apply to an eligible college. ASSET-eligible residents are included.",
+    "Support can cover tuition, books, housing, transportation and other education costs. Detention alone does not establish the commitment requirement; COSI determines eligibility and awards."
+  ],
+  "start": "Review the school list, then use the COSI portal. Confirm your college and program are eligible and ask which supporting documents you need. The state page still lists 2025 deadlines; ask COSI for current dates before planning around an award.",
+  "contacts": [
+    {
+      "label": "Colorado Department of Higher Education · general office",
+      "phone": "303-862-3001",
+      "email": "questions@dhe.state.co.us",
+      "url": "https://highered.colorado.gov/about-us/contact-us",
+      "linkLabel": "Contact Higher Education",
+      "context": "Ask to be connected with the Second Chance Scholarship / COSI program."
+    }
+  ],
+  "links": [
+    {
+      "title": "Second Chance eligibility, schools and support",
+      "url": "https://highered.colorado.gov/colorado-second-chance-scholarship-program",
+      "kind": "Official program guide",
+      "desc": "Use this state guide to compare the scholarship requirements with your situation and find participating schools. It explains eligible education expenses and student support. Review it with a trusted adviser, then confirm current availability and dates with the program before applying."
+    },
+    {
+      "title": "COSI application portal",
+      "url": "https://cosi.smapply.io/acc/sr/",
+      "kind": "Application portal · sign-in required",
+      "desc": "CDHE directs applicants to submit through this portal; sending an application another way does not count. The link opens a sign-in screen. After signing in, check the available Second Chance application and its current instructions, and ask the program for help if you cannot locate it."
+    }
+  ],
+  "sources": [
+    [
+      "Colorado Second Chance Scholarship Program",
+      "https://highered.colorado.gov/colorado-second-chance-scholarship-program"
+    ],
+    [
+      "COSI programs",
+      "https://highered.colorado.gov/cosi"
+    ],
+    [
+      "Higher Education contact information",
+      "https://highered.colorado.gov/about-us/contact-us"
+    ]
+  ]
+},
  'dys-faq':{
   facts:[['For','Parents & guardians during detention'],['Scope','Statewide DYS guidance'],['Format','Official webpage · online']],
   summary:['A starting point for common questions during your youth’s stay. DYS publishes one FAQ covering detention and other stages of DYS involvement.','The FAQ is statewide. Your youth’s center can explain its local procedures.'],

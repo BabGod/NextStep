@@ -33,3 +33,7 @@ Use the shared `summaryPanel` treatment for resource summaries: tan matching the
 ## Home and navigation
 
 Home is the hub for Documents, News, LEAP, GAL Resources, saved resources, record requests and profile settings. Keep profile switching and adding profiles available on Home. Documents opens its separate library; do not embed the library on Home. Do not restore the Your space/More drawer. The five primary tabs are Home, Resources, GAL Resources, People and Calendar, in that order. Keep the phone bar to one row with safe-area padding and the Home shortcuts in a compact two-column grid. Read `GATES-HOME-NAV.md`; production promotion still needs approval.
+
+New visitors begin on Home, not in the questionnaire. A profile with no answers and no explicit start is labeled `(not added)`. The crimson Add profile action starts the questionnaire; reuse the initial storage identity so saved browsing data and files stay available. Existing or unfinished profiles must not be wiped or forced into onboarding on reload/switch. Recognize legacy answers without requiring the new optional `started` marker. An unfinished profile can be continued from My profile. See `GATES-HOME-START.md`.
+
+Second Chance Scholarship is a standalone resource visible before setup and across all routes. Preserve its verified commitment/release requirement and funding limits; do not claim that applications are currently open or turn old published deadlines into current dates. See `docs/verification/second-chance-review.json` before revising its eligibility or application guidance.

@@ -156,3 +156,8 @@ input:not([type=checkbox]):not([type=file]),select,textarea{border-color:#bca99b
  .content .home-hero{grid-template-columns:minmax(0,1fr) 60px;padding:16px}
  .home-hero>.crimson-illustration{width:60px}
 }
+
+/* Make the optional profile entry action clear on Home and the empty profile page. */
+#add-profile{background:var(--accent);border-color:var(--accent);color:#fff}
+#add-profile:hover{background:#521c2e;border-color:#521c2e}
+#add-profile:focus-visible{outline:3px solid #a47c53;outline-offset:3px}
