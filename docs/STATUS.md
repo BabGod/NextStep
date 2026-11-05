@@ -1,3 +1,21 @@
+# Documents and resource layout preview - November 5, 2026
+
+Private sample: https://nextstep-design-preview.blbabcock03.chatgpt.site. Refresh/reopen to load version 3. Contacts now appear immediately below resource introductions, redundant introductory labels are removed, reading sections have white surfaces and tighter spacing, and background facts/source citations sit in a collapsed footer. The same order applies to the DYS FAQ, with facility information before the questions. Contact actions and source content remain available.
+
+Documents now presents the DYS youth handbook and Consequences of Adjudication for every route without requiring facility/county selections. Matching GAL directories appear automatically from selected counties or GALs, and a district chooser opens any of the 23 directories. Direct PDF opening, download and details are available on each card. Verified reference copies are stored in the existing browser database by profile and reused on later visits. Storage/network failures leave online PDF links available. Uploaded files remain separate and uploaded PDFs gain an Open PDF action. NextStep cannot automatically read Files/Downloads; a browser copy is separate and clearing site data removes it. This is not a full offline app guarantee. The 2019 adjudication PDF and all other broad guides are unchanged.
+
+The compact two-column phone tile treatment now also covers News, People, directory/guide cards, shortcuts, route/choice/review cards and LEAP collections. Forms and long reading remain full width. No dependencies or services were added.
+
+Preview version 3: appgprj_6aec2ca75c948191981feed54955dd5e~appgver_3dff3a7d01b48191ad1949d68195ce49. Deployment appgdep_6aec391567b88191afe55a0803b7540f succeeded from preview source 73d1007d860c432aa9cf8677a7a132db8dcddbf7 at 2026-11-05T08:06:50Z, environment revision 1. Owner-only access remains unchanged. Native access confirms one owner and no external visitors; an anonymous Node fetch returns 401/Sign in required. Python urllib received 403 from the hosting edge. All 96 deployed assets, PIN retries, session controls and PDF ranges passed the supported private-service diagnostic. Evidence: docs/verification/documents-resource-preview-http.json.
+
+Validation covers four routes and 86 screen fixtures; document catalog hashes; browser-copy persistence/reload without refetch; concurrent deduplication; per-profile separation; storage/quota/network/content failures; and preserved uploads. Twelve resource templates retain contact actions and place contacts before reading and source metadata at the end. Existing contact-calendar and content-refinement checks pass. The generated Worker passes 247 assertions with 96 protected assets and 9,561,752 gzip bytes; docs/verification/documents-resource-preview-worker.json. Source recovery still accounts for 97 original files and all 37 Unlazy skill files.
+
+GATES-DOCUMENTS.md: six met, one unmet, zero abandoned. The unmet gate is actual iPhone Chrome PDF opening/download/reopening and visual approval of the revised tiles/resource details. Browser Use cannot verify saved permissions; no alternate browser-control path was used. Isolated and HTTP checks do not certify rendered phone layouts or native iOS file behavior. Braeden's preview approval remains required before promotion.
+
+Development remains on codex/warm-design-preview. Production remains version 4 and GitHub main remains 2b586b6d6eb205e3ca48572720befcc6128fd0aa. No main push or production deployment was made. Earlier records below are historical.
+
+---
+
 # Preview refinement - November 4, 2026
 
 The private sample has been updated at https://nextstep-design-preview.blbabcock03.chatgpt.site. Refresh/reopen it to load the revision. Main and the shared production app are unchanged; approval is still required before promotion.

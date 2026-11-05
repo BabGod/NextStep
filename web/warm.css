@@ -66,3 +66,51 @@ input:not([type=checkbox]):not([type=file]),select,textarea{border-color:#bca99b
  .resource-actions{display:block;min-width:0}.resource .resource-link{display:flex;align-items:center;min-height:44px;font-size:12px;white-space:normal}
 }
 @media(max-width:420px){.content .resource{padding:12px}.content .resource h3{font-size:15px}}
+
+/* Included PDFs are visible before the upload form for every profile. */
+.reference-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reference-document{display:flex;align-items:flex-start;gap:14px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:12px;min-width:0}
+.reference-document-icon{background:#f3eae0;color:#671c34;border-radius:9px;padding:10px;display:flex;flex-shrink:0}.reference-document-icon svg{width:23px;height:23px}
+.reference-document-copy{min-width:0;flex:1}.reference-document h3{font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.content .reference-edition{font-size:12px;margin:5px 0 12px}.reference-document-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-bottom:10px}
+.reference-document-actions .button{font-size:13px;padding:9px 14px}.reference-document-actions .quiet{font-size:12px;min-height:40px;display:inline-flex;align-items:center}
+.reference-document small{font-size:11px;display:block;line-height:1.5}.directory-picker{margin:16px 0;max-width:460px}
+.reference-storage-note{margin:18px 0}.reference-storage-note summary{font-weight:400;font-size:12px;color:#671c34}.content .reference-storage-note p{font-size:12px;margin-top:8px;max-width:760px}
+.saved-files-heading{margin-bottom:18px}.content .saved-files-empty{margin-top:20px;font-size:13px}
+.document-list .entry{flex-wrap:wrap}.document-list .actions{flex-wrap:wrap}.document-list .actions .quiet{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:700px){.reference-guide-grid{grid-template-columns:1fr}.reference-document{padding:17px;gap:12px}.reference-document-icon{padding:9px}.reference-document h3{font-size:18px}.reference-document-actions{gap:6px 13px}.document-primary-actions{flex-wrap:wrap}.reference-directories .section-line{margin-top:24px}}
+/* Resource details lead with useful contacts; reference notes stay at the end. */
+.contact-first-resource .detail-toolbar{margin-bottom:10px}
+.contact-first-resource .detail-header{margin-bottom:14px}
+.contact-first-resource .detail-header h1{margin:6px 0 8px}
+.contact-first-resource .detail-header>p{margin:0;line-height:1.5}
+.contact-first-resource>.detail-contact{margin-bottom:14px}
+.content .contact-first-resource .contact-panel{padding:18px}
+.contact-first-resource .contact-panel h2{font-size:19px;margin-bottom:10px}
+.resource-contact-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 24px}
+.contact-first-resource .contact-card{padding:0;border:0;min-width:0}
+.contact-first-resource .contact-card h3{margin:4px 0 8px}
+.contact-first-resource .contact-card :is(a,p){overflow-wrap:anywhere}
+.contact-first-resource .detail-website{margin-top:12px;min-height:44px}
+.contact-first-resource .contact-footnote{margin-top:8px;line-height:1.5}
+.contact-first-resource .detail-layout{display:block}
+.contact-first-resource .detail-main{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.contact-first-resource .detail-section{margin-bottom:18px}
+.contact-first-resource .detail-section:last-child{margin-bottom:0}
+.contact-first-resource .detail-section h2{font-size:20px;margin-bottom:8px}
+.contact-first-resource .detail-section .section-hint{margin:4px 0 12px}
+.contact-first-resource .detail-document{padding:12px 0}
+.contact-first-resource .detail-sources{margin-top:14px;padding-top:0;border:0}
+.contact-first-resource .detail-sources summary{font-size:13px;min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--accent);list-style:none}
+.contact-first-resource .detail-sources summary::after{content:'+';margin-left:8px}
+.contact-first-resource .detail-sources details[open]>summary::after{content:'−'}
+.contact-first-resource .detail-sources summary::-webkit-details-marker{display:none}
+.contact-first-resource .detail-facts{margin:0 0 12px;padding:12px 0;background:#fff}
+.contact-first-resource .detail-facts dt{margin-bottom:3px}
+.contact-first-resource .faq-source-action{margin-top:12px;margin-bottom:0}
+@media(max-width:600px){
+ .content .contact-first-resource .contact-panel,.contact-first-resource .detail-main{padding:14px}
+ .contact-first-resource .detail-header h1{font-size:27px}
+ .contact-first-resource .detail-facts{display:block;padding:4px 14px}
+ .contact-first-resource .detail-facts>div{padding:8px 0;border-right:0}
+}

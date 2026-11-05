@@ -1,6 +1,17 @@
 window.MATCHED_DOCUMENT_DATA = {
   "checked": "September 26, 2026",
   "documents": {
+    "adjudication-packet": {
+      "id": "adjudication-packet",
+      "kind": "guide",
+      "title": "Consequences of Adjudication",
+      "publisher": "Colorado State Public Defender",
+      "edition": "2019 edition",
+      "pages": 67,
+      "file": "resources/Consequences-of-Adjudication-2019-Edition.pdf",
+      "source": "https://www.coloradodefenders.us/",
+      "sha256": "e137a74cd44f8844fbd9a9550e0b786c2ef4273f8e82d5d6735b34259d0d5cab"
+    },
     "dys-youth-handbook": {
       "id": "dys-youth-handbook",
       "kind": "handbook",

@@ -101,7 +101,8 @@
       "target": "web/matched-document-data.js",
       "bytes": 21374,
       "sha256": "7c3fef4fe41ae6804579bec47b2abe0c409f1f4151cb97b608db2b92be966699",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview: add existing adjudication PDF to the document catalog; original hashes and PDF bytes are preserved."
     },
     {
       "name": "MOBILE-INTEGRATION.md",
