@@ -1,3 +1,19 @@
+# Design preview update — November 4, 2026
+
+Review branch: `codex/warm-design-preview`. Braeden requested original crimson line illustrations, warmer tan surroundings with white reading surfaces, and tighter spacing. The sample is deployed at https://nextstep-design-preview.blbabcock03.chatgpt.site and restricted to his ChatGPT account at his explicit request. The Worker retains the familiar PIN with unlimited retries; its signing secret is separate from production.
+
+Preview Site: appgprj_6aec2ca75c948191981feed54955dd5e. Preview version 1: appgprj_6aec2ca75c948191981feed54955dd5e~appgver_4b26cc38317c8191a8ba9b8dc94f4a3b. Deployment appgdep_6aec2dfc8b288191ace496ce0aefb1b8 succeeded from preview commit 3e810f19afb068b5502cfdc38f006478a09a4332 with environment revision 1. Local staging checkout: G:/AI/Documents/Codex/NextStep-design-preview. Its generated Worker is 9,558,416 gzip bytes; all 94 browser files are protected. Anonymous visitors receive 401/sign-in; a supported private-service diagnostic verified asset contents, PIN sessions, origin checks, logout and PDF ranges. Evidence: docs/verification/design-preview-http.json.
+
+The shared production app remains version 4. No main push, production deployment or production runtime setting change was made. GitHub main is still 2b586b6d6eb205e3ca48572720befcc6128fd0aa. The complete Unlazy skill is preserved and the review/promotion/rollback process is documented in docs/PREVIEW.md. Do not publish this redesign to everyone without Braeden's explicit approval of the sample.
+
+Current redesign evidence: four routes and 86 screen fixtures, no rendered emoji, five original decorative SVG scenes, unchanged profile persistence/storage keys, 243 Worker assertions, separate-target rejection fixtures, 37 bundled Unlazy files unchanged. GATES-REDESIGN.md: four met, one unmet, zero abandoned. Visual review is pending: Browser Use still cannot verify its saved permissions. No screenshots or iPhone layout/interaction certification were produced. Ask Braeden to review the real private sample before promotion; owner-account login on his phone has not yet been confirmed for this new private Site.
+
+The preview has its own browser data because it uses a different origin. Do not copy real youth information into sample fixtures. Its tan review banner and preview manifest name are inserted only during staging. The source `.openai/hosting.json` continues to identify production; `scripts/stage-preview.mjs` enforces a separate registered destination. No new runtime dependency or always-on service was added.
+
+The record below describes the previous production delivery; its historical gate counts are separate from this redesign review.
+
+---
+
 # Delivery status â€” November 4, 2026
 
 NextStep opens on Braeden's iPhone in Chrome. He confirmed "Yes, NextStep opens" after the four-digit PIN deployment. The requested PIN has no attempt limit or lockout. Its configured value is kept out of source and documented in the private conversation.

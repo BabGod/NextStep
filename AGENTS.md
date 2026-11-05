@@ -13,3 +13,7 @@ Keep gun-violence coverage and individual youth cases out of News unless Braeden
 The original demo remains at G:/AI/Documents/Codex/2026-09-26/unlazy-c-users-braeden-codex-skills/outputs/dys-demo. This repository is the phone/hosted working copy. New source, exports and caches stay on G:/AI. Do not copy browser profiles or private runtime data into Git.
 
 GitHub repository: https://github.com/BabGod/NextStep, private. Use `origin` for GitHub and retain `sites` for the deployment source mirror. Preserve the original history. Publishing uses the existing Site identity in `.openai/hosting.json` and the Sites skill. Build and package only the generated Worker `dist/`, then verify deployed code protection. Braeden authorized access for people with a code; the entry page may be publicly reachable only after the server gate is verified. Never expose app assets without the gate. Keep the GitHub source private. Git pushes alone do not publish automatically. Read docs/ACCESS.md before authentication changes.
+
+## Preview approval workflow
+
+Braeden requested a warm crimson redesign on a separate sample before any changes reach main or the shared app. Read `docs/PREVIEW.md`, `docs/preview-target.json` and `GATES-REDESIGN.md`. The sample is owner-private by his explicit choice. Keep production identity in this checkout. Use `scripts/stage-preview.mjs` to prepare the separate preview checkout. Do not merge to main or deploy production until Braeden approves the actual sample. Unlazy is already bundled; use it for this workflow.

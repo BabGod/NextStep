@@ -26,9 +26,9 @@ export async function checkFeatures(){
  for(const role of app.roles){
   const p=app.profile();p.role=role.id;p.nickname='<sample>';p.priorities=['housing','mentor'];
   const steps=Array.from(app.onboardingSteps());assert.equal(steps.length,role.id==='care-detention'?8:10);
-  for(const step of steps){p.step=step;const html=app.onboarding();assert(html.includes('<h1'));assert(!html.includes('undefined'));screens++;}
+  for(const step of steps){p.step=step;const html=app.onboarding();assert(html.includes('<h1'));assert(!/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/u.test(html),'No rendered emoji');assert(!html.includes('undefined'));screens++;}
   for(const view of ['home','explore','saved','documents','people','calendar','leap','news','gal-resources','records','profile','sources']){
-   app.setView(view);const html=app.page();assert(html&&html.length>100,role.id+' '+view);assert(!html.includes('<sample>'),'User text is escaped');screens++;
+   app.setView(view);const html=app.page();assert(html&&html.length>100,role.id+' '+view);assert(!/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F]/u.test(html),'No rendered emoji');assert(!html.includes('<sample>'),'User text is escaped');screens++;
   }
   const nav=app.sidebar();for(const name of ['calendar','documents','people','leap'])assert(nav.includes('data-nav="'+name+'"'));
  }

@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {validateTarget} from './stage-preview.mjs';
+fs.mkdirSync('work',{recursive:true});
+const temp=fs.mkdtempSync(path.resolve('work/preview-fixture-'));
+const source=path.join(temp,'source'),target=path.join(temp,'sample');
+for(const [p,id] of [[source,'fixture-production'],[target,'fixture-preview']]){fs.mkdirSync(path.join(p,'.openai'),{recursive:true});fs.writeFileSync(path.join(p,'.openai/hosting.json'),JSON.stringify({project_id:id}));}
+const config={project_id:'fixture-preview',production_project_id:'fixture-production',url:'https://preview.invalid',production_url:'https://production.invalid'};
+assert(validateTarget(source,target,config),'Known separate target is accepted');
+assert.throws(()=>validateTarget(source,source,config),/separate directory/);
+assert.throws(()=>validateTarget(source,target,{...config,project_id:config.production_project_id}),/production identity/);
+assert.throws(()=>validateTarget(source,target,{...config,url:config.production_url}));
+fs.writeFileSync(path.join(target,'.openai/hosting.json'),JSON.stringify({project_id:'fixture-production'}));
+assert.throws(()=>validateTarget(source,target,config),/registered preview/);
+const real=JSON.parse(fs.readFileSync('docs/preview-target.json','utf8'));
+assert.notEqual(real.project_id,real.production_project_id);
+assert.equal(JSON.parse(fs.readFileSync('.openai/hosting.json','utf8')).project_id,real.production_project_id);
+const sourceManifest=JSON.parse(fs.readFileSync('docs/RECOVERY-MANIFEST.json','utf8'));
+for(const file of sourceManifest.skillFiles)assert.equal(createHash('sha256').update(fs.readFileSync('.agents/skills/unlazy/'+file.name)).digest('hex'),file.sha256,file.name);
+const guide=fs.readFileSync('docs/PREVIEW.md','utf8');
+for(const phrase of ['approval','main','rollback','separate','Unlazy'])assert(guide.toLowerCase().includes(phrase.toLowerCase()));
+console.log(JSON.stringify({targetGuards:5,skillFiles:sourceManifest.skillFiles.length}));
+console.log('NEXTSTEP_PREVIEW_WORKFLOW_VERIFIED');

@@ -8,7 +8,9 @@ const config=await new Promise((resolve,reject)=>{
  const receive=chunk=>{input+=chunk;if(input.length>16384){process.stdin.pause();reject(Error('Input too long'));return;}if(input.includes('\n')||input.includes('\r')){process.stdin.off('data',receive);if(terminal)process.stdin.setRawMode(false);process.stdin.pause();resolve(JSON.parse(input));}};
  process.stdin.on('data',receive);process.stdin.resume();
 });
-const origin='https://nextstep-braeden-demo.blbabcock03.chatgpt.site';
+const target=JSON.parse(fs.readFileSync('docs/preview-target.json','utf8'));
+const origin=config.preview?target.url:target.production_url;
+assert.equal(new URL(origin).protocol,'https:');
 const baseHeaders=config.serviceToken?{'OAI-Sites-Authorization':'Bearer '+config.serviceToken}:{};
 const request=(path,init={})=>fetch(origin+path,{...init,headers:{...baseHeaders,...init.headers},redirect:'manual',signal:AbortSignal.timeout(30000)});
 const checkHeaders=res=>{assert.match(res.headers.get('Cache-Control')||'',/no-store/);assert.equal(res.headers.get('X-Content-Type-Options'),'nosniff');assert.equal(res.headers.get('Referrer-Policy'),'same-origin');};
