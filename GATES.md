@@ -20,15 +20,15 @@ GitHub follow-up: migrate the complete source and Git history to BabGod's privat
   EVIDENCE: pending; Browser Use could not verify saved browser permissions for the preview, before navigation. Current isolated template/logic checks do not prove rendering, interactive UI or iOS behavior.
 
 - [x] G4: The repository is pushed to an authenticated remote and the deployed app has a working HTTPS URL.
-  EVIDENCE: Sites source helper verified push fc16ed330b5e5869aebe68ae1b7f9fe69f30e6fe; private deployment appgdep_6aebbe4b70d88191868f56b61e600d64 returned succeeded on 2026-11-04 at https://nextstep-braeden-demo.blbabcock03.chatgpt.site. No GitHub repository was created.
+  EVIDENCE: private GitHub repository https://github.com/BabGod/NextStep holds the original history and current source; the Sites source mirror is retained for deployment. PIN-protected deployment appgdep_6aebccd47c90819187d35e29475a0bc5 succeeded November 4, 2026 at https://nextstep-braeden-demo.blbabcock03.chatgpt.site. G9 verifies GitHub tree/commit identity; G11 verifies hosted protection.
 
 - [x] G5: The complete app and unlazy export archives contain the verified source with setup and storage limitations documented.
   CHECK: node scripts/verify-delivery.mjs exports
   EXPECT: NEXTSTEP_EXPORTS_VERIFIED
   EVIDENCE: automatic-evidence=v1; definition-sha256=35bd041f0895d78115118ac03046b020c5c3899b716390ef572142b8ae5b9ccf; exit=0; EXPECT=matched; output-sha256=7dada7398bc41fce51ab0bfb0791f3d0a46277f3e9c8e39ef1a9a3cc583cb032; output-bytes=62; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
-- [ ] G6: Braeden can open NextStep in preferred iPhone Chrome and continue this PC project from the iPhone ChatGPT Codex connection.
-  EVIDENCE: pending; Braeden reports pairing should now be connected but the app link returned 404, then the direct sign-in link opened ordinary web ChatGPT. Authenticated service requests verify hosted assets; anonymous requests return a sign-in page and the sign-in route supplies the correct NextStep callback. The landing-page logo links to ordinary ChatGPT while its Continue with ChatGPT button starts Site login; whether this explains the phone behavior is unconfirmed. Actual phone app access and a phone-origin coding turn remain unconfirmed.
+- [x] G6: Braeden can open NextStep in preferred iPhone Chrome and continue this PC project from the iPhone ChatGPT Codex connection.
+  EVIDENCE: Braeden confirmed "Yes, NextStep opens" on iPhone Chrome after entering the requested four-digit PIN. His phone screenshot arrived in this PC chat at the local codex-remote-attachments path, and subsequent phone requests changed the PC repository and deployed the requested PIN. This exercises the phone-to-PC development conversation; full feature interactions are still G3.
 
 - [x] G7: All four route templates, per-profile persistence, document validation, reviewed news, calendar/contact serialization and download/share failure handling pass isolated logic fixtures.
   CHECK: node scripts/verify-delivery.mjs features
@@ -50,5 +50,5 @@ GitHub follow-up: migrate the complete source and Git history to BabGod's privat
   EXPECT: NEXTSTEP_ACCESS_GATE_VERIFIED
   EVIDENCE: automatic-evidence=v1; definition-sha256=308ffa0ad928be45c592811c640a2745459e9e8f2f58c62668c13a0e706a58eb; exit=0; EXPECT=matched; output-sha256=782b7412c164838dea93ae33787cb2c0d85027f03c8fc44eb24b58500cb53ae4; output-bytes=566; shell=C:\Windows\system32\cmd.exe; cwd=G:\AI\Documents\Codex\NextStep; path=cd162ee1c813/35 entries
 
-- [ ] G11: The deployed URL opens the code entry page without ChatGPT sign-in and requires a valid code/session for every app asset, including direct file requests.
-  EVIDENCE: pending deployment and fresh anonymous, incorrect-code and valid-code HTTP checks; physical iPhone checks remain separate in G6.
+- [x] G11: The deployed URL opens the code entry page without ChatGPT sign-in and requires a valid code/session for every app asset, including direct file requests.
+  EVIDENCE: deployment appgdep_6aebccd47c90819187d35e29475a0bc5, environment revision 2, succeeded. Fresh anonymous HTTP verification at 2026-11-05T00:25:22Z opened the four-digit numeric PIN form without ChatGPT; ten wrong attempts were rejected before a correct PIN succeeded. All 92 assets remained protected; authenticated bytes/app shell, cookies, origin rejection, tampering, logout and PDF ranges passed. See docs/verification/2026-11-04-http.json. Braeden subsequently confirmed phone startup in G6.

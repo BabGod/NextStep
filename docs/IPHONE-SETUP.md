@@ -2,15 +2,15 @@
 
 ## Use the app
 
-App: https://nextstep-braeden-demo.blbabcock03.chatgpt.site. Open it in Chrome on your iPhone, enter the access code shared by Braeden, then choose a youth/caregiver route or skip optional setup. The code entry deployment is being verified; check STATUS.md for its current state. No ChatGPT account is needed once that deployment is enabled.
+App: https://nextstep-braeden-demo.blbabcock03.chatgpt.site. Open it in Chrome on your iPhone, enter the four-digit PIN shared by Braeden, then choose a youth/caregiver route or skip optional setup. PIN entry is live and Braeden confirmed that NextStep opens on his iPhone. No ChatGPT account is needed. Incorrect PIN attempts are unlimited, as requested.
 
-In Chrome, use Share beside the address bar → Add to Home Screen → Add. Choose Open as Web App if offered. Test reopening the icon before relying on it. Browser and Home Screen storage may be separate; saved data does not transfer automatically. This still needs a physical iPhone test. Google's instructions: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DiOS&hl=en
+In Chrome, use Share beside the address bar → Add to Home Screen → Add. Choose Open as Web App if offered. Test reopening the icon before relying on it. Browser and Home Screen storage may be separate; saved data does not transfer automatically. Home Screen installation, persistence and file imports still need physical iPhone tests. Google's instructions: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DiOS&hl=en
 
 An unlocked browser session lasts up to seven days. About this demo → Access settings provides a lock button. Locking does not delete local profiles or documents. Share the code separately from the link; anyone with that code can open the prototype.
 
 Code repository: https://github.com/BabGod/NextStep (private; sign into GitHub as BabGod to browse it). GitHub access and the app access code are separate.
 
-The previous ChatGPT sign-in flow returned a 404 or ordinary ChatGPT on Braeden's phone. It is being replaced with server-enforced code entry at Braeden's request. Do not send the old `/signin-with-chatgpt` link as the app entry point.
+The previous ChatGPT sign-in flow was replaced with server-enforced PIN entry. A separate screenshot showed GitHub's private-repository 404; browsing the source requires signing into GitHub as BabGod. Do not send the old `/signin-with-chatgpt` link as the app entry point.
 
 ## Work on the code from your phone
 
@@ -39,3 +39,5 @@ Official setup: https://learn.chatgpt.com/docs/remote-connections (read November
 - Send a follow-up in the connected PC chat from the phone and confirm Codex reads this repository and unlazy.
 
 These actions need the actual iPhone; desktop verification cannot certify them.
+
+The initial PIN form was rejected on the iPhone because no-referrer suppressed its Origin header. The deployed response now uses same-origin. Close any old error page and reopen the app root; do not resubmit a stale page. Braeden confirmed this correction works.

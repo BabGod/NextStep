@@ -4,7 +4,7 @@ Braeden's Colorado youth and caregiver resource app prototype, recovered from th
 
 ## Open or run
 
-Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome or Safari on iPhone, enter the shared access code when the code-protected deployment is live, then use Share → Add to Home Screen. Current verification status is in [docs/STATUS.md](docs/STATUS.md). Home Screen installation does not add offline support or data sync.
+Open https://nextstep-braeden-demo.blbabcock03.chatgpt.site in Chrome or Safari on iPhone, enter the shared four-digit PIN, then use Share → Add to Home Screen. Current verification status is in [docs/STATUS.md](docs/STATUS.md). Home Screen installation does not add offline support or data sync.
 
 For local development, install Node.js 20 or later and run:
 
@@ -20,7 +20,7 @@ Follow [docs/IPHONE-SETUP.md](docs/IPHONE-SETUP.md). The phone sends instruction
 
 Source and history: https://github.com/BabGod/NextStep (private). Local source: G:/AI/Documents/Codex/NextStep. GitHub is the primary development remote, `origin`. The `sites` remote is retained for the hosting service's source mirror.
 
-Phone prompt → connected PC → edit/test → commit and push to GitHub → build and deploy the protected app → refresh Chrome. A Git push alone does not deploy. GitHub stores code; the hosted server serves the app after checking its access code.
+Phone prompt → connected PC → edit/test → commit and push to GitHub → build and deploy the protected app → refresh Chrome. A Git push alone does not deploy. Sign in as BabGod on GitHub to view the private source; the app uses its separate shared PIN. GitHub stores code; the hosted server serves the app after checking its access code.
 
 Access-code behavior, rotation and rollback are documented in [docs/ACCESS.md](docs/ACCESS.md). The code opens the prototype; it does not synchronize personal data or create individual accounts.
 
