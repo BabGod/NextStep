@@ -97,7 +97,7 @@
   scope:'Colorado juvenile delinquency records. This page does not decide eligibility, select a filing date or cover every municipal, traffic or adult-court procedure.',
   takeaways:[
    'Eligibility and timing depend on the outcome, offense, prior history and other pending cases. Release or turning 18 does not by itself mean every record has been expunged.',
-   'Section 19-1-306(8) excludes specified records, including aggravated or violent juvenile offender adjudications, homicide-related adjudications, felony adjudications involving unlawful sexual behavior, and title 42 offenses or infractions. Ask counsel to review the actual court record; an onboarding topic choice is not a legal finding.',
+   'Section 19-1-306(8) excludes specified records. Ask counsel to review the actual court record; an onboarding topic choice is not a legal finding.',
    'The statute requires written advisements at certain stages and allows several people, including a court-appointed GAL, to initiate proceedings. Some processes are court-initiated; a petition is not always the first step.',
    'Use the official Judicial Branch instructions with the current statute and confirm the order’s scope. The linked JDF 301 instructions are dated February 24, 2025; the statutory source here is the 2026 edition.'
   ],

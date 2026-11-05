@@ -24,9 +24,9 @@
   return new Date(candidates[0]).toISOString();
  }
  function normalizeEvent(input){
-  const e={...input,title:clean(input.title).trim(),location:clean(input.location).trim(),notes:clean(input.notes).trim(),category:clean(input.category||'Other'),timeZone:ZONE,allDay:!!input.allDay};
+  const e={...input,title:clean(input.title).trim(),location:clean(input.location).trim(),notes:clean(input.notes).trim(),contactName:clean(input.contactName).trim(),category:clean(input.category||'Other'),timeZone:ZONE,allDay:!!input.allDay};
   if(!e.title)throw Error('Add a title for this date.');
-  if(e.title.length>140||e.location.length>240||e.notes.length>2000)throw Error('Shorten the title, location or notes.');
+  if(e.title.length>140||e.location.length>240||e.notes.length>2000||e.contactName.length>180)throw Error('Shorten the title, location or notes.');
   dateParts(e.startDate);e.endDate=e.endDate||e.startDate;dateParts(e.endDate);
   if(e.endDate<e.startDate)throw Error('The end date must be on or after the start date.');
   if(e.allDay){e.startTime='';e.endTime='';e.startUtc=null;e.endUtc=null}
@@ -35,6 +35,7 @@
   if(e.reminderMinutes!==null&&![15,60,1440,10080].includes(e.reminderMinutes))throw Error('Choose a reminder from the list.');
   return e;
  }
+ const eventDescription=e=>[e.contactName?'With: '+e.contactName:'',e.notes].filter(Boolean).join('\n');
  const stamp=value=>new Date(value).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z');
  const safeId=id=>{if(!/^[a-zA-Z0-9._@-]{1,160}$/.test(id||''))throw Error('Missing or invalid export identity.');return id};
  function calendar(events){
@@ -43,13 +44,13 @@
    if(e.allDay)lines.push('DTSTART;VALUE=DATE:'+e.startDate.replace(/-/g,''),'DTEND;VALUE=DATE:'+nextDate(e.endDate).replace(/-/g,''));
    else lines.push('DTSTART:'+stamp(e.startUtc),'DTEND:'+stamp(e.endUtc));
    lines.push('SUMMARY:'+text(e.title),'CLASS:PRIVATE');
-   if(e.location)lines.push('LOCATION:'+text(e.location));if(e.notes)lines.push('DESCRIPTION:'+text(e.notes));if(e.category)lines.push('CATEGORIES:'+text(e.category));
+   if(e.location)lines.push('LOCATION:'+text(e.location));if(eventDescription(e))lines.push('DESCRIPTION:'+text(eventDescription(e)));if(e.category)lines.push('CATEGORIES:'+text(e.category));
    if(e.reminderMinutes!==null)lines.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+text(e.title),'TRIGGER:-PT'+e.reminderMinutes+'M','END:VALARM');
    lines.push('END:VEVENT');
   }
   lines.push('END:VCALENDAR');return serialize(lines);
  }
- function googleUrl(input){const e=normalizeEvent(input),dates=e.allDay?e.startDate.replace(/-/g,'')+'/'+nextDate(e.endDate).replace(/-/g,''):stamp(e.startUtc)+'/'+stamp(e.endUtc);const q=new URLSearchParams({action:'TEMPLATE',text:e.title,dates,ctz:ZONE});if(e.location)q.set('location',e.location);if(e.notes)q.set('details',e.notes);return 'https://calendar.google.com/calendar/render?'+q.toString()}
+ function googleUrl(input){const e=normalizeEvent(input),dates=e.allDay?e.startDate.replace(/-/g,'')+'/'+nextDate(e.endDate).replace(/-/g,''):stamp(e.startUtc)+'/'+stamp(e.endUtc);const q=new URLSearchParams({action:'TEMPLATE',text:e.title,dates,ctz:ZONE});if(e.location)q.set('location',e.location);if(eventDescription(e))q.set('details',eventDescription(e));return 'https://calendar.google.com/calendar/render?'+q.toString()}
  const webUrl=url=>{try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}};
  function vCards(contacts){
   const lines=[];

@@ -28,16 +28,6 @@ window.DYS_NEWS = {
         "reviewedAt": "2026-10-14T22:46:24.759Z"
       },
       {
-        "url": "https://content.govdelivery.com/accounts/CODCJ/bulletins/42a84fd",
-        "bodyHash": "1db10216b2c360e6c7f4068cc627396b4bec8c28a10c9384c00cf70970609a07",
-        "title": "SOMB BUZZ Update!",
-        "publishedAt": "2026-09-28T15:00:00.000Z",
-        "sourceId": "dcj-bulletins",
-        "category": "Policy & participation",
-        "summary": "September’s Sex Offender Management Board bulletin covers juvenile standards changes, including discharge options, and work on youth placements. It also lists virtual committee meetings and public calendar links for following the process. The bulletin separately covers adult standards; those should not be assumed to apply to youth.",
-        "reviewedAt": "2026-10-14T22:46:24.759Z"
-      },
-      {
         "url": "https://coloradocpo.org/event/cpo-annual-out-of-town-community-meeting/",
         "bodyHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
         "title": "CPO Annual Out-of-Town Community Meeting",
@@ -181,18 +171,6 @@ window.DYS_NEWS = {
       "category": "Policy & participation",
       "reviewedHash": "46c0fb12537bf9adf641bf52dfb209e60ec6f080d02f7e9fa1b0cf0f17c53ab6",
       "reviewedAt": "2026-10-14T23:20:47.033Z"
-    },
-    {
-      "id": "be802db4a3b46e3da599",
-      "title": "SOMB BUZZ Update!",
-      "url": "https://content.govdelivery.com/accounts/CODCJ/bulletins/42a84fd",
-      "publishedAt": "2026-09-28T15:00:00.000Z",
-      "sourceId": "dcj-bulletins",
-      "sourceName": "DCJ · Public board updates",
-      "summary": "September’s Sex Offender Management Board bulletin covers juvenile standards changes, including discharge options, and work on youth placements. It also lists virtual committee meetings and public calendar links for following the process. The bulletin separately covers adult standards; those should not be assumed to apply to youth.",
-      "category": "Policy & participation",
-      "reviewedHash": "1db10216b2c360e6c7f4068cc627396b4bec8c28a10c9384c00cf70970609a07",
-      "reviewedAt": "2026-10-14T22:46:24.759Z"
     },
     {
       "id": "9c368053debe4100b3a2",

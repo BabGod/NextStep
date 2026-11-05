@@ -32,7 +32,7 @@ export function stagePreview(source,target,config){
  assert(branch.startsWith('codex/'),'Stage review changes from a codex branch, never main');
  const dirs=['web','worker','scripts','docs','.agents'];
  const files=dirs.flatMap(d=>walk(path.join(source,d)).map(f=>d+'/'+f));
- files.push('package.json','.gitignore','AGENTS.md','README.md','GATES.md','GATES-REDESIGN.md');
+ files.push('package.json','.gitignore','AGENTS.md','README.md',...fs.readdirSync(source).filter(name=>/^GATES(?:-[A-Z-]+)?\.md$/.test(name)));
  // Removed source files fail closed instead of silently retaining stale app assets.
  if(fs.existsSync(path.join(target,'web')))for(const f of walk(path.join(target,'web')))assert(files.includes('web/'+f),'Stale preview file: '+f);
  for(const rel of files){const dest=path.join(target,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(source,rel),dest);}

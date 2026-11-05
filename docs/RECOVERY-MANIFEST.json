@@ -7,7 +7,8 @@
       "target": "web/app.js",
       "bytes": 147304,
       "sha256": "2df1a7b69602547b74b1b5c961afbd226ffc8ced1a7516b47bb1fd90cd51f9ca",
-      "modified": true
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "assets/ocr-logo-white.png",
@@ -49,7 +50,8 @@
       "target": "web/device-formats.js",
       "bytes": 6694,
       "sha256": "7b617e9ec9b4c1df0980a44e5f42dea4a63e2aebdd99907d0d90790ee31426b8",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "editorial.css",
@@ -70,7 +72,8 @@
       "target": "web/gal-resources.js",
       "bytes": 22881,
       "sha256": "9792bfec45ad407aed0fbbbd77d447fbe3e9e3337072de65e41e94a45c631ec6",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "index.html",
@@ -119,14 +122,16 @@
       "target": "web/news-data.js",
       "bytes": 20571,
       "sha256": "8277f66a8f2c2b3b41b7dfc31160b767035250644f325124c54b62431f856e03",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "news-presentation.js",
       "target": "web/news-presentation.js",
       "bytes": 4015,
       "sha256": "2d06d53339d59c49fa389c9a3976550dbbb2e0773920c199bebdc857475b7130",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "news-service.cjs",
@@ -154,7 +159,8 @@
       "target": "web/resource-details.js",
       "bytes": 37297,
       "sha256": "2d3ca6ca964e7948454950d06fdf11e3a604d120b5fb7bbf89f2cc974b86bf52",
-      "modified": false
+      "modified": true,
+      "modificationNote": "User-requested preview revision: compact UI, topic removal or contact-linked calendar exports; original hash retained."
     },
     {
       "name": "resources/Consequences-of-Adjudication-2019-Edition.pdf",

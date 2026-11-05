@@ -597,7 +597,7 @@ window.RESOURCE_DETAILS={
   ],
   "summary": [
     "Use this page to find a starting contact for questions about a court order, supervision condition or other case requirement. Bring the exact wording of the order and your question to the youth’s defense attorney.",
-    "A GAL can explain their role and help connect a youth with resources. A delinquency GAL’s role differs from defense counsel. Selecting a topic in this app does not establish a legal classification, registration duty or restriction."
+    "A GAL can explain their role and help connect a youth with resources. A delinquency GAL’s role differs from defense counsel. Selecting a topic in this app does not establish a legal classification or restriction."
   ],
   "start": "For a specific case requirement, start with the assigned defense attorney. If you need to find a public defender office, use the county-based office directory. Your saved GAL contact is in People.",
   "contacts": [

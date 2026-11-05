@@ -42,13 +42,6 @@ window.NEWS_PRESENTATION = {
     "area": "Grand Junction, Colorado",
     "preview": "Meet the oversight team in Grand Junction on October 15. The in-person event runs from 2 to 4:30 in the afternoon."
   },
-  "be802db4a3b46e3da599": {
-    "url": "https://content.govdelivery.com/accounts/CODCJ/bulletins/42a84fd",
-    "title": "Juvenile standards and public meetings",
-    "format": "Agency update",
-    "area": "Colorado",
-    "preview": "The bulletin covers changes to juvenile standards. It also lists public meetings where families can follow the process."
-  },
   "9c368053debe4100b3a2": {
     "url": "https://ojjdp.ojp.gov/funding/opportunities/o-ojjdp-2026-172751",
     "title": "New funding for youth reentry programs",
