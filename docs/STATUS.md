@@ -1,6 +1,12 @@
+# Production PIN rotation — December 2, 2026
+
+The shared app runs protected Worker version 7 with runtime environment revision 3 (deployment appgdep_6b10d18b150081918dc0c1d8cf33c322). The PIN and session signing key were rotated after the previous PIN appeared in project documentation. Production rejected the former PIN and a session issued before rotation. The replacement opened the app, and the authenticated app.js matched the production source. The Site retained its existing audience. The entries below describe earlier releases.
+
+---
+
 # Beta 1 and plain-language revision live — November 5, 2026
 
-NextStep is published at https://nextstep-braeden-demo.blbabcock03.chatgpt.site with PIN 3637. The first beta and subsequent copy revision are on private GitHub main. Production version 7 uses source 5065fa77ffba56cfda830c3788c608948351b78e; deployment appgdep_6aec5a84619881918b5b2722e1feb5d7 succeeded at 2026-11-05T10:29:30Z. The live 10:29:54Z check verified all 96 assets, repeated wrong PINs followed by successful unlock, session/origin controls, logout and PDF ranges. Release and rollback identities are in docs/releases/beta-1-release.json and beta-1-rollback.json. Subsequent documentation-only commits do not change deployed application bytes.
+NextStep is published at https://nextstep-braeden-demo.blbabcock03.chatgpt.site with a shared PIN. The first beta and subsequent copy revision are on private GitHub main. Production version 7 uses source 5065fa77ffba56cfda830c3788c608948351b78e; deployment appgdep_6aec5a84619881918b5b2722e1feb5d7 succeeded at 2026-11-05T10:29:30Z. The live 10:29:54Z check verified all 96 assets, repeated wrong PINs followed by successful unlock, session/origin controls, logout and PDF ranges. Release and rollback identities are in docs/releases/beta-1-release.json and beta-1-rollback.json. Subsequent documentation-only commits do not change deployed application bytes.
 
 Every resource overview, next step, linked description and FAQ answer was reviewed (115 fields), along with every GAL introduction/document/takeaway and news summary/preview (65 fields). Of these 180 fields, 113 were rewritten, including all 47 linked resource descriptions and all five FAQ answers. Resource cards, facility/district explanations and LEAP copy were also revised. Repeated language labels, generic instructions and filler were removed. The continuing editorial standard has no word or sentence minimum. Useful details, dated availability caveats, legal quotations, URLs, contact information and every original PDF remain intact.
 
